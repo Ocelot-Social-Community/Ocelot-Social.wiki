@@ -1,4 +1,4 @@
-# Trouble Shooting
+# Trouble Shooting at Login
 
 If you cannot log into the network these tips can help you:
 
@@ -28,6 +28,7 @@ Reset your password as follows:
 
 Or contact the support staff of the network.
 
+# Trouble Shooting E-Mails
 ## "Help, I am not getting your e-mails!"
 Here is what you can do:
 1. Please wait a few moments. Breathe deeply, stand up and treat yourself with something nice, like a cup of tea. Some things just need time.
