@@ -1,4 +1,4 @@
-# Help, I cannot log in!
+# Login Trouble Shooting
 
 If you cannot log into the network these tips can help you:
 
