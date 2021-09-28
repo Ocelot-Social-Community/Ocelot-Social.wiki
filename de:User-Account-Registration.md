@@ -1,4 +1,4 @@
-# Registrieren eines Benutzerkontos
+# Erstellen eines Benutzerkontos
 Als neue Benutzerin/neuer Benutzer kannst Du Dir entweder direkt oder mit dem Einladungscode eines bestehenden Benutzers / einer Benutzerin oder des Administrators ein Konto erstellen, je nach Einstellung des Netzwerks.
 ## Schritte
 1. Gehe zur Registrierungsseite: https://example.org/registration/signup (ersetze _example.org_ durch die entsprechende Domain)
