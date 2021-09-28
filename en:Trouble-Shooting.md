@@ -1,4 +1,4 @@
-# Login Trouble Shooting
+# Trouble Shooting
 
 If you cannot log into the network these tips can help you:
 
@@ -27,3 +27,12 @@ Reset your password as follows:
 4. If your browser inserts the credentials automatically please overwrite them.
 
 Or contact the support staff of the network.
+
+## "Help, I am not getting your e-mails!"
+Here is what you can do:
+1. Please wait a few moments. Breathe deeply, stand up and treat yourself with something nice, like a cup of tea. Some things just need time.
+2. Check your spam folder. If you find our e-mail there please add the e-mail address to your address book of your mailbox and put the network's domain on the whitelist of your mailboxes spam filter. That helps future e-mails to reach your inbox.
+3. Repeat the action you just did, like resetting the password.
+4. Check if e-mails by other senders still reach you. Make a test by sending an e-mail message to the same address.
+5. Rarely, e-mails get lost in the Internet, or in deep space or beyond. To this date, no one ever found that giant pile of lost messages but be sure it’s huuuuge! To cut things short: Repeat the same process (for example a password reset) and see if …the miracle happens!?
+6. If fortune is on a holiday, please contact the support team of the network.
