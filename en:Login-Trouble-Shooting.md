@@ -16,7 +16,7 @@ Reset your password as follows:
 4. Click on `Request e-mail`.
 5. A message for resetting your password will be sent to your e-mail address.
 6. Click the button/link in the message. If that doesn’t work then please copy and paste the access code in our message into the page in your browser and click `Continue`.
-7. Enter a new password twice. The system shows you how safe your password is. Please choose a safe or very safe password. Avoid any dictionary words as well as passwords that you use elsewhere.
+7. Enter a new password twice. The system shows you how safe your password is. Please choose a safe or very safe password. Avoid any dictionary words and passwords that you use elsewhere.
 8. Click on `Change password`. You must do this within 24 hours after receipt of our message.
 9. Now you should be able to login again. 
 ## "The message ‘Incorrect email address or password’ appears"
