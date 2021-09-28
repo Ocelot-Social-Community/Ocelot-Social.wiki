@@ -5,4 +5,4 @@ Je nach Netzkwerkeinstellung kannst Du Dir entweder direkt oder mit dem Einladun
 2. Folge den Anweisungen und stimme den Bedingungen des Netzwerkbetreibers zu.
 3. Ein Einladungscode wird an deine E-Mail-Adresse gesendet, mit der Du Dein Benutzerkonto aktivieren kannst.
 
-Hinweis: Bei Bedarf kannst Du Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen nach dem Einloggen in den Kontoeinstellungen ändern.
+Hinweis: Nach dem Einloggen kannst Du bei Bedarf Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen nach dem Einloggen in den Kontoeinstellungen ändern.
