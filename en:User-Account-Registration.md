@@ -1,5 +1,5 @@
 # User Account Registration
-As a new user, you can either register for an account by yourself or get an invitation code from an existing user or administrator, depending on the network's settings.
+As a new user, you can either register for an account by yourself or get an invitation code from an existing user or administrator, depending on the network settings.
 
 ## Steps
 1. Enter the URL: https://example.org/registration/signup (replace _example.org_ by the actual domain)
