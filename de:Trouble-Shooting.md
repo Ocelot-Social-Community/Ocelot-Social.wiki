@@ -7,7 +7,15 @@ Das Ocelot.Social-Netzwerk und Dein Browser sind inkompatibel. Das Netzwerk arbe
 Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome oder Opera oder nutze ein Gerät mit aktuellem Betriebssystem. 
 ## »Ich hab das Passwort vergessen«
 ### Lösung
-
+So kannst du es zurücksetzen:
+1. Geh zur Login-Seite: https://domain.org/login (ersetze domain.org durch die Domain des Netzwerks).
+2. Klick auf den `Passwort vergessen`-Link.
+3. Gib die E-Mail-Adresse ein, die in Deinem Benutzerkonto hinterlegt ist.
+4. Klick auf `E-Mail anfordern`.
+5. Eine Mitteilung zum Zurücksetzen des Passworts wird an die angegebene E-Mail-Adresse geschickt. Falls sie nicht ankommt, siehe unten.
+6. Klick auf den Button/Link in der Mitteilung. Sollte das nicht funktionieren, kannst Du den in der E-Mail erwähnten Code im Browserfenster eingeben und auf `Weiter` klicken.
+7. Gib ein neues Passwort in die beiden Felder ein und klick auf `Passwort ändern`. Das geht nur innert 24 Stunden nach Empfang unserer E-Mail.
+8. Nun solltest Du Dich wieder einloggen können.
 ## »Es erscheint der Hinweis: 'Fehlerhafte E-Mail-Adresse oder Passwor'«
 ### Lösungen
 1. Überprüfe, ob Du die E-Mail-Adresse und das Passwort korrekt eingegeben hast.
