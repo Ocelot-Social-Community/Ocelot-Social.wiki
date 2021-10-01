@@ -10,4 +10,4 @@ Je nach Konfiguration des Netzkwerks kannst Du DIch:
 ## Registrierung auf Einladung
 1. Klick auf den Einladungs-Link, den Du erhalten hast - oder klick auf https://beispiel.social/registration (ersetze _beispiel.social_ durch die entsprechende Domain) und folge den Anweisungen.
 ## Hinweis
-Nach dem Einloggen kannst Du bei Bedarf Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen nach dem Einloggen in den Kontoeinstellungen ändern.
+Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen kannst Du nach dem Einloggen in Deinen Kontoeinstellungen ändern.
