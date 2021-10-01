@@ -6,9 +6,7 @@ Das Ocelot.Social-Netzwerk und Dein Browser sind inkompatibel. Das Netzwerk arbe
 ### Lösung
 Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome oder Opera oder nutze ein Gerät mit aktuellem Betriebssystem. 
 ## »Ich hab das Passwort vergessen«
-### Lösung
-So kannst du es zurücksetzen:
-1. Geh zur L## ogin-Seite: https://domain.social/login (ersetze domain.sccial durch die Domain des Netzwerks).
+1. Geh zur Login-Seite: https://domain.social/login (ersetze domain.sccial durch die Domain des Netzwerks).
 2. Klick auf den `Passwort vergessen`-Link.
 3. Gib die E-Mail-Adresse ein, die in Deinem Benutzerkonto hinterlegt ist.
 4. Klick auf `E-Mail anfordern`.
@@ -17,7 +15,6 @@ So kannst du es zurücksetzen:
 7. Gib ein neues Passwort in die beiden Felder ein und klick auf `Passwort ändern`. Das geht nur innert 24 Stunden nach Empfang unserer E-Mail.
 8. Nun solltest Du Dich wieder einloggen können.
 ## »Es erscheint der Hinweis: 'Fehlerhafte E-Mail-Adresse oder Passwort'«
-### Lösungen
 1. Überprüfe, ob Du die E-Mail-Adresse und das Passwort korrekt eingegeben hast.
 2. Stelle sicher, dass die Feststelltaste (Caps Lock) auf Deiner Tastatur nicht aktiviert ist.
 3. Vergewissere Dich, dass Du diejenige E-Mail-Adresse eingibst, die in Deinem Benutzerkonto hinterlegt ist.
@@ -25,7 +22,6 @@ So kannst du es zurücksetzen:
 Oder kontaktiere den Support fürs Netzwerk.
 # E-Mail-Probleme lösen
 ## »Hilfe, ich erhalte eure E-Mails nicht!«
-So kannst Du vorgehen, um ihn das lösen:
 1. Warte erst einen Moment. Atme tief durch. Bewege Dich und gönne Dir etwas Gutes, zum Beispiel eine Tasse Tee oder heiße Schokolade. Manches braucht einfach seine Zeit.
 2. Schau im Spam-Ordner nach. Falls Du dort unsere E-Mail findest, dann füge unsere E-Mail-Adresse dem Adressbuch Deiner Mailbox hinzu und setze unsere Domain in Deinem Spamfilter auf die Liste der vertrauenswürdigen Absender. Damit sollte Dein Spamfilter unsere weiteren E-Mails durchlassen.
 3. Wiederhole denselben Vorgang – zum Beispiel die Passwort-Wiederherstellung.
