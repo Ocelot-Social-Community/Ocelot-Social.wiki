@@ -21,7 +21,7 @@ Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome 
 4. Falls Dein Browser die Zugangsdaten automatisch eingefügt hat, dann überschreibe sie.
 Oder kontaktiere den Support fürs Netzwerk.
 # E-Mail-Probleme lösen
-## »Hilfe, ich erhalte eure E-Mails nicht!«
+## »Ich erhalte eure E-Mails nicht!«
 1. Warte erst einen Moment. Atme tief durch. Bewege Dich und gönne Dir etwas Gutes, zum Beispiel eine Tasse Tee oder heiße Schokolade. Manches braucht einfach seine Zeit.
 2. Schau im Spam-Ordner nach. Falls Du dort unsere E-Mail findest, dann füge unsere E-Mail-Adresse dem Adressbuch Deiner Mailbox hinzu und setze unsere Domain in Deinem Spamfilter auf die Liste der vertrauenswürdigen Absender. Damit sollte Dein Spamfilter unsere weiteren E-Mails durchlassen.
 3. Wiederhole denselben Vorgang – zum Beispiel die Passwort-Wiederherstellung.
