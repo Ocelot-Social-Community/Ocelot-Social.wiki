@@ -8,7 +8,7 @@ Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome 
 ## »Ich hab das Passwort vergessen«
 ### Lösung
 So kannst du es zurücksetzen:
-1. Geh zur Login-Seite: https://domain.org/login (ersetze domain.org durch die Domain des Netzwerks).
+1. Geh zur Login-Seite: https://domain.social/login (ersetze domain.sccial durch die Domain des Netzwerks).
 2. Klick auf den `Passwort vergessen`-Link.
 3. Gib die E-Mail-Adresse ein, die in Deinem Benutzerkonto hinterlegt ist.
 4. Klick auf `E-Mail anfordern`.
