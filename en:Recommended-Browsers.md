@@ -1,6 +1,6 @@
 # Which browser is recommended?
 
-The browser that works best with an Ocelot.Social network is Firefox by Mozilla. Less suitable, however, are the Edge browser and the Internet Explorer by Microsoft as well as old browser versions.
+The browser that works best with an Ocelot.Social network is **Firefox** by Mozilla. Less suitable, however, are the Edge browser and the Internet Explorer by Microsoft as well as old browser versions.
 
 We recommend to use Firefox for two main reasons:
 
