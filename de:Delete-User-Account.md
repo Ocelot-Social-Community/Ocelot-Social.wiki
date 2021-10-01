@@ -1,4 +1,4 @@
-# Wie Du Dein Benutzerkonto löschen kannst
+# So kannst Du Dein Benutzerkonto löschen
 Dein Benutzerkonto kannst Du jederzeit wie folgt selber löschen.
 1. Logge Dich ins Netzwerk ein.
 2. Klick oben rechts auf Dein Profilbild und dann auf `Einstellungen`.
