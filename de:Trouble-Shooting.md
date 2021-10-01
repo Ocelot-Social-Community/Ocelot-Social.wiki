@@ -16,7 +16,7 @@ So kannst du es zurücksetzen:
 6. Klick auf den Button/Link in der Mitteilung. Sollte das nicht funktionieren, kannst Du den in der E-Mail erwähnten Code im Browserfenster eingeben und auf `Weiter` klicken.
 7. Gib ein neues Passwort in die beiden Felder ein und klick auf `Passwort ändern`. Das geht nur innert 24 Stunden nach Empfang unserer E-Mail.
 8. Nun solltest Du Dich wieder einloggen können.
-## »Es erscheint der Hinweis: 'Fehlerhafte E-Mail-Adresse oder Passwor'«
+## »Es erscheint der Hinweis: 'Fehlerhafte E-Mail-Adresse oder Passwort'«
 ### Lösungen
 1. Überprüfe, ob Du die E-Mail-Adresse und das Passwort korrekt eingegeben hast.
 2. Stelle sicher, dass die Feststelltaste (Caps Lock) auf Deiner Tastatur nicht aktiviert ist.
