@@ -1,8 +1,8 @@
 # Benutzerkonto erstellen
 Je nach Konfiguration des Netzkwerks kannst Du DIch:
-a) direkt registrieren.
-b) nur mit dem Einladungscode einer bestehenden Benutzerin / eines Benutzers registrieren.
-c) nur mit dem Einladungscode des Administrators registrieren.
+* direkt registrieren.
+* nur auf Einladung einer bestehenden Benutzerin / eines Benutzers registrieren.
+* nur auf Einladung des Administrators registrieren.
 ## Direkte Registrierung
 1. Geh auf die Registrierungsseite: https://beispiel.social/registration/signup (ersetze _beispiel.social_ durch die entsprechende Domain)
 2. Folge den Anweisungen und stimme den Bedingungen des Betreibers zu.
