@@ -19,7 +19,7 @@ Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome 
 2. Stelle sicher, dass die Feststelltaste (Caps Lock) auf Deiner Tastatur nicht aktiviert ist.
 3. Vergewissere Dich, dass Du diejenige E-Mail-Adresse eingibst, die in Deinem Benutzerkonto hinterlegt ist.
 4. Falls Dein Browser die Zugangsdaten automatisch eingefügt hat, dann überschreibe sie.
-Oder kontaktiere den Support fürs Netzwerk.
+Oder kontaktiere den Support des Netzwerks.
 # E-Mail-Probleme lösen
 ## »Ich erhalte eure E-Mails nicht!«
 1. Warte erst einen Moment. Atme tief durch. Bewege Dich und gönne Dir etwas Gutes, zum Beispiel eine Tasse Tee oder heiße Schokolade. Manches braucht einfach seine Zeit.
