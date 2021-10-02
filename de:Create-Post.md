@@ -1,0 +1,24 @@
+# Beitrag erstellen
+## 1. Neuen Beitrag erstellen
+Klick auf der Beitragsübersicht oder auf deiner Profilseite auf den `+` Button unten rechts.
+## 2. Beitragsbild (optional)
+1. Das Beitragsbild erleichtert es den Benutzern, rasch zu erkennen, worum es bei einem Beitrag geht. Um ein Beitragsbild einzufügen, klick auf den Bild-Button auf der grauen Fläche und wähle das gewünschte Bild von deinem Computer aus. Du kannst es auch mit Drag&Drop (Ziehen und Fallenlassen) auf die graue Fläche ziehen. Das Bild darf bis zu 2.000 Pixel hoch sein und die erlaubten Dateiformate sind GIF, JPG und PNG.
+2. Das Bild wird auf einem karierten Hintergrund gezeigt, sofern das Bild oder die Arbeitsfläche nicht im Standard-Seitenverhältnis 3:2 (Breite x Höhe) sind.
+3. Danach musst Du den Ausschnitt des Bildes anpassen: Klick den Rahmen des Ausschnitts an, ziehe ihn bei gedrückter Maustaste in die richtige Größe und lass die Maustaste los. Klick auf den `Bestätigen`-Button.
+4. Falls du das Bild verwerfen möchtest, klick den Button mit dem `x` oben rechts.
+## 3. Beitragstitel anfügen
+1. Gib einen passenden Beitragstitel ein. Halte ihn kurz, relevant und informativ. Erlaubt sind 3 bis 100 Zeichen. Die aktuelle Anzahl Zeichen wird unter dem Eingabefeld angezeigt.
+2. Der Beitragstitel wird beim Speichern des Beitrags zum Bestandteil der Seitenadresse (URL). Beispielsweise wird der Titel _Paradies auf Erden_ zu https://beispiel.social/post/409c-960-6kj4-888/paradies-auf-erden. Änderst du den Beitragstitel, so ändert entsprechend auch die URL.
+## 4. Hauptinhalt anfügen
+### 4.1 Text anfügen und formatieren
+1. Gib den Text des Beitrags ins Textfeld ein.
+2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du hier.
+### 4.2. Inhalte von Dritten einbetten (Videos)
+Mehr dazu hier.
+### 4.3. Benutzer erwähnen
+Mehr dazu hier.
+### 4.4. Tags anfügen
+Mehr dazu hier.
+## 5. Beitrag speichern
+Klick auf den `Speichern`-Button.
+
