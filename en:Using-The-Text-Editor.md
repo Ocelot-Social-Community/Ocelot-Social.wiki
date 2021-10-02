@@ -10,7 +10,7 @@ The toolbar provides you with functions to format your text and insert links. Yo
 ## 3. Paragraphs and line breaks
 In the editor, paragraphs are enabled by default. If you hit `Enter` on your keyboard a paragraph with vertical extra spacing is created.
 
-If you hit `Shift`+`Enter` at the end of a text line no new paragraph is created but a new line with no extra spacing.
+If you hit `Shift`+`Enter` at the end of a text line no new paragraph but a new line with no extra spacing is created.
 
 Use the paragraph button to turn your headings back into paragraphs. First click the heading and then the button.
 ## 4. Other content
