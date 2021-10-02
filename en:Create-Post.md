@@ -1,6 +1,6 @@
 # Creating a post
 ## 1. Create a new post
-On the posts page or on your profile page click the `+` button at the bottom right corner.
+On the posts page or on your profile page click the `+` button at the bottom right corner to launch the post editor.
 ## 2. Add a featured post image (optional)
 A featured image can help users recognize what your post is about. 
 
