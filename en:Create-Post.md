@@ -24,3 +24,5 @@ More information
 More information
 ## 5. Save the post
 Click the `Save` button.
+## 6. Visibility of posts
+All posts are public, meaning that they can be accessed by all users of the network, except the users who you blocked.
