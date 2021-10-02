@@ -1,5 +1,5 @@
 # How to delete your user account
-You can delete your user account at anytime.
+You can delete your user account at anytime:
 1. Login to the network.
 2. Click on your profile image in the page header and select `Settings`.
 3. Click `Delete data`.
