@@ -2,7 +2,8 @@
 ## 1. Create a new post
 On the posts page or on your profile page click the `+` button at the bottom right corner.
 ## 2. Add a featured post image (optional)
-1. A featured image can help users recognize what your post is about. To add an image click the image button and select the featured post image from your device. Drag and drop works too. The featured image can be up to 2000 pixels high and must be one of these file formats: GIF, JPG, PNG.
+A featured image can help users recognize what your post is about. Only use images for which you have the rights to use. Adhere to the terms of licence (e.g. mentioning the source or the creator) if using any licenced images.
+1. To add an image click the image button and select the featured post image from your device. Drag and drop works too. The featured image can be up to 2000 pixels high and must be one of these file formats: GIF, JPG, PNG.
 2. Once uploaded the image is shown on a checked background if either the image or the canvas does not have the standard width-to-height ratio of 3:2. 
 3. To crop the image select the section of the image to be used. Click on the blue frame, keep the mouse button pressed, move the frames to the place of your choice and release the mouse button. When finished click the `Confirm` button to crop the image.
 4. To delete the image click the `x` at the top right corner of the canvas.
