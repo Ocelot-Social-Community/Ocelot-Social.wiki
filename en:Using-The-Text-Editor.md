@@ -14,4 +14,4 @@ No new paragraph, i.e. a line break with no extra spacing, is created if you hit
 
 You can use the paragraph button to turn your headings back into paragraphs. First click the heading and then the button.
 ## 4. Other content
-You can add video, audio, tags and mention other users. For more information click [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Create-Post).
+You can add video, audio, tags and mention other users.
