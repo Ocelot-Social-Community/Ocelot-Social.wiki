@@ -17,11 +17,11 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 1. Gib den Text des Beitrags ins Textfeld ein.
 2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du hier.
 ### 4.2. Inhalte von Dritten einbetten (Videos)
-Mehr dazu hier.
+Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-Video-or-Audio).
 ### 4.3. Benutzer erwähnen
-Mehr dazu hier.
+Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
 ### 4.4. Tags anfügen
-Mehr dazu hier.
+Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Using-Tags).
 ## 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
 ## 6. Sichtbarkeit von Beiträgen
