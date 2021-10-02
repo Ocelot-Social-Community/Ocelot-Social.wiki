@@ -8,10 +8,10 @@ The toolbar provides you with functions to format your text and insert links. Yo
 3. Enter the full URL of the target page including http:// or https://.
 4. Press `Enter` on your keyboard.
 ## 3. Paragraphs and line breaks
-A paragraph with vertical extra spacing is created each time you hit `Enter` on your keyboard. Paragraphs are enabled by default. 
+In the editor, paragraphs are enabled by default. If you hit `Enter` on your keyboard a paragraph with vertical extra spacing is created.
 
-No new paragraph, i.e. a line break with no extra spacing, is created if you hit `Shift`+`Enter` at the end of a text line.
+If you hit `Shift`+`Enter` at the end of a text line no new paragraph is created but a new line with no extra spacing.
 
-You can use the paragraph button to turn your headings back into paragraphs. First click the heading and then the button.
+Use the paragraph button to turn your headings back into paragraphs. First click the heading and then the button.
 ## 4. Other content
 You can add video, audio, tags and mention other users.
