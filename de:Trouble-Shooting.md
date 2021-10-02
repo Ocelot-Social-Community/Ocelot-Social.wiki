@@ -1,10 +1,9 @@
 # Login-Probleme lösen
 Falls Du Dich nicht ins Netzwerk einloggen kannst, dann können Dir diese Tipps weiterhelfen:
 ## »Der Anmelde-Button ist inaktiv oder beim Anklicken des Anmelden-Buttons verschwinden die Zugangsdaten aus den Eingabefeldern«
-### Ursache
-Das Ocelot.Social-Netzwerk und Dein Browser sind inkompatibel. Das Netzwerk arbeitet mit Funktionalitäten, die beim Edge-Browser, vielen Versionen des Internet Explorers (vor allem unter MacOS und Linux) nicht vorhanden sind. Wenn Du ein altes Gerät oder Betriebssystem nutzt, das keine Browser-Aktualisierungen mehr erhält, kann die letzte Version Deines Browsers eventuell auch zu alt sein.
-### Lösung
-Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome oder Opera oder nutze ein Gerät mit aktuellem Betriebssystem. 
+Diese Probleme bestehen, wenn Dein Browser und das Ocelot.Social-Netzwerk nicht kompatibel sind. Das Netzwerk arbeitet mit Funktionalitäten, die beim Edge-Browser, vielen Versionen des Internet Explorers (vor allem unter MacOS und Linux) nicht vorhanden sind. Wenn Du ein altes Gerät oder Betriebssystem nutzt, das keine Browser-Aktualisierungen mehr erhält, kann die letzte Version Deines Browsers eventuell auch zu alt sein.
+
+**Lösung:** Aktualisiere Deinen Browser, verwende eine aktuelle Version von Firefox, Chrome oder Opera oder nutze ein Gerät mit aktuellem Betriebssystem. 
 ## »Ich hab das Passwort vergessen«
 1. Geh zur Login-Seite: https://domain.social/login (ersetze domain.sccial durch die Domain des Netzwerks).
 2. Klick auf den `Passwort vergessen`-Link.
