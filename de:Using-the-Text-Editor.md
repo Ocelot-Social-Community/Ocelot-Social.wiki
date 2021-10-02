@@ -13,5 +13,5 @@ Absätze sind im Editor standardmäßig aktiviert. Wenn Du auf der Tastatur die 
 Drückst Du hingegen `Shift`+`Eingabetaste`, erzeugst Du statt einen Absatz einen Zeilenumbruch mit normalem Abstand.
 
 Den Absatz-Button kannst Du nutzen, wenn Du eine Überschrift in einen Absatz umzuwandeln. Klick zuerst auf die Überschrift und dann auf den Button.
-## 4. Anderer Inhalt
-Du kannst auch Videos, Audio und Tags anfügen sowie andere Benutzer erwähnen.
+## 4. Sonstiger Inhalt
+Du kannst auch Videos, Audio und Tags anfügen sowie Benutzer erwähnen und benachrichtigen.
