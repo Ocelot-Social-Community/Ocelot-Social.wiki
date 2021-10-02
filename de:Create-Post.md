@@ -1,6 +1,6 @@
 # Beitrag erstellen
 ## 1. Neuen Beitrag erstellen
-Klick auf der Beitragsübersicht oder auf deiner Profilseite auf den `+` Button unten rechts.
+Klick auf der Beitragsübersicht oder auf deiner Profilseite unten rechts auf den `+` Button.
 ## 2. Beitragsbild (optional)
 1. Das Beitragsbild erleichtert es den Benutzern, rasch zu erkennen, worum es bei einem Beitrag geht. Um ein Beitragsbild einzufügen, klick auf den Bild-Button auf der grauen Fläche und wähle das gewünschte Bild von deinem Computer aus. Du kannst es auch mit Drag&Drop (Ziehen und Fallenlassen) auf die graue Fläche ziehen. Das Bild darf bis zu 2.000 Pixel hoch sein und die erlaubten Dateiformate sind GIF, JPG und PNG.
 2. Das Bild wird auf einem karierten Hintergrund gezeigt, sofern das Bild oder die Arbeitsfläche nicht im Standard-Seitenverhältnis 3:2 (Breite x Höhe) sind.
