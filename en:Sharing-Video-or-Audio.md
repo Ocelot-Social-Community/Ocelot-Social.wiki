@@ -1,7 +1,7 @@
 # How to share a video or audio file
 You can share video and audio files available on the Internet in your posts or comments.
 
-Please make sure the content adheres to the terms and conditions of the network operator.
+Please make sure the content adheres to the terms and conditions of the network operator and is legal.
 
 Here is how you can share it:
 1. Copy the address (URL) of the video or audio file.
