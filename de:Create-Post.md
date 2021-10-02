@@ -25,4 +25,4 @@ Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/d
 ## 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
 ## 6. Sichtbarkeit von Beiträgen
-Die Beiträge sind öffentlich, das heißt, sie können von allen Benutzern des Netzwerks gesehen werden, außer von denjenigen, die Du blockiert hast.
+Die Beiträge können von allen Benutzern des Netzwerks gesehen werden, außer von denjenigen, die Du blockiert hast.
