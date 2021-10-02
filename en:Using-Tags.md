@@ -1,6 +1,6 @@
 # How to use (hash-)tags
 ## 1. Purpose
-Tags or hashtags are special keyword that help users to easily find content in social networks. _Hash_ means the number sign (`#`) which is the prefix of those keywords.
+Tags or hashtags are special keyword that help users to easily find content in social networks. _Hash_ means the number sign (`#`) which is the prefix of those keywords. Clicking a hashtag invokes a keyword search.
 
 On Ocelot.Social networks you can tag your posts to provide users with an easy one-click keyword search method and find related posts. You can add multiple tags to the same post.
 
