@@ -4,14 +4,15 @@ On the posts page or on your profile page click the `+` button at the bottom rig
 ## 2. Add a featured post image (optional)
 1. A featured image can help users recognize what your post is about. To add an image click the image button and select the featured post image from your device. Drag and drop works too. The featured image can be up to 2000 pixels high and must be one of these file formats: GIF, JPG, PNG.
 2. Once uploaded the image is shown on a checked background if either the image or the canvas does not have the standard width-to-height ratio of 3:2. 
-3. To crop the image select the section of the image to be used. Click on the blue frame, keep the mouse button pressed, move the frames to the place of your choice and release the mouse button. When finished click the `Confirm` button in order to crop the image.
+3. To crop the image select the section of the image to be used. Click on the blue frame, keep the mouse button pressed, move the frames to the place of your choice and release the mouse button. When finished click the `Confirm` button to crop the image.
 4. To delete the image click the `x` at the top right corner of the canvas.
 ## 3. Add a post title
 1. Insert the post title. Keep it short, relevant and informative. It can be 3 to 100 characters. The actual number of characters is shown below the input field.
-2. On saving your post, the post title becomes part of your post's page address (URL). For example, the title _A Paradise On Earth_ becomes  https://example.social/post/409c-960-6kj4-888/a-paradise-on-earth. If you modify the title the address changes, too.
+2. On saving the post, the post title becomes part of the post's page address (URL). For example, the title _A Paradise On Earth_ becomes  https://example.social/post/409c-960-6kj4-888/a-paradise-on-earth. If you modify the title the URL changes accordingly.
 ## 4. Add the main content
 ### 4.1 Adding and formatting text
-Enter the main content of your post in the text editor. Use the toolbar to format your text, insert links and more. Find out more about it here. 
+1. Enter the main content of your post in the text editor.
+2. Use the toolbar to format text, insert links and more. Find out more about it here. 
 ### 4.2 Embedding content (videos)
 More information
 ### 4.3 Mention other users
