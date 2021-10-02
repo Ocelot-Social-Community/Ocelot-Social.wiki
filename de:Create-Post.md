@@ -15,7 +15,7 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 ## 4. Hauptinhalt anfügen
 ### 4.1 Text anfügen und formatieren
 1. Gib den Text des Beitrags ins Textfeld ein.
-2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du hier.
+2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Using-the-Text-Editor).
 ### 4.2. Inhalte von Dritten einbetten (Videos)
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-Video-or-Audio).
 ### 4.3. Benutzer erwähnen
