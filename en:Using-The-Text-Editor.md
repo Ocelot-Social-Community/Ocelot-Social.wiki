@@ -14,4 +14,4 @@ If you hit `Shift`+`Enter` at the end of a text line no new paragraph but a new 
 
 Use the paragraph button to turn your headings back into paragraphs. First click the heading and then the button.
 ## 4. Other content
-You can add video, audio, tags and mention other users.
+You can add video, audio, tags and mention and notify other users.
