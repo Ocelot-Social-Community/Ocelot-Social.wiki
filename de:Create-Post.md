@@ -24,4 +24,5 @@ Mehr dazu hier.
 Mehr dazu hier.
 ## 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
-
+## 6. Sichtbarkeit
+Die Beiträge sind öffentlich, das heißt, sie können von allen Benutzern des Netzwerks gesehen werden, außer von denjenigen, die Du blockiert hast.
