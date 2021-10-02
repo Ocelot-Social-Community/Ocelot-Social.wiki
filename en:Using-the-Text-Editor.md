@@ -3,6 +3,7 @@ Ocelot.Social networks feature a simple text editor that helps you creating your
 ## 1. Toolbar
 The toolbar provides you with functions to format your text and insert links. You can use keyboard shortcuts and markdown code too. Click the question mark next to the toolbar to get more explanations.
 ## 2. Adding a link
+By clicking the link button you can add a hyperlink:
 1. Highlight the text that should become a link.
 2. Click the link button in the toolbar.
 3. Enter the full URL of the target page including http:// or https://.
