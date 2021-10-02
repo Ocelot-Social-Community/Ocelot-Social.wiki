@@ -15,13 +15,13 @@ Only use images for which you have the rights to use. For licenced images adhere
 ## 4. Add the main content
 ### 4.1 Adding and formatting text
 1. Enter the main content of your post in the text editor.
-2. Use the toolbar to format text, insert links and more. Find out more about it here. 
-### 4.2 Embedding content (videos)
-More information
+2. Use the toolbar to format text, insert links and more. Find out more about it [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-the-Text-Editor). 
+### 4.2 Embedding content (video and audio)
+[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Sharing-Video-or-Audio)
 ### 4.3 Mention other users
-More information
+[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 ### 4.4 Adding tags
-More information
+[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-Tags)
 ## 5. Save the post
 Click the `Save` button.
 ## 6. Visibility of posts
