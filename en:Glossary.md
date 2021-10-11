@@ -22,6 +22,10 @@ Short for Frequently Asked Questions, are a collection of pages that give answer
 
 A request to add a software feature.
 
+**Fediverse**
+
+The term is a portmanteau of "federation" and "universe". It's a is a network of interconnected computer servers that are independently hosted but can communicate with each other.
+
 ## G
 
 **GitHub**
