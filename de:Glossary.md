@@ -26,7 +26,11 @@ Die Abkürzung für Frequently Asked Questions, also Antworten auf die häufigst
 
 **Feature Request [ˈfiːtʃə(r) rɪˈkwest], m.**
 
-Auf Deutsch „Leistungsmerkmalanforderung“.
+Auf Deutsch "Leistungsmerkmalanforderung".
+
+**Fediverse**
+
+Der Ausdruck ist ein Kofferwort aus den englischen Begriffen "federation" (Föderation) und "universe" (Universum). Es ist ein Netzwerk aus verbundenen Computer-Servern, die zwar unabhängig gehostet sind, aber dennoch miteinander kommunizieren können.
 
 ## G
 
