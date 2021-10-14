@@ -8,7 +8,7 @@ Only use images for which you have the rights to use. For licenced images adhere
 1. To add an image click the image button and select the featured post image from your device. Drag and drop works too. The featured image can be up to 2000 pixels high and must be one of these file formats: GIF, JPG, PNG.
 2. Once uploaded the image is shown on a checked background if either the image or the canvas does not have the standard width-to-height ratio of 3:2. 
 3. To crop the image select the section of the image to be used. Click on the blue frame, keep the mouse button pressed, move the frames to the place of your choice and release the mouse button. When finished click the `Confirm` button to crop the image.
-4. If the image might be inappropriate for other people even though it doesn't violate the code of conduct of network you can blur it by clicking the checkbox below the image.
+4. If the image might be inappropriate for other people even though it doesn't violate the code of conduct of network you can blur it by clicking the checkbox below the image. The image will be shown blurred in the post preview and on the post page.
 5. To delete the image click the `x` at the top right corner of the canvas.
 ## 3. Add a post title
 1. Insert the post title. Keep it short, relevant and informative. It can be 3 to 100 characters. The actual number of characters is shown below the input field.
