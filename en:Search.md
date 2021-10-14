@@ -1,0 +1,11 @@
+# Searching
+
+In the network you can search for posts, hashtags and users.
+
+## Search bar
+1. In the search bar, enter one or more keywords.
+2. If there are any matching posts, hashtags or users, up to five of them will be shown on the search results preview. Only posts containing the keyword in the post title or the post content are listed. The search for hashtags is not case-sensitive.
+3. Click one of the results or hit the `Enter` key to get to the search results page where you can filter all results.
+
+## Hashtags in posts
+Provided a post contains hashtags you can click on one of them to search for all posts containing the same hashtag.
