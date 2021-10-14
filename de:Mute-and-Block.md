@@ -1,4 +1,4 @@
-# Stummschalten von Beiträgen
+# Stummschalten und Blockieren
 
 Das Netzwerk bietet Dir zwei Möglichkeiten an, mit denen Du die Sichtbarkeit der Beiträge von Benutzern und die Interaktion mit Benutzern einschränken kannst: Das Stummschalten und das Blockieren.
 
@@ -15,14 +15,23 @@ Das Netzwerk bietet Dir zwei Möglichkeiten an, mit denen Du die Sichtbarkeit de
 
 Die beiden Möglichkeiten kannst Du miteinander kombinieren.
 
-Diese Anleitung beleuchtet nur das Stummschalten.
-
-## So schaltest Du einen Benutzer stumm
+## Beiträge stummschalten
 Klick auf der Profilseite des Benutzers auf die drei Punkte neben seinem Profilbild und danach auf `Stumm schalten`.
 
-## Übersicht der blockierten Benutzer
+### Liste der stummgeschalteten Benutzer
 In Deinen Kontoeinstellungen findest Du im Bereich `Stummgeschaltete Benutzer` die Liste der von Dir stumm geschalteten Benutzer.
 
-## So entsperrst Du einen Benutzer
+### So entsperrst Du die Beiträge
 * Klick in Deinen Kontoeinstellungen auf `Stummgeschaltete Benutzer` und beim betreffenden Benutzer auf der Liste auf den `Entsperren`-Knopf.
 * Klick auf der Profilseite des Benutzers auf den Knopf `Stummschaltung aufheben` - oder auf die drei Punkte und wähle `Stummschaltung aufheben`.
+
+## Benutzer blockieren
+Klick auf der Profilseite des Benutzers auf die drei Punkte neben seinem Profilbild und danach auf `Nutzer blockieren`.
+
+### Liste der blockieren Benutzer
+In Deinen Kontoeinstellungen findest Du im Bereich `Blockierte Benutzer` die Liste der von Dir blockierten Nutzer.
+
+### So entsperrst du Benutzer
+Benutzer kannst Du in Deinen Kontoeinstellungen oder auf deren Profilseite entsperren:
+* Klick in den Kontoeinstellungen auf der Liste der blockierten Nutzer auf den `Entsperren`-Button.
+* Klick auf der Profilseite des Benutzers auf den Knopf `Nutzer entsperren` - oder auf die drei Punkte und wähle `Nutzer entsperren`.
