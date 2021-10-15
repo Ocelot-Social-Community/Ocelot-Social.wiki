@@ -6,7 +6,7 @@
 * **Spendenfinanziert**: Die Software ist spendenbasiert, das heißt, Du kannst einen Ausgleich in Form einer Spende oder einer Mithilfe geben.
 ## Was kann ich tun, um ocelot.social bekannter zu machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
-* Gib Ocelot ein Like bei https://alternativeto.net/software/human-connection/.
+* Gib Ocelot ein Like bei https://alternativeto.net/software/ocelot-social/.
 * Gib ocelot.social einen Stern auf https://github.com/Ocelot-Social-Community/Ocelot-Social
 * Mach Werbung auf Deinen Sozialen Netzwerken.
 * Informiere Deine Freunde (Mundpropaganda).
