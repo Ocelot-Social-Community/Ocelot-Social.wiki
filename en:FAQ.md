@@ -8,7 +8,7 @@
 
 ## What can I do to promote ocelot.social?
 * Add the link [ocelot.social](https://ocelot.social) to your website.
-* Give ocelot.social a Like at https://alternativeto.net/software/human-connection/.
+* Give ocelot.social a Like at https://alternativeto.net/software/ocelot-social/.
 * Star our project on GitHub at https://github.com/Ocelot-Social-Community/Ocelot-Social/.
 * Promote it on your social networks.
 * Tell your friends about it by word-of-mouth.
