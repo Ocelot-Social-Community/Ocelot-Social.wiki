@@ -16,7 +16,7 @@ Klick auf den `Antworten`-Knopf unterhalb des Kommentars, damit der Benutzername
 Du kannst nur Deine eigenen Kommentare bearbeiten. Klick dazu auf die drei Punkte im Kommentar und wähle `Kommentar bearbeiten`.
 
 ## Kommentar löschen
-Du kannst nur Deine eigenen Kommentare löschen. Klick dazu auf die drei Punkte im Kommentar und wähle `Kommentar löschen`. Dadurch wird der Kommentarinhalt ersetzt durch _"...dieser Kommentar ist nicht mehr verfügbar"_.
+Du kannst nur Deine eigenen Kommentare löschen. Klick dazu auf die drei Punkte im Kommentar und wähle `Kommentar löschen`. Dadurch werden die Details des Kommentars ersetzt durch _"...dieser Kommentar ist nicht mehr verfügbar"_.
 
 Falls Du eigene Beiträge löschst, werden die zugehörigen Kommentare ebenfalls gelöscht, auch die von anderen Benutzern.
 
