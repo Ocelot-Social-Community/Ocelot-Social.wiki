@@ -7,7 +7,7 @@ Please stick to your network's Code of Conduct in what you write. Rule of thumb:
 ## Writing a comment
 Click into the empty comment field below a post, write a comment and click the `Comment` button. You can use the [text editor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-the-Text-Editor) to format your text and [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) to mention and notify other users. [Hashtags](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-Tags) don't work in comments.
 
-However, if the comment function is locked it means that you blocked the author of the post or the author blocked you. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mute-and-Block).
+if commenting is not possible it means that you blocked the author of the post or the author blocked you. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mute-and-Block).
 
 ## Replying to comments
 Click the reply button below the comment to add the username of this user as a mention into your comment. You can add more [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) manually.
@@ -16,7 +16,7 @@ Click the reply button below the comment to add the username of this user as a m
 You can edit your own comments only. Click the three dots and select `Edit comment`.
 
 ## Deleting a comment
-You can delete your own comments only. Click the three dots and select `Delete comment`. The details of your comment will be replaced by " … this comment is not available anymore".
+You can delete your own comments only. Click the three dots and select `Delete comment`. The details of your comment will be replaced by _"...this comment is not available anymore"_.
 
 By deleting your own posts all related comments will be deleted too including those of other users.
 
