@@ -26,7 +26,7 @@ Falls Du Dein Benutzerkonto löschst, kannst Du wählen, ob alle Deine Kommentar
 Du kannst Kommentare der Moderation des Netzwerks melden. Mehr Infos (folgen).
 
 ## Kommentare des Benutzers Anonymus
-Einige Kommentare können als Benutzer Anonymus zeigen. Mehr Infos (folgen).
+Einige Kommentare können als Benutzer _Anonymus_ zeigen. Mehr Infos (folgen).
 
 
 
