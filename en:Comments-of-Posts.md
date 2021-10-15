@@ -10,13 +10,17 @@ Click into the empty comment field below a post, write a comment and click the `
 However, if the comment function is locked it means that you blocked the author of the post or the author blocked you. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mute-and-Block).
 
 ## Replying to comments
-Click the reply button below the comment to add the username of this user as a [mention](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) into your comment. You can add more mentions manually.
+Click the reply button below the comment to add the username of this user as a mention into your comment. You can add more [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) manually.
 
 ## Editing a comment
 You can edit your own comments only. Click the three dots and select `Edit comment`.
 
 ## Deleting a comment
 You can delete your own comments only. Click the three dots and select `Delete comment`. The details of your comment will be replaced by " … this comment is not available anymore".
+
+By deleting your own posts all related comments will be deleted too including those of other users.
+
+When deleting your user account you can choose if all your comments should be deleted as well. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Delete-User-Account).
 
 ## Reporting a comment
 You can report comments to the network's moderators. More information (to follow).
