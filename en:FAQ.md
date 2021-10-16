@@ -4,7 +4,7 @@
 * [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
 
 **Contributing and promoting:**
-* [What can I do to promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#what-can-i-do-to-promote-ocelotsocial)
+* [How can I promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-promote-ocelotsocial)
 
 
 ### How is ocelot.social different from other social networks?
@@ -13,7 +13,7 @@
 * **Privacy**: Although you can have a free account we don’t sell your data to advertisers neither do we create any user profile based on your online behaviour.
 * **Funded by donations**: This network is funded by donations which means that you may or may not give some love back by a donation or by other ways of contributing.
 
-### What can I do to promote ocelot.social?
+### How can I promote ocelot.social?
 * Add the link [ocelot.social](https://ocelot.social) to your website.
 * Give ocelot.social a Like at https://alternativeto.net/software/ocelot-social/.
 * Star our project on GitHub at https://github.com/Ocelot-Social-Community/Ocelot-Social/.
