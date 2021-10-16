@@ -4,7 +4,7 @@ Wenn Du schon als Benutzerin/Benutzer registriert bist, kannst Du auf https://be
 
 Hast Du Dein Passwort vergessen? Dann lies unsere [Problemlösungs-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting#ich-hab-das-passwort-vergessen).
 
-Möchtest Du ein Benutzerkonto erstellen, dann [klick hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Account-Registration).
+Möchtest Du ein Benutzerkonto erstellen, dann [klick hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-erstellen).
 
 ## Wie ausloggen?
 Wenn Du eingeloggt bist, dann klick aufs Profilbild in der rechten oberen Ecke und wähle `Abmelden`.
