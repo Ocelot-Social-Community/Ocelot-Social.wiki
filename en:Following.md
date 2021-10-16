@@ -1,0 +1,7 @@
+# Following users
+## Purpose
+By following other users you can filter their posts on the post overview page.
+## Following a user
+Click the `Follow` button on the user’s profile page. Now this user is listed on your profile page.
+## Unfollowing a user
+Click the `Following` button on the user’s profile page. Now this user is unlisted from your profile page.
