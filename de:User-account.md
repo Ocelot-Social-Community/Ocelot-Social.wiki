@@ -13,14 +13,6 @@ Je nach Konfiguration des Netzwerks kannst Du Dich:
 ### Hinweis
 Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen kannst Du nach dem Einloggen in Deinen Kontoeinstellungen ändern.
 
-## Benutzerkonto löschen
-1. Logge Dich ins Netzwerk ein.
-2. Klick oben rechts auf Dein Profilbild und dann auf `Einstellungen`.
-3. Klick auf `Daten löschen`.
-4. Möchtest Du Deine Beiträge und/oder Kommentare auch löschen, dann wähle die entsprechenden Kästchen aus. Lässt Du sie im Netzwerk, erhalten sie den Profilnamen _Anonymus_.
-5. Gib die angegebene Zeichenfolge ins Eingabefeld ein.
-6. Klick auf `Daten löschen`.
-
 ## Kontoeinstellungen
 Klick in in der Kopfleiste auf dein Profilbild (oder die Initialen) und wähle `Einstellungen`. Die Kontoeinstellungen sind in folgene Bereiche unterteilt:
 ### Deine Daten
@@ -50,3 +42,11 @@ Hier sind die Nutzer aufgeführt, die Du [blockiert](https://github.com/Ocelot-S
 Hier kannst du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Deine Daten erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt des Drittanbieters klickst.
 ### Daten löschen
 Hier kannst Du Dein [Konto löschen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-l%C3%B6schen).
+
+## Benutzerkonto löschen
+1. Logge Dich ins Netzwerk ein.
+2. Klick oben rechts auf Dein Profilbild und dann auf `Einstellungen`.
+3. Klick auf `Daten löschen`.
+4. Möchtest Du Deine Beiträge und/oder Kommentare auch löschen, dann wähle die entsprechenden Kästchen aus. Lässt Du sie im Netzwerk, erhalten sie den Profilnamen _Anonymus_.
+5. Gib die angegebene Zeichenfolge ins Eingabefeld ein.
+6. Klick auf `Daten löschen`.
