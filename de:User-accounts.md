@@ -13,7 +13,7 @@ Je nach Konfiguration des Netzwerks kannst Du Dich:
 ### Hinweis
 Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen kannst Du nach dem Einloggen in Deinen Kontoeinstellungen ändern.
 
-# Benutzerkonto löschen
+## Benutzerkonto löschen
 1. Logge Dich ins Netzwerk ein.
 2. Klick oben rechts auf Dein Profilbild und dann auf `Einstellungen`.
 3. Klick auf `Daten löschen`.
