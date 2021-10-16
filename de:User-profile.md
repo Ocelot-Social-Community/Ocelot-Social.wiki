@@ -24,5 +24,7 @@ Eine Profilseite besteht aus:
 * Beiträge, die der Benutzer kommentiert hat
 * Beiträge, die der Benutzer empfohlen hat (sichtbar, falls die Option in seinen Kontoeinstellungen aktiviert ist)
 
+Einige dieser Angaben kann der Benutzer in seinen Kontoeinstellungen ändern.
+
 ## Profilbild ändern
 Klick auf Dein Profilbild und wähle eine Bilddatei (erlaubtes Dateiformat: GIF, JPG oder PNG) von Deinem Computer aus. Stelle sicher, dass es  den Verhaltenskodex einhält.
