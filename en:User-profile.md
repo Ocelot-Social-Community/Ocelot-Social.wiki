@@ -22,7 +22,9 @@ A profile page consists of:
 * social media links 
 * user's posts
 * posts the user commented
-* posts the user shouted (visible if the user enabled the option in his/her account settings)
+* posts the user shouted (optional)
+
+Many of those data can be changed by the user in his account settings.
 
 ## Change profile image
 Click on your profile image and select an image file (permitted formats: GIF, JPG or PNG) from your computer. Make sure that your image does not violate the Code of Conduct.
