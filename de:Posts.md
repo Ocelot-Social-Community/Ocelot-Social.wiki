@@ -31,9 +31,13 @@ Klick auf den `Speichern`-Button.
 Die Beiträge können von allen Benutzern des Netzwerks gesehen werden, außer von denjenigen, die Du blockiert hast.
 
 ## Beitrag bearbeiten
+Du kannst nur Deine eigenen Beiträge bearbeiten.
+
 Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die drei Punkte und wähle `Beitrag bearbeiten`.
 
 ## Beitrag löschen
+Du kannst nur Deine eigenen Beiträge löschen.
+
 Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die drei Punkte und wähle `Beitrag löschen`.
 
 ## Beiträge filtern
