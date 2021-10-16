@@ -35,7 +35,7 @@ This is where you can change your e-mail address.
 ### Security (change password)
 This is where you can change your password.
 ### Privacy
-This is where you can define if the posts that you shouted should be disclosed on your profile page to other registered users.
+This is where you can define if the posts that you shouted should be disclosed on your profile page to other registered users. More information.
 ### Social media
 This is where you can add links to your profile page on other social networks or websites.
 ### Muted users
