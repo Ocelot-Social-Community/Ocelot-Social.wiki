@@ -8,7 +8,7 @@
 * [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
 
 **Mitmachen und Unterstützen:**
-* [Wie kann ich als Softwareentwickler mitmachen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-als-software-entwickler-mitmachen)
+* [Wie kann ich als Softwareentwickler mitmachen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-als-softwareentwickler-mitmachen)
 * [Wie kann ich spenden?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-spenden)
 * [Was kann ich tun, um ocelot.social bekannter zu machen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#was-kann-ich-tun-um-ocelotsocial-bekannter-zu-machen)
 
