@@ -1,9 +1,11 @@
 # Frequently asked questions (FAQ)
 
-## Index
-How is ocelot.social different from other social networks?
-What can I do to promote ocelot.social?
-Who is user "Anonymous"
+**General:**
+* [How is ocelot.social different from other social networks](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
+
+**Contribution and promoting:**
+* [What can I do to promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#what-can-i-do-to-promote-ocelotsocial)
+
 
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
@@ -18,10 +20,3 @@ Who is user "Anonymous"
 * Promote it on your social networks.
 * Tell your friends about it by word-of-mouth.
 * Write a press article on ocelot.social or contact the editorial office of your local newspage or radio station.
-
-## Who is user "Anonymous"
-The profile name _Anonymous_ appears on:
-* posts and comments of users who deleted their user account and kept their posts and comments in the network.
-* comments of users who deleted their account without keeping their posts and comments. Their comments are replaced by “UNAVAILABLE”.
-* comments of users who deleted their account including their contents
-* comments of users who have been banned due to a violation
