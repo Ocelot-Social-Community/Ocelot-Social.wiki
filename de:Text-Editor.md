@@ -1,4 +1,4 @@
-# Den Texteditor verwenden
+# Texteditor
 In einem Ocelot.Social-Netzwerk steht Dir ein Texteditor zur Verfügung, mit dem Du Beiträge und Kommentare schreiben, Texte formatieren und  Links einfügen kannst.
 ## 1. Werkzeugleiste
 Die Werkzeugleiste des Editors enthält Buttons, mit denen Texte formatiert und Links eingefügt werden können. Auch Tastaturkürzel und Markdown-Code stehen zur Verfügung. Klick aufs Fragezeichen neben der Werkzeugleiste für mehr Details.
