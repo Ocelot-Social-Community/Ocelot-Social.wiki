@@ -4,7 +4,7 @@ Recommendations are called _shouts_. Every single post features a shout button (
 
 The number of shouts of a post is shown on the post preview, post page and search results preview, so users can see how often a posts has been shouted.
 
-## Shouting a post
+## Shouting a post (megaphone)
 Click the shout button on the post.
 
 ## Viewing shouted posts
