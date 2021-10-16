@@ -1,7 +1,9 @@
-# Creating a post
-## 1. Create a new post
+# Posts
+
+## Creating a post
+### 1. Create a new post
 On the posts page or on your profile page click the `+` button at the bottom right corner to launch the post editor.
-## 2. Add a featured post image (optional)
+### 2. Add a featured post image (optional)
 A featured image can help users recognize what your post is about. 
 
 Only use images for which you have the rights to use. For licenced images adhere to the terms of licence (e.g. mentioning the source or the creator).
@@ -10,20 +12,28 @@ Only use images for which you have the rights to use. For licenced images adhere
 3. To crop the image select the section of the image to be used. Click on the blue frame, keep the mouse button pressed, move the frames to the place of your choice and release the mouse button. When finished click the `Confirm` button to crop the image.
 4. If the image might be inappropriate for other people even though it doesn't violate the code of conduct of network you can blur it by clicking the checkbox below the image. The image will be shown blurred in the post preview and on the post page.
 5. To delete the image click the `x` at the top right corner of the canvas.
-## 3. Add a post title
+### 3. Add a post title
 1. Insert the post title. Keep it short, relevant and informative. It can be 3 to 100 characters. The actual number of characters is shown below the input field.
 2. On saving the post, the post title becomes part of the post's page address (URL). For example, the title _A Paradise On Earth_ becomes  https://example.social/post/409c-960-6kj4-888/a-paradise-on-earth. If you modify the title the URL changes accordingly.
-## 4. Add the main content
-### 4.1 Adding and formatting text
+### 4. Add the main content
+#### 4.1 Adding and formatting text
 1. Enter the main content of your post in the text editor.
 2. Use the toolbar to format text, insert links and more. Find out more about it [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-the-Text-Editor). 
-### 4.2 Embedding content (video and audio)
+#### 4.2 Embedding content (video and audio)
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Sharing-Video-or-Audio)
-### 4.3 Mention other users
+#### 4.3 Mention other users
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
-### 4.4 Adding tags
+#### 4.4 Adding tags
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-Tags)
-## 5. Save the post
+### 5. Save the post
 Click the `Save` button.
-## 6. Visibility of posts
+### 6. Visibility of posts
 All posts can be viewed by all users of the network, except the users who you blocked.
+
+## Editing a post
+1. On the post overview or on the post itself click the three dots and select `Edit post`.
+2. Edit the post.
+3. Click `Save`.
+
+## Deleting a post
+On the post overview or on the post itself click the three dots and select `Delete post`.
