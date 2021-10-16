@@ -6,21 +6,13 @@ Depending on the network configuration you can:
 * register if invited by an existing user
 * register if invited by the administrator
 ### Public registration
-1. Enter the URL: https://example.social/registration/signup (replace _example.social by the actual domain).
+1. Enter the URL: https://ocelot.social/registration/signup (replace _ocelot.social by the actual domain).
 2. Follow the instructions and agree to the terms and conditions of the network operator.
 3. An activation code will be sent to you by e-mail by which you can activate your account.
 ### Registration by invitation
-1. Click the invitation link that you received - or visit https://example.social/registration (replace _example.social_ by the actual domain) and follow the instructions.
+1. Click the invitation link that you received - or visit https://ocelot.social/registration (replace _ocelot.social_ by the actual domain) and follow the instructions.
 ### Notice
 You can change your e-mail address, password and display name and unique username in your account settings.
-
-## Deleting your account
-1. Login to the network.
-2. In the page header click on your profile image and select `Settings`.
-3. Click `Delete data`.
-4. If you like to delete your posts and comments please select those options. If you let them stay in the network they will get the user name _Anonymous_. 
-5. Enter the mentioned character string into the input field.
-6. Click `Delete data`.
 
 ## Account settings
 On the top bar click on your profile image (or the initials if there is no image) and select `Settings`. The settings are split into the following sections:
@@ -41,14 +33,22 @@ This is where you can change your e-mail address.
 ### Security (change password)
 This is where you can change your password.
 ### Privacy
-This is where you can define if the posts that you shouted should be disclosed on your profile page to other registered users. More information.
+This is where you can define if the posts that you [shouted](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Shouts) should be disclosed on your profile page to other registered users. More information.
 ### Social media
 This is where you can add links to your profile page of your social networks or websites.
 ### Muted users
-The users muted by you are listed here and you can unmute them if needed. More information.
+The users you [muted](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking) are listed here and you can unmute them if needed.
 ### Blocked users
-The users blocked by you are listed here and you can unblock them if needed. More information.
+The users you [blocked](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking) are listed here and you can unblock them if needed.
 ### Third party providers
 Here you can select if content by third party providers such as Facebook, YouTube, etc. should be embedded in posts and comments or not. The default setting `No thanks` means more privacy for you since those providers get your data only once you click on the content.
 ### Delete data
-This is where you can delete your user account. More information.
+This is where you can [delete your user account](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-account#deleting-your-account).
+
+## Deleting your account
+1. Login to the network.
+2. In the page header click on your profile image and select `Settings`.
+3. Click `Delete data`.
+4. If you like to delete your posts and comments please select those options. If you let them stay in the network they will get the user name _Anonymous_. 
+5. Enter the mentioned character string into the input field.
+6. Click `Delete data`.
