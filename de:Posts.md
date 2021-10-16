@@ -13,17 +13,17 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 5. Falls Du das Bild verwerfen möchtest, klick oben rechts auf den Button mit dem `x`.
 ### 3. Beitragstitel anfügen
 1. Gib einen passenden Beitragstitel ein. Halte ihn kurz, relevant und informativ. Erlaubt sind 3 bis 100 Zeichen. Die aktuelle Anzahl Zeichen wird unter dem Eingabefeld angezeigt.
-2. Der Beitragstitel wird beim Speichern des Beitrags zum Bestandteil der Seitenadresse (URL). Beispielsweise wird der Titel _Paradies auf Erden_ zu https://beispiel.social/post/409c-960-6kj4-888/paradies-auf-erden. Ändert der Beitragstitel, so ändert entsprechend auch die URL.
+2. Der Beitragstitel wird beim Speichern des Beitrags zum Bestandteil der Seitenadresse (URL). Beispielsweise wird der Titel _Paradies auf Erden_ zu https://ocelot.social/post/409c-960-6kj4-888/paradies-auf-erden. Ändert der Beitragstitel, so ändert entsprechend auch die URL.
 ### 4. Hauptinhalt anfügen
 #### 4.1 Text anfügen und formatieren
 1. Gib den Text des Beitrags ins Textfeld ein.
-2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Using-the-Text-Editor).
+2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
 #### 4.2. Inhalte von Dritten einbetten (Videos)
-Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-Video-or-Audio).
+Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-video-or-audio#videos-und-audiodateien-teilen).
 #### 4.3. Benutzer erwähnen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
 #### 4.4. Tags anfügen
-Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Using-Tags).
+Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Tags).
 ### 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
 ### 6. Sichtbarkeit von Beiträgen
