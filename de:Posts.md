@@ -41,4 +41,10 @@ Auf der Beitragsübersicht kannst Du Beiträge nach den Benutzern filtern, denen
 
 ## Beiträge sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
-* älteste/neuste (Datum der Veröffentlichung) 
+* älteste/neuste (Datum der Veröffentlichung)
+
+## Beitrag empfehlen
+Wie du einen Beitrag empfehlen kannst, erfährst Du auf der [Empfehlungs-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts).
+
+## Beitrag melden
+Möchtest Du einen Beitrag der Moderation melden, dann lies die [Melden-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting).
