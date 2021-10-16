@@ -2,77 +2,85 @@
 
 Dieses Glossar soll Dir helfen, auf ocelot.social-Netzwerken verwendete Begriffe zu verstehen.
 
-## B
+## Blacklist
 
-**Blacklist [ˈblæklɪst], f.**
+[ˈblæklɪst], f.
 
 Eine Schwarze Liste oder Sperrliste mit Menschen, die gegenüber solchen, die nicht auf der Liste stehen, benachteiligt werden. Bei ocelot.social-Netzwerken steht "Blacklist" (oder eigentlich "Block List") für die Liste der blockierten Benutzerinnen und Benutzer.
 
-**Bug [bʌg], m.**
+## Bug
+
+[bʌg], m.
 
 Neudeutsch für einen Fehler, der sich in der Software eingenistet hat und sowohl Benutzer wie auch Entwickler ärgern kann. Entdeckst Du im Netzwerk einen Fehler, dann melde ihn dem Support.
 
-## C
+## Change Log
 
-**Changelog [tʃeɪnd͡ʒ lɒɡ], n.**
+[tʃeɪnd͡ʒ lɒɡ], n.
 
 Englisch für Änderungsprotokoll. Dieses verrät Dir die wichtigsten Dinge, die an der Software geändert wurden. Das Changelog von ocelot.social findest Du über den Link "Änderungen & Verlauf" in der Fußzeile jeder Seite.
 
-## F
+## FAQ
 
-**FAQ [ɛf eːʲ kjuː], n.**
+[ɛf eːʲ kjuː], n.
 
 Die Abkürzung für Frequently Asked Questions, also Antworten auf die häufigsten Fragen. Die Lesart "fak" eignet sich aus Gründen der Zweideutigkeit weniger, ausser Du magst Zweideutiges.
 
-**Feature Request [ˈfiːtʃə(r) rɪˈkwest], m.**
+## Feature Request
+
+[ˈfiːtʃə(r) rɪˈkwest], m.
 
 Auf Deutsch "Leistungsmerkmalanforderung".
 
-**Fediverse**
+## Fediverse
 
 Der Ausdruck ist ein Kofferwort aus den englischen Begriffen "federation" (Föderation) und "universe" (Universum). Es ist ein Netzwerk aus verbundenen Computer-Servern, die zwar unabhängig gehostet sind, aber dennoch miteinander kommunizieren können.
 
-## G
+## GitHub
 
-**GitHub, n.**
+n.
 
 Der Name einer Online-Plattform zur Entwicklung von quelloffener Software.
 
-**Glossar, n.**
+## Glossar
+
+n.
 
 Liste von Wörtern mit beigefügten Erklärungen oder Übersetzungen. Also so etwas, wie diese Seite hier.
 
-## H
+## Handle
 
-**Handle [ˈhæn.dl], m.**
+[ˈhæn.dl], m.
 
 ﻿﻿﻿Bei ocelot.social ist das die Zeichenkette @Benutzername. Damit kannst Du ein Mitglied anschreiben.
 
-**Hashtag [ˈhæʃtæɡ], n.**
+## Hashtag
 
-siehe bei →Tag
+[ˈhæʃtæɡ], n.
 
-## L
+siehe bei [Tag](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de%3AGlossary#tag)
 
-**Link, m.**
+## Link
+
+m.
 
 Auch "Hyperlink" genannt. Ein Verweis auf eine Datei im World Wide Web. Das kann eine Webseite sein, ein Dokument, ein Video, eine Bild-, Ton- oder andere Datei. Links sind oft unterstrichen oder erscheinen in einer anderen Farbe, damit sie als solche erkannt werden können. Ein Link ist weder links noch rechts und von daher unpolitisch. Dennoch kann er irgendwo stehen und Dich durchaus auch zu politischen Inhalten führen.
 
-## P
+## Pos
 
-**Post [pəʊst], m.**
+[pəʊst], m.
 
 Neudeutsch für Beitrag oder auch Veröffentlichung. Das entsprechende Verb heisst posten. Auch wenn der Begriff vom dem Gelben Riesen her stammt, hat er in einem digitalen Medium wie ocelot.social nur noch entfernt mit Postboten zu tun.
 
-## R
+## Release
 
-**Release [ɹɪˈliːs], m.,n.**
+[ɹɪˈliːs], m.,n.
 
 Bezeichnet in der Informatik eine Veröffentlichung einer Software-Version. "To release" im Englischen bedeutet "loslassen". Es ist also das, was auf die Benutzerinnen und Benutzer losgelassen wird.
 
-## T
+## Tag
 
-**Tag [tæɡ], n.**
+[tæɡ], n.
 
 Auch bekannt unter "Hashtag". Ein Begriff aus dem Englischen, der eine Markierung in Form eines Stichwortes bezeichnet, das dazu dient, Nachrichten mit bestimmten Inhalten oder zu bestimmten Themen in sozialen Netzwerken auffindbar zu machen. Der englische Ausdruck "hash" bezeichnet das Doppelkreuz (#), das in der Regel dem Tag vorangestellt wird.
 
@@ -80,16 +88,16 @@ Auf unserem Netzwerk kannst Du Tags in Deinen Beiträgen oder Kommentaren nutzen
 
 Beispiel: #menschheitsfamilie
 
-## U
+## URL
 
-**URL [uːʔɛʁˈʔɛl], f., m.**
+[uːʔɛʁˈʔɛl], f., m.
 
 Das Kürzel URL (engl. für Uniform Resource Locator) steht im allgemeinen Sprachgebrauch für eine Internetadresse. Sie beginnt mit der Zugriffsmethode – zum Beispiel http, https oder ftp – gefolgt von der eigentlichen Adresse.
 
 Beispiel: https://ocelot.social/login
 
-## W
+## (World Wide) Web
 
-**(World Wide) Web [wɜːld waɪd wɛb], n.**
+[wɜːld waɪd wɛb], n.
 
 Das World Wide Web – kurz Web – ist ein Teilsystem des Internets. Dieses System besteht aus sogenannten (zum Beispiel in der Programmiersprache HTML geschriebenen) Hypertext-Dokumenten, die mit Links miteinander verbunden sein können und mithilfe des Kommunikationsprotokolls HTTP oder HTTPS übermittelt werden.
