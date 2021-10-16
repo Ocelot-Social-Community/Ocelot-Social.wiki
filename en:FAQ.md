@@ -5,7 +5,7 @@
 * [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
 * [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
 * [Which browsers are recommended?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#which-browsers-are-recommended)
-* [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app-for-this-network)
+* [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
 
 **Contributing and promoting:**
 * [How can I help as a software developer?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-help-as-a-software-developer)
