@@ -31,7 +31,6 @@ This is where you you can edit:
 * your location (optional) *1
 * additional information (optional)
 
-Notices:
 *1: By adding your location you make it easier for users to connect with you. You can either publish your city and your state, your country or nothing at all. For better privacy only publish your state or your nation or no location at all.
 
 ### Your e-mail
