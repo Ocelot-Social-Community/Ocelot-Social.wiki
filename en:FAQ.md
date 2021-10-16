@@ -1,6 +1,7 @@
 # Frequently asked questions (FAQ)
 
 **Features:**
+* [What are the features?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#what-are-the-features)
 * [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
 * [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
 * [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app-for-this-network)
@@ -9,6 +10,9 @@
 * [How can I help as a software developer?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-help-as-a-software-developer)
 * [How can I make a donation?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-make-a-donation)
 * [How can I promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-promote-ocelotsocial)
+
+### What are the features?
+[Click here](https://ocelot-social.herokuapp.com/en#network-features) for details.
 
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
@@ -27,7 +31,7 @@
 * Russian
 * Spanish
 
-### Is there a mobile app for this network?
+### Is there a mobile appz?
 You can install any ocelot.social network as a _Progressive Web App (PWA) on your Home screen:
 #### Android
 1. Type the domain of our network into the browser of your smartphone (e.g. ocelot.social).
