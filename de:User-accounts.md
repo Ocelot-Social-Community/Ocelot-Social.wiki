@@ -4,7 +4,7 @@ Je nach Konfiguration des Netzwerks kannst Du Dich:
 * direkt registrieren.
 * nur auf Einladung einer bestehenden Benutzerin / eines Benutzers registrieren.
 * nur auf Einladung des Administrators registrieren.
-### Direkte Registrierung
+### Öffentliche Registrierung
 1. Öffne die Registrierungsseite: https://beispiel.social/registration/signup (ersetze _beispiel.social_ durch die entsprechende Domain)
 2. Folge den Anweisungen und stimme den Bedingungen des Betreibers zu.
 3. Ein Code wird an Deine E-Mail-Adresse gesendet, mit der Du Dein Benutzerkonto aktivieren kannst.
@@ -24,7 +24,16 @@ Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen B
 ## Kontoeinstellungen
 Klick in in der Kopfleiste auf dein Profilbild (oder die Initialen) und wähle `Einstellungen`. Die Kontoeinstellungen sind in folgene Bereiche unterteilt:
 ### Deine Daten
-Hier kannst Du Deinen Profilnamen, eindeutigen Benutzernamen, Standort und deine Zusatzinformationen bearbeiten.
+Hier kannst Du folgendes bearbeiten:
+* Deinen Profilnamen *1)
+* Deinen eindeutigen Benutzernamen *1)
+* Deinen Standort (optional) *2)
+* Deine Zusatzinformationen (optional)
+
+*1) Der Profilname dient im Benutzerprofil, in Beiträgen, Kommentaren und Benachrichtigungen als Name der Autorin/des Autors und somit als Erkennungsmerkmal, das eindeutig ist im ganzen Netzwerk. Er besteht aus mindestens drei Zeichen. Hingegen kann der Benutzername in Beiträgen und Kommentaren zum [Erwähnen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) und Benachrichtigen anderer Mitglieder verwendet werden und ist Bestandteil der Seitenadresse des Benutzerprofils. Er darf nur aus Kleinbuchstaben, Zahlen, Bindestrichen und Unterstrichen bestehen.
+
+*2) Die Angabe Deines Standortes erleichtert es anderen Benutzern, sich mit Dir zu vernetzen. Mögliche Angaben sind Deine Stadt, Deine Bundesland/Kanton oder Dein Staat. Wenn Du Wert auf Anonymität legst, dann gib nur Dein Bundesland/Deinen Kanton, nur Deinen Staat ein oder gar keinen Standort.
+
 ### Deine E-Mail
 Hier kannst Du Deine E-Mail-Adresse ändern.
 ### Sicherheit (Passwort ändern)
@@ -38,6 +47,6 @@ Hier sind die Nutzer aufgeführt, die Du stumm geschaltet hast, und Du kannst si
 ### Blockierte Benutzer
 Hier sind die Nutzer aufgeführt, die Du blockiert hast, und Du kannst sie bei Bedarf entsperren. Mehr Infos.
 ### Drittanbieter
-Hier kannst du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Daten von Dir erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt klickst.  
+Hier kannst du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Deine Daten erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt des Drittanbieters klickst.
 ### Daten löschen
 Hier kannst Du Dein Konto löschen. Mehr Infos.
