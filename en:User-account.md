@@ -27,7 +27,7 @@ On the top bar click on your profile image (or the initials if there is no image
 ### Your data
 This is where you you can edit:
 * your profile name *1)
-* your unique user name *1)
+* your user name *1)
 * your location (optional) *2)
 * additional information (optional)
 
