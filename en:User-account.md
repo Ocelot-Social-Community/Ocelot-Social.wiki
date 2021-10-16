@@ -1,4 +1,4 @@
-# User Accounts 
+# User Account
 
 ## Registering for an account
 Depending on the network configuration you can:
