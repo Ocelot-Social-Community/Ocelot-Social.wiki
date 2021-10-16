@@ -84,7 +84,7 @@ If you have a Discord account then please report the bug in our Discord channel,
 
 #### c) E-mail
 Please contact your network's support by e-mail providing these details:
-* What doesn’t work? Add a screenshot if possible
+* What doesn’t work? Add a screenshot if possible.
 * When did the error occur (date, time)?
 * Where did the error occur, on which page or view?
 * What steps did you take until the error occurred?
