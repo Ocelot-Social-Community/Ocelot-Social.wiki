@@ -32,11 +32,13 @@ Click the `Save` button.
 All posts can be viewed by all users of the network, except the users who you blocked.
 
 ## Editing a post
+You can only edit your own posts.
 1. On the post overview or on the post itself click the three dots and select `Edit post`.
 2. Edit the post.
 3. Click `Save`.
 
 ## Deleting a post
+You can only delete your own posts.
 On the post overview or on the post itself click the three dots and select `Delete post`.
 
 ## Filtering posts
