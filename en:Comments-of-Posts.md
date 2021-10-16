@@ -23,7 +23,7 @@ By deleting your own posts all related comments will be deleted too including th
 When deleting your user account you can choose if all your comments should be deleted as well. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Delete-User-Account).
 
 ## Reporting a comment
-You can report comments to the network's moderators. More information (to follow).
+You can report comments to the network's moderators. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Report-a-Post-or-Comment).
 
 ## Comments by user Anonymous
 In some posts the user name _Anonymous_ can be shown. More information (to follow).
