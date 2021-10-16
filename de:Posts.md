@@ -18,7 +18,7 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 #### 4.1 Text anfügen und formatieren
 1. Gib den Text des Beitrags ins Textfeld ein.
 2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
-3. Falls Du keine Emojis direkt eingeben kannst, dann kopiere Sie von unserer [Emojis-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Emojis).
+3. Falls Du keine Emojis direkt eingeben kannst, dann kopiere Sie aus dem Internet, zum Beispiel von [Emojipedia](https://emojipedia.org/).
 #### 4.2. Inhalte von Dritten einbetten (Videos)
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-video-or-audio#videos-und-audiodateien-teilen).
 #### 4.3. Benutzer erwähnen
