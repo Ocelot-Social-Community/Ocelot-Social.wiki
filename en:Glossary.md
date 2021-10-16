@@ -2,71 +2,55 @@
 
 This glossary should help you to understand special terms on ocelot.social networks.
 
-## B
+## Blacklist
 
-**Blacklist [ˈblæklɪst]**
+It's a list of of people who are discriminated against people who are not listed. At ocelot.social, the term blacklist stands for a list of blocked users.
 
-It’s a list of of people who are discriminated against people who are not listed. At ocelot.social, the term blacklist stands for a list of blocked users.
-
-**Bug [bʌg]**
+## Bug
 
 An error in the code of a →software that makes users and developers angry. Should you discover a bug in the network please report it to the support staff.
 
-## F
-
-**FAQ [ɛf eːʲ kjuː]**
+## FAQ
 
 Short for Frequently Asked Questions, are a collection of pages that give answers to frequently asked questions.
 
-**Feature Request [ˈfiːtʃə(r) rɪˈkwest]**
+## Feature Request
 
 A request to add a software feature.
 
-**Fediverse**
+## Fediverse
 
 The term is a portmanteau of "federation" and "universe". It's a is a network of interconnected computer servers that are independently hosted but can communicate with each other.
 
-## G
-
-**GitHub**
+## GitHub
 
 The brand name of an online platform for the development of open source software.
 
-**Glossary**
+## Glossary
 
 A list of words and terms and their explanations or translations, so something like this very page here.
 
-## H
-
-**Handle [ˈhæn.dl]**
+## Handle
 
 A means to contact and/or notify someone in the network by using his user name.
 
-**Hashtag [ˈhæʃtæɡ]**
+## Hashtag
 
-see →Tag
+see [Tag](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Glossary#tag)
 
-## L
-
-**Link**
+## Link
 
 Also called "hyperlink". A reference to a resource in the World Wide Web. This can be a website, a document, a video, an image, a sound or another kind of data file. Links are often underlined and appear in a different colour such as blue, so they can be recognised as such.
 
-## P
-
-**Post [pəʊst]**
+## Post
 
 A published contribution.
 
-## R
+## Release
 
-**Release [ɹɪˈliːs], m.,n.**
+In the world of IT it means a released software version.
 
-In the world of IT it means a released →software version.
-
-## T
-
-**Tag [tæɡ], n.**
+## Tag
 
 Also known as "hashtag". An especially marked keyword ("tag") for searching matching content in social networks. "Hash" means the number sign which is a prefix of those tags.
 
@@ -74,16 +58,12 @@ On ocelot.social-Networks you can use those tags in posts or contributions to pr
 
 Example: #world-peace
 
-## U
-
-**URL**
+## URL
 
 Short for Uniform Resource Locator, which generally means an Internet address. It starts by the access protocol – for example http, https or ftp – followed by the real address.
 
 Example: https://ocelot.social/login/
 
-## W
-
-**(World Wide) Web**
+## (World Wide) Web
 
 The World Wide Web – or just Web – is a subsystem of the Internet. It consists of so-called hypertext documents (for example written in the programming language HTML) that can be connected through links and which are transferred by means of communication protocols like HTTP or HTTPS.
