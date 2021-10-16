@@ -14,17 +14,17 @@ Only use images for which you have the rights to use. For licenced images adhere
 5. To delete the image click the `x` at the top right corner of the canvas.
 ### 3. Add a post title
 1. Insert the post title. Keep it short, relevant and informative. It can be 3 to 100 characters. The actual number of characters is shown below the input field.
-2. On saving the post, the post title becomes part of the post's page address (URL). For example, the title _A Paradise On Earth_ becomes  https://example.social/post/409c-960-6kj4-888/a-paradise-on-earth. If you modify the title the URL changes accordingly.
+2. On saving the post, the post title becomes part of the post's page address (URL). For example, the title _A Paradise On Earth_ becomes  https://ocelot.social/post/409c-960-6kj4-888/a-paradise-on-earth. If you modify the title the URL changes accordingly.
 ### 4. Add the main content
 #### 4.1 Adding and formatting text
 1. Enter the main content of your post in the text editor.
-2. Use the toolbar to format text, insert links and more. Find out more about it [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-the-Text-Editor). 
+2. Use the toolbar to format text, insert links and more. Find out more about it [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor). 
 #### 4.2 Embedding content (video and audio)
-[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Sharing-Video-or-Audio)
+[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Sharing-video-or-audio)
 #### 4.3 Mention other users
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 #### 4.4 Adding tags
-[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Using-Tags)
+[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags)
 ### 5. Save the post
 Click the `Save` button.
 ### 6. Visibility of posts
