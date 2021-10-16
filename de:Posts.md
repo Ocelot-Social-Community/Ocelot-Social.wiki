@@ -34,3 +34,10 @@ Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die
 
 ## Beitrag löschen
 Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die drei Punkte und wähle `Beitrag löschen`.
+
+## Beiträge filtern
+Auf der Beitragsübersicht kannst Du Beiträge nach den Benutzern filtern, denen Du folgst. Klick dazu auf den Filter-Button neben dem Suchfeld und danach auf `Benutzern, denen ich folge`.
+
+## Beiträge sortieren 
+Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
+* älteste/neuste (Datum der Veröffentlichung) 
