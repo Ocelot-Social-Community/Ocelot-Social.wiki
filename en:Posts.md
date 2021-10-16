@@ -37,3 +37,10 @@ All posts can be viewed by all users of the network, except the users who you bl
 
 ## Deleting a post
 On the post overview or on the post itself click the three dots and select `Delete post`.
+
+## Filtering posts
+On the post overview page you can filter posts by the users you follow. Click the filter button next to the search bar.
+
+## Sorting posts
+On the post overview page you can sort posts by:
+* newest/oldest (date of publication)
