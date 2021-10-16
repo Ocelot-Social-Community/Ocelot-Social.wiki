@@ -1,6 +1,6 @@
-# Comments of Posts
+# Comments
 
-You can comment your own or other user's comments.
+You can comment your own or other user's posts and comments.
 
 Please stick to your network's Code of Conduct in what you write. Rule of thumb: "Write as you would like to be written to".
 
