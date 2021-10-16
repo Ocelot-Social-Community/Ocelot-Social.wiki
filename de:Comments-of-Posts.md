@@ -23,7 +23,7 @@ Falls Du eigene Beiträge löschst, werden die zugehörigen Kommentare ebenfalls
 Falls Du Dein Benutzerkonto löschst, kannst Du wählen, ob alle Deine Kommentare auch gelöscht werden sollen. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Delete-User-Account).
 
 ## Kommentar melden
-Du kannst Kommentare der Moderation des Netzwerks melden. Mehr Infos (folgen).
+Du kannst Kommentare der Moderation des Netzwerks melden. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Report-a-Post-or-Comment).
 
 ## Kommentare des Benutzers Anonymus
 Einige Kommentare können als Benutzer _Anonymus_ zeigen. Mehr Infos (folgen).
