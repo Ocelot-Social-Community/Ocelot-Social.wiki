@@ -34,7 +34,7 @@ So installierst Du die App auf der Homeseite:
 1. Gib in Deinem Browser die Domain des Netzwerks ein (zum Beispiel ocelot.social).
 2. Bestätige die Frage, ob Du das Netzwerk auf der Homeseite hinzufügen möchtest.
 3. Das Logo des Netzwerks erscheint nun auf der Homeseite. Tippe es an, um zum Netzwerk zu gelangen.
-####iOS
+#### iOS
 Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iOS 12.2 - als sogenannte _Progressive Web App (PWA)_ auf dem Home-Bildschirm hinzufügen:
 1. Starte die Safari app.
 2. Gib die Domain des Netzwerks ein (zum Beispiel ocelot.social).
