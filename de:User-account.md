@@ -5,11 +5,11 @@ Je nach Konfiguration des Netzwerks kannst Du Dich:
 * nur auf Einladung eines bestehenden Benutzers registrieren.
 * nur auf Einladung des Administrators registrieren.
 ### Öffentliche Registrierung
-1. Öffne die Registrierungsseite: https://beispiel.social/registration/signup (ersetze _beispiel.social_ durch die entsprechende Domain)
+1. Öffne die Registrierungsseite: https://ocelot.social/registration/signup (ersetze _ocelot.social_ durch die entsprechende Domain)
 2. Folge den Anweisungen und stimme den Bedingungen des Betreibers zu.
 3. Ein Code wird an Deine E-Mail-Adresse gesendet, mit der Du Dein Benutzerkonto aktivieren kannst.
 ### Registrierung auf Einladung
-1. Klick auf den Einladungs-Link, den Du erhalten hast - oder klick auf https://beispiel.social/registration (ersetze _beispiel.social_ durch die entsprechende Domain) und folge den Anweisungen.
+1. Klick auf den Einladungs-Link, den Du erhalten hast - oder klick auf https://ocelot.social/registration (ersetze _ocelot.social_ durch die entsprechende Domain) und folge den Anweisungen.
 ### Hinweis
 Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen Benutzernamen kannst Du nach dem Einloggen in Deinen Kontoeinstellungen ändern.
 
@@ -39,14 +39,14 @@ Hier kannst Du Deine E-Mail-Adresse ändern.
 ### Sicherheit (Passwort ändern)
 Hier kannst Du Dein Passwort ändern.
 ### Privatsphäre
-Hier kannst Du einstellen, ob die von Dir empfohlenen Beiträge auf Deiner Profilseite für die anderen angemeldeten Nutzer sichtbar sein sollen. Mehr Infos.
+Hier kannst Du einstellen, ob die von Dir [empfohlenen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts) Beiträge auf Deiner Profilseite für die anderen angemeldeten Nutzer sichtbar sein sollen.
 ### Soziale Medien
 Hier kannst Du Links zu Deinen Präsenzen auf anderen Sozialen Netzwerken oder Websites anfügen.
 ### Stummgeschaltete Benutzer
-Hier sind die Nutzer aufgeführt, die Du stumm geschaltet hast, und Du kannst sie bei Bedarf entsperren. Mehr Infos.
+Hier sind die Nutzer aufgeführt, die Du [stumm geschaltet](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hast, und Du kannst sie bei Bedarf entsperren.
 ### Blockierte Benutzer
-Hier sind die Nutzer aufgeführt, die Du blockiert hast, und Du kannst sie bei Bedarf entsperren. Mehr Infos.
+Hier sind die Nutzer aufgeführt, die Du [blockiert](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hast, und Du kannst sie bei Bedarf entsperren.
 ### Drittanbieter
 Hier kannst du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Deine Daten erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt des Drittanbieters klickst.
 ### Daten löschen
-Hier kannst Du Dein Konto löschen. Mehr Infos.
+Hier kannst Du Dein [Konto löschen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-l%C3%B6schen).
