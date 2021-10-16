@@ -16,6 +16,7 @@ A profile page consists of:
 * number of followers
 * number of users the user follows
 * follow/unfollow button (on other user's profile pages only)
+* additional information (optional)
 * list of followers
 * list of users the user follows
 * social media links 
