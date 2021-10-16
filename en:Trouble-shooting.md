@@ -1,11 +1,11 @@
 # Trouble Shooting at Login
 If you cannot log into the network these tips can help you:
 ## "The login button is inactive or the login credentials disappear from the input fields when I click the Login button"
-This occurs if your browser is not compatible with the Ocelot.Social network. The network has functionalities which are not available at the Edge browser, with some versions of Internet Explorer (especially as well as older versions of browsers, especially on MacOS and Linux, or if you use an device with an old operating system that no longer gets browser updates.
+This occurs if your browser is not compatible with the ocelot.social network. The network has functionalities which are not available at the Edge browser, with some versions of Internet Explorer (especially as well as older versions of browsers, especially on MacOS and Linux, or if you use an device with an old operating system that no longer gets browser updates.
 
 **Solution**: Update your browser, use the latest version of Firefox, Chrome or Opera or use a device with a contemporary operating system.
 ## "I forgot my password"
-1. Go to the login page: https://domain.org/login (replace _domain.org_ by the actual domain).
+1. Go to the login page: https://ocelot.social/login (replace _ocelot.social_ by the actual domain).
 2. Click the link `Forgot password`.
 3. Enter the e-mail address of your user account.
 4. Click on `Request e-mail`.
