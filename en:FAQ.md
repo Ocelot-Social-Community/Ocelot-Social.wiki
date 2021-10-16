@@ -1,7 +1,9 @@
 # Frequently asked questions (FAQ)
 
-**General:**
+**Features:**
 * [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
+* [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
+* [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app-for-this-network)
 
 **Contributing and promoting:**
 * [How can I help as a software developer?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-help-as-a-software-developer)
@@ -13,6 +15,25 @@
 * **Not for profit**: Ocelot.social is non-profit, serving the public good. The network is developed and maintained by a non-profit association located in Germany, assisted by open source contributors around the world.
 * **Privacy**: Although you can have a free account we don’t sell your data to advertisers neither do we create any user profile based on your online behaviour.
 * **Funded by donations**: This network is funded by donations which means that you may or may not give some love back by a donation or by other ways of contributing.
+
+### In what languages is the network available?
+* Dutch
+* English
+* French
+* German
+* Italian
+* Polish
+* Portuguese
+* Russian
+* Spanish
+
+### Is there a mobile app for this network?
+There is no dedicated app for it yet. However, there are some other options:
+#### Android
+If you use a smartphone with Android you can install the network as _Progressive Web App (PWA)_. This is how it works:
+1. Type the domain of our network into the browser of your smartphone (e.g. ocelot.social).
+2. Confirm the question if you like to add the network to the Home screen.
+3. Now you see the network's logo on your Home screen. Tap on it to get into the network.
 
 ### How can I help as a software developer?
 We are excited to work with you! [Click here](https://ocelot-social.herokuapp.com/en/dev-community) for details.
