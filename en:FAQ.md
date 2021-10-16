@@ -3,7 +3,7 @@
 **General:**
 * [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
 
-**Contribution and promoting:**
+**Contributing and promoting:**
 * [What can I do to promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#what-can-i-do-to-promote-ocelotsocial)
 
 
