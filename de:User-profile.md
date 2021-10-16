@@ -24,7 +24,7 @@ Eine Profilseite besteht aus:
 * Beiträge, die der Benutzer kommentiert hat
 * Beiträge, die der Benutzer empfohlen hat (sichtbar, falls die Option in seinen Kontoeinstellungen aktiviert ist)
 
-Einige dieser Angaben kann der Benutzer in seinen Kontoeinstellungen ändern.
+Einige dieser Angaben kann der Benutzer in seinen [Kontoeinstellungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#kontoeinstellungen) ändern.
 
 ## Profilbild ändern
 Klick auf Dein Profilbild und wähle eine Bilddatei (erlaubtes Dateiformat: GIF, JPG oder PNG) von Deinem Computer aus. Stelle sicher, dass es  den Verhaltenskodex einhält.
