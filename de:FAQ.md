@@ -1,8 +1,8 @@
 # Häufig gestellte Fragen (FAQ)
 
 **Funktionen:**
-* [Welche Funktionen hat dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-funktionen-hat-dieses-netzwerk)
 * [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
+* [Welche Funktionen hat dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-funktionen-hat-dieses-netzwerk)
 * [In welchen Sprachen ist das Netzwerk verfügbar?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
 * [Welche Browser werden empfohlen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-browser-werden-empfohlen)
 * [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
@@ -13,14 +13,14 @@
 * [Was kann ich tun, um ocelot.social bekannter zu machen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#was-kann-ich-tun-um-ocelotsocial-bekannter-zu-machen)
 
 
-## Welche Funktionen hat dieses Netzwerk?
-Die Antwort findest Du auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/#network-features).
-
 ## Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?
 * **Open Source**: Der Programmiercode dieses Netzwerks ist quelloffen. Der Code ist somit öffentlich verfügbar und kann jederzeit überprüft, kopiert, verwendet, geändert und weiterentwickelt werden. Du kannst Dich aktiv als Entwicklerin/Entwickler oder Übersetzerin/Übersetzer an der Verbesserung und Weiterentwicklung beteiligen.
 * **Gemeinnützig**: Ocelot.social ist nichtkommerziell, sondern gemeinnützig. Es wird von einem gemeinnützigen Verein mit Sitz in Deutschland entwickelt und gepflegt, beteiligt sind auch ehrenamtliche Software-Entwickler aus zahlreichen Ländern.
 * **Datenschutz**: Obwohl Du im Netzwerk kostenlos mitmachen kannst, werden Deine Daten nicht an Werbetreibende verkauft. Wir erstellen deswegen auch keine Nutzerprofile.
 * **Spendenfinanziert**: Die Software ist spendenbasiert, das heißt, Du kannst einen Ausgleich in Form einer Spende oder einer Mithilfe geben.
+
+## Welche Funktionen hat dieses Netzwerk?
+Die Antwort findest Du auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/#network-features).
 
 ## In welchen Sprachen ist das Netzwerk verfügbar?
 * Deutsch
