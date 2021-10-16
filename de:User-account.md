@@ -2,7 +2,7 @@
 ## Benutzerkonto erstellen
 Je nach Konfiguration des Netzwerks kannst Du Dich:
 * direkt registrieren.
-* nur auf Einladung einer bestehenden Benutzerin / eines Benutzers registrieren.
+* nur auf Einladung eines bestehenden Benutzers registrieren.
 * nur auf Einladung des Administrators registrieren.
 ### Öffentliche Registrierung
 1. Öffne die Registrierungsseite: https://beispiel.social/registration/signup (ersetze _beispiel.social_ durch die entsprechende Domain)
@@ -26,7 +26,7 @@ Klick in in der Kopfleiste auf dein Profilbild (oder die Initialen) und wähle `
 ### Deine Daten
 Hier kannst Du folgendes bearbeiten:
 * Deinen Profilnamen *1)
-* Deinen eindeutigen Benutzernamen *1)
+* Deinen Benutzernamen *1)
 * Deinen Standort (optional) *2)
 * Deine Zusatzinformationen (optional)
 
