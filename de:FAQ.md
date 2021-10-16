@@ -1,6 +1,7 @@
 # Häufig gestellte Fragen (FAQ)
 
 **Funktionen:**
+* [Welche Funktionen hat dieses Netzwerk?]()
 * [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
 * [In welchen Sprachen ist das Netzwerk verfügbar?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
 * [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
@@ -9,6 +10,10 @@
 * [Wie kann ich als Softwareentwickler mitmachen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-als-software-entwickler-mitmachen)
 * [Wie kann ich spenden?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-spenden)
 * [Was kann ich tun, um ocelot.social bekannter zu machen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#was-kann-ich-tun-um-ocelotsocial-bekannter-zu-machen)
+
+
+## Welche Funktionen hat dieses Netzwerk?
+Die Antwort findest Du auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/#network-features).
 
 ## Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?
 * **Open Source**: Der Programmiercode dieses Netzwerks ist quelloffen. Der Code ist somit öffentlich verfügbar und kann jederzeit überprüft, kopiert, verwendet, geändert und weiterentwickelt werden. Du kannst Dich aktiv als Entwicklerin/Entwickler oder Übersetzerin/Übersetzer an der Verbesserung und Weiterentwicklung beteiligen.
@@ -44,10 +49,10 @@ Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iO
 6. Das Logo des Netzwerks erscheint nun auf der Homeseite. Tippe es an, um zum Netzwerk zu gelangen.
 
 ## Wie kann ich als Softwareentwickler mitmachen?
-Wir freuen uns, mit dir zu arbeiten! [Klick hier](https://ocelot-social.herokuapp.com/dev-community) für mehr Infos.
+Wir freuen uns, mit dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
 
 ## Wie kann ich spenden?
-Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. [Klick hier](https://ocelot-social.herokuapp.com/donations) für weitere Angaben.
+Deine Spende ist sehr willkommen and hilft, die Software des Netzwerks zu erweitern und verbessern. Auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/donations) findest Du weitere Angaben.
 
 ## Was kann ich tun, um ocelot.social bekannter zu machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
