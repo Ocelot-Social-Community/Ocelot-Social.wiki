@@ -2,7 +2,7 @@
 Jeder Benutzer des Netzwerks hat eine Profilseite, die von allen im Netzwerk gesehen werden kann.
 
 ## Benutzerprofil anschauen
-Klick auf einen Benutzernamen, um das Profil des Benutzers anzuschauen.
+Klick auf einen Benutzernamen, um auf die Profilseite des Benutzers zu gelangen.
 
 Um Dein eigenes Profil zu sehen, klick aufs kleine Profilbild in der Kopfzeile und wähle `Mein Profil`.
 
