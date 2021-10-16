@@ -28,8 +28,12 @@ On the top bar click on your profile image (or the initials if there is no image
 This is where you you can edit:
 * your profile name
 * your unique user name
-* your location
-* additional information
+* your location (optional) *1
+* additional information (optional)
+
+Notices:
+*1: By adding your location you make it easier for users to connect with you. You can either publish your city and your state, your country or nothing at all. For better privacy only publish your state or your nation or no location at all.
+
 ### Your e-mail
 This is where you can change your e-mail address.
 ### Security (change password)
@@ -37,12 +41,12 @@ This is where you can change your password.
 ### Privacy
 This is where you can define if the posts that you shouted should be disclosed on your profile page to other registered users. More information.
 ### Social media
-This is where you can add links to your profile page on other social networks or websites.
+This is where you can add links to your profile page of your social networks or websites.
 ### Muted users
 The users muted by you are listed here and you can unmute them if needed. More information.
 ### Blocked users
 The users blocked by you are listed here and you can unblock them if needed. More information.
 ### Third party providers
-Here you can select if content by third party providers such as Facebook, YouTube, etc. should be embedded or not. The default setting `No thanks` means more privacy for you since those providers only get your data if you click on the content.
+Here you can select if content by third party providers such as Facebook, YouTube, etc. should be embedded in posts and comments or not. The default setting `No thanks` means more privacy for you since those providers get your data only once you click on the content.
 ### Delete data
 This is where you can delete your user account. More information.
