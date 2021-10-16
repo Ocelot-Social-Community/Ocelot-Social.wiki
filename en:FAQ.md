@@ -6,7 +6,7 @@
 * [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
 * [Which browsers are recommended?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#which-browsers-are-recommended)
 * [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
-* [Is this network accessible for people with a disability?]()
+* [Is this network accessible for people with a disability?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-this-network-accessible-for-people-with-a-disability)
 
 **Contributing and promoting:**
 * [How can I report a bug?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
