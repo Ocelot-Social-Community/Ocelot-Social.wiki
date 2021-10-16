@@ -1,4 +1,4 @@
-# How to use the text editor
+# Text editor
 Ocelot.Social networks feature a simple text editor that helps you creating your posts and comments, formatting text, inserting links and more.
 ## 1. Toolbar
 The toolbar provides you with functions to format your text and insert links. You can use keyboard shortcuts and markdown code too. Click the question mark next to the toolbar to get more explanations.
