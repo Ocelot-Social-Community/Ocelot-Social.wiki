@@ -26,4 +26,4 @@ Falls Du Dein [Benutzerkonto löschst](https://github.com/Ocelot-Social-Communit
 Du kannst Kommentare der Moderation des Netzwerks [melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting#melden-von-beitr%C3%A4gen-und-kommentaren).
 
 ## Kommentare des Benutzers Anonymus
-Einige Kommentare können als Benutzer _Anonymus_ zeigen. Mehr Infos (folgen).
+Einige Kommentare können als Benutzer _Anonymus_ zeigen. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Anonymous).
