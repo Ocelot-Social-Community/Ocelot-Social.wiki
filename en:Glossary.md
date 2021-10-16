@@ -8,7 +8,7 @@ It's a list of of people who are discriminated against people who are not listed
 
 ## Bug
 
-An error in the code of a →software that makes users and developers angry. Should you discover a bug in the network please report it to the support staff.
+An error in the code of a software that makes users and developers angry. Should you discover a bug in the network please report it to the support staff.
 
 ## FAQ
 
