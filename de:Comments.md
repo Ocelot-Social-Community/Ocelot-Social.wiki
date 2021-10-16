@@ -7,7 +7,7 @@ Halte Dich bei dem, was Du schreibst, an den Verhaltenscodex des Netzwerks. Faus
 ## Kommentar schreiben
 Klick ins leere Kommentarfeld, schreib Deinen Kommentar und klick auf `Kommentieren`. Du kannst den Texteditor verwenden, um deinen Text zu formatieren, und [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) einfügen, um Benutzer zu erwähnen und benachrichtigen.
 
-Falls das Kommentieren gesperrt ist, dann liegt das daran, dass Du den Autor des Beitrags oder der Autor Dich gesperrt hat. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mute-and-Block).
+Falls das Kommentieren gesperrt ist, dann liegt das daran, dass Du den Autor des Beitrags oder der Autor Dich [gesperrt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hat.
 
 ## Auf Kommentare antworten
 Klick auf den `Antworten`-Knopf unterhalb des Kommentars, damit der Benutzername dieses Benutzers als Erwähnung in Deinen Kommentar übernommen und er benachrichtigt wird. Weitere [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) kannst Du von Hand hinzufügen.
@@ -20,13 +20,10 @@ Du kannst nur Deine eigenen Kommentare löschen. Klick dazu auf die drei Punkte 
 
 Falls Du eigene Beiträge löschst, werden die zugehörigen Kommentare ebenfalls gelöscht, auch die von anderen Benutzern.
 
-Falls Du Dein Benutzerkonto löschst, kannst Du wählen, ob alle Deine Kommentare auch gelöscht werden sollen. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Delete-User-Account).
+Falls Du Dein [Benutzerkonto löschst](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-l%C3%B6schen), kannst Du wählen, ob alle Deine Kommentare auch gelöscht werden sollen.
 
 ## Kommentar melden
-Du kannst Kommentare der Moderation des Netzwerks melden. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Report-a-Post-or-Comment).
+Du kannst Kommentare der Moderation des Netzwerks [melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting#melden-von-beitr%C3%A4gen-und-kommentaren).
 
 ## Kommentare des Benutzers Anonymus
 Einige Kommentare können als Benutzer _Anonymus_ zeigen. Mehr Infos (folgen).
-
-
-
