@@ -21,3 +21,28 @@ You can change your e-mail address, password and display name and unique usernam
 4. If you like to delete your posts and comments please select those options. If you let them stay in the network they will get the user name _Anonymous_. 
 5. Enter the mentioned character string into the input field.
 6. Click `Delete data`.
+
+## Account settings
+On the top bar click on your profile image (or the initials if there is no image) and select `Settings`. The settings are split into the following sections:
+### Your data
+This is where you you can edit:
+* your profile name
+* your unique user name
+* your location
+* additional information
+### Your e-mail
+This is where you can change your e-mail address.
+### Security (change password)
+This is where you can change your password.
+### Privacy
+This is where you can define if the posts that you shouted should be disclosed on your profile page to other registered users.
+### Social media
+This is where you can add links to your profile page on other social networks or websites.
+### Muted users
+The users muted by you are listed here and you can unmute them if needed. More information.
+### Blocked users
+The users blocked by you are listed here and you can unblock them if needed. More information.
+### Third party providers
+Here you can select if content by third party providers such as Facebook, YouTube, etc. should be embedded or not. The default setting `No thanks` means more privacy for you since those providers only get your data if you click on the content.
+### Delete data
+This is where you can delete your user account. More information.
