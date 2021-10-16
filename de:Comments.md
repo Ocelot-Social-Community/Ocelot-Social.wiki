@@ -1,6 +1,6 @@
-# Kommentare von Beiträgen
+# Kommentare
 
-Du kannst die Beiträge von Dir und anderen Benutzern kommentieren.
+Du kannst die Beiträge und Kommentare von Dir und anderen Benutzern kommentieren.
 
 Halte Dich bei dem, was Du schreibst, an den Verhaltenscodex des Netzwerks. Faustregel: "Schreib so, wie auch Du angeschrieben werden möchtest."
 
