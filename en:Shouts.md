@@ -2,7 +2,7 @@
 ## What are shouts?
 Recommendations are called _shouts_. Every single post features a shout button (megaphone) for recommending the post to the community. 
 
-The number of shouts of a post is shown on the post preview, post page and search results preview.
+The number of shouts of a post is shown on the post preview, post page and search results preview, so users can see how often a posts has been shouted.
 
 ## Shouting a post
 Click the shout button on the post.
