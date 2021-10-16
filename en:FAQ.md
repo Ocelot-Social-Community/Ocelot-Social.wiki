@@ -8,7 +8,7 @@
 * [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
 
 **Contributing and promoting:**
-* [How can I report a bug?]()
+* [How can I report a bug?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
 * [How can I help as a software developer?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-help-as-a-software-developer)
 * [How can I make a donation?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-make-a-donation)
 * [How can I promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-promote-ocelotsocial)
