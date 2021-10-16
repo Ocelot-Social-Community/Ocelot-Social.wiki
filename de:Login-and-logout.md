@@ -1,6 +1,6 @@
 # Einloggen und Ausloggen
 ## Wie einloggen?
-Wenn Du schon als Benutzerin/Benutzer registriert bist, kannst Du auf https://beispiel.social/login (ersetze _beispiel.social_ durch die betreffende Domain) und Deine E-Mail-Adresse und Dein Passwort eingeben.
+Wenn Du schon als Benutzerin/Benutzer registriert bist, kannst Du auf https://ocelot.social/login (ersetze _ocelot.social_ durch die betreffende Domain) und Deine E-Mail-Adresse und Dein Passwort eingeben.
 
 Hast Du Dein Passwort vergessen? Dann lies unsere [Problemlösungs-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting#ich-hab-das-passwort-vergessen).
 
