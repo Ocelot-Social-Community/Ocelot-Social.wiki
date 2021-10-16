@@ -1,7 +1,9 @@
 # Einloggen und Ausloggen
 ## Wie einloggen?
-Wenn Du schon als Benutzerin/Benutzer registriert bist, kannst Du auf https://beispiel.social/login (ersetze _beispiel.social_ durch die betreffende Domain) und Deine E-Mail-Adresse und Dein Passwort eingeben. 
+Wenn Du schon als Benutzerin/Benutzer registriert bist, kannst Du auf https://beispiel.social/login (ersetze _beispiel.social_ durch die betreffende Domain) und Deine E-Mail-Adresse und Dein Passwort eingeben.
 
-Klick [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Account-Registration), um zu erfahren, wie Du ein Benutzerkonto erstellen kannst.
-## Wie ausloggen?
+Hast Du Dein Passwort vergessen? Dann lies unsere [Problemlösungs-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting#ich-hab-das-passwort-vergessen).
+
+Möchtest Du ein Benutzerkonto erstellen, dann [klick hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Account-Registration).
+
 Wenn Du eingeloggt bist, dann klick aufs Profilbild in der rechten oberen Ecke und wähle `Abmelden`.
