@@ -61,39 +61,6 @@ If you use an iPhone or iPad you can add the network as a link or - as of iOS 12
 
 Now the logo of the network is on your Home screen. Tap on it to get into the network.
 
-### How can I report a bug?
-By reporting a bug (= an error) you contribute to the quality of this network. Here is how you can report a bug:
-1. Before you report an error please check on [GitHub](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues) if the error has already been reported. Just skip this step if you not familiar with GitHub.
-2. There are several ways to report an error:
-
-#### a) GitHub
-GitHub is the development platform for our open source software. This is how you can report a bug:
-1. Visit our [issues list](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues) on GitHub.
-2. Enter a keyword in the search field to check if the bug has already been reported.
-3. If it has not been reported click on the button `New Issue`.
-4. Log into GitHub – or create a user account if you don't have any yet.
-5. On the line _Bug Report_ click on the button `Get started`.
-6. Enter a meaningful title.
-7. Complete the details in the text field. Leave the sections starting with special characters.
-8. Click on `Submit new issue`.
-9. Log out of GitHub.
-10. You can follow the status of development anytime and will be notified by e-mail about comments and changes of this issue.
-
-#### b) Discord
-If you have a Discord account then please report the bug in our Discord channel, see the link on our [official website](https://ocelot-social.herokuapp.com/en/dev-community).
-
-#### c) E-mail
-Please contact your network's support by e-mail providing these details:
-* What doesn’t work? Add a screenshot if possible.
-* When did the error occur (date, time)?
-* Where did the error occur, on which page or view?
-* What steps did you take until the error occurred?
-* Which browser and which version do you use?
-* What operating system and which version do you use?
-
-Many thanks for your help!
-
-
 ### How can I help as a software developer?
 We are excited to work with you! Check out our [official website](https://ocelot-social.herokuapp.com/en/dev-community).
 
