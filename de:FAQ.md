@@ -6,6 +6,7 @@
 * [In welchen Sprachen ist das Netzwerk verfügbar?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
 * [Welche Browser werden empfohlen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-browser-werden-empfohlen)
 * [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
+* [Ist das Netzwerk barrierefrei?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#ist-das-netzwerk-barrierefrei)
 
 **Mitmachen und Unterstützen:**
 * [Wie kann ich als Softwareentwickler mitmachen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-als-softwareentwickler-mitmachen)
@@ -60,6 +61,9 @@ Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iO
 4. Tippe auf die Option `Zum Home-Bildschirm`.
 5. Tippe auf `Hinzufügen`.
 6. Das Logo des Netzwerks erscheint nun auf der Homeseite. Tippe es an, um zum Netzwerk zu gelangen.
+
+## Ist das Netzwerk barrierefrei?
+Barrierefreiheit bezeichnet bei uns den Zugang zu unserem Netzwerk dergestallt, dass es auch von Menschen mit Beeinträchtigungen ohne Schwierigkeiten genutzt werden kann. Momentan ist unser Netzwerk leider noch nicht barrierefrei, aber wir arbeiten daran.
 
 ## Wie kann ich als Softwareentwickler mitmachen?
 Wir freuen uns, mit dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
