@@ -4,6 +4,7 @@
 * [What are the features?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#what-are-the-features)
 * [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
 * [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
+* [Which browsers are recommended?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#which-browsers-are-recommended)
 * [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app-for-this-network)
 
 **Contributing and promoting:**
@@ -31,7 +32,19 @@ You'll find the answer on our [official website](https://ocelot-social.herokuapp
 * Russian
 * Spanish
 
-### Is there a mobile appz?
+### Which browsers are recommended?
+The browser that works best with an ocelot.social network is **Firefox** by Mozilla. Less suitable, however, are the Edge browser and the Internet Explorer by Microsoft as well as old browser versions.
+
+We recommend to use Firefox for two main reasons:
+1. It is a free open-source browser developed by Mozilla, a non-profit organisation that promotes participation on the internet and takes data privacy seriously.
+2. There are technical requirements that only Firefox meets to 100% at this point (other browsers limit the number of posts you can see when scrolling down the page, for example).
+
+You are free to visit an ocelot.social network with other browsers! Firefox is the best technical fit at the moment but our developers do their best to make your experience as smooth as possible for any browser.
+
+Download and install Firefox for free at:
+https://www.mozilla.org/en-US/firefox/new/
+
+### Is there a mobile app?
 You can install any ocelot.social network as a _Progressive Web App (PWA) on your Home screen:
 #### Android
 1. Type the domain of our network into the browser of your smartphone (e.g. ocelot.social).
@@ -45,7 +58,7 @@ If you use an iPhone or iPad you can add the network as a link or - as of iOS 12
 4. Tap the option `Add to home screen`.
 5. Tap on `Add`.
 
-Now the logo of Human Connection is on your Home screen. Tap on it to get into the network.
+Now the logo of the network is on your Home screen. Tap on it to get into the network.
 ### How can I help as a software developer?
 We are excited to work with you! Check out our [official website](https://ocelot-social.herokuapp.com/en/dev-community).
 
