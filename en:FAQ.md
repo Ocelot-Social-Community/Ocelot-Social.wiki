@@ -34,7 +34,15 @@ If you use a smartphone with Android you can install the network as _Progressive
 1. Type the domain of our network into the browser of your smartphone (e.g. ocelot.social).
 2. Confirm the question if you like to add the network to the Home screen.
 3. Now you see the network's logo on your Home screen. Tap on it to get into the network.
+#### iOS
+If you use an iPhone or iPad you can add the network as a link or - as of iOS 12.2 - as a _Progressive Web App (PWA)_ on your home screen:
+1. Open the Safari app.
+2. Type in the domain of our network (e.g. ocelot.social).
+3. At the bottom tap on the share symbol.
+4. Tap the option `Add to home screen`.
+5. Tap on `Add`.
 
+Now the logo of Human Connection is on your Home screen. Tap on it to get into the network.
 ### How can I help as a software developer?
 We are excited to work with you! [Click here](https://ocelot-social.herokuapp.com/en/dev-community) for details.
 
