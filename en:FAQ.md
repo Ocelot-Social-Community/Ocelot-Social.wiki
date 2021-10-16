@@ -12,7 +12,7 @@
 * [How can I promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-promote-ocelotsocial)
 
 ### What are the features?
-[Click here](https://ocelot-social.herokuapp.com/en#network-features) for details.
+You'll find the answer on our [official website](https://ocelot-social.herokuapp.com/en#network-features).
 
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
@@ -47,10 +47,10 @@ If you use an iPhone or iPad you can add the network as a link or - as of iOS 12
 
 Now the logo of Human Connection is on your Home screen. Tap on it to get into the network.
 ### How can I help as a software developer?
-We are excited to work with you! [Click here](https://ocelot-social.herokuapp.com/en/dev-community) for details.
+We are excited to work with you! Check out our [official website](https://ocelot-social.herokuapp.com/en/dev-community).
 
 ### How can I make a donation?
-Your donation is very welcome and helps to enhance and improve the network. [Click here](https://ocelot-social.herokuapp.com/en/donations) for details.
+Your donation is very welcome and helps to enhance and improve the network. More information on our [official website](https://ocelot-social.herokuapp.com/en/donations).
 
 ### How can I promote ocelot.social?
 * Add the link [ocelot.social](https://ocelot.social) to your website.
