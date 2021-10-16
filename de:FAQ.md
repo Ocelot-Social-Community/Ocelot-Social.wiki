@@ -4,6 +4,7 @@
 * [Welche Funktionen hat dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-funktionen-hat-dieses-netzwerk)
 * [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
 * [In welchen Sprachen ist das Netzwerk verfügbar?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
+* [Welche Browser werden empfohlen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-browser-werden-empfohlen)
 * [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
 
 **Mitmachen und Unterstützen:**
@@ -31,6 +32,18 @@ Die Antwort findest Du auf unseren [offiziellen Website](https://ocelot-social.h
 * Portugiesisch
 * Russisch
 * Spanisch
+
+## Welche Browser werden empfohlen?
+Der Browser, der sich am besten für ocelot.oocial-Netzwerke eignet, ist **Firefox** von Mozilla. Wenig geeignet sind hingegen der Edge-Browser und der Internet Explorer von Microsoft, sowie alte Browser-Versionen.
+
+Firefox empfehlen wir vor allem aus zwei Gründen:
+1. Es handelt sich um einen kostenlosen Open-Source-Browser, der von Mozilla entwickelt wurde, einer gemeinnützigen Organisation, die die Teilnahme am Internet fördert und den Datenschutz ernst nimmt.
+2. Es gibt technische Anforderungen an ocelot.social, die nur Firefox zu 100% erfüllt. (Zum Beispiel beschränken andere Browser die Anzahl der Beiträge, die Du sehen kannst, wenn Du auf der Seite nach unten scrollst).
+
+Natürlich steht es Dir frei, ein ocelot.social-Netzwerk mit einem anderen Browser zu besuchen. Firefox ist aus technischer Sicht derzeit am besten geeignet. Wir tun unser Bestes, um Dein Nutzererlebnis mit jedem Browser Deiner Wahl so reibungslos wie möglich zu gestalten.
+
+Hier kannst du den kostenlosen Firefox-Browser herunterladen und installieren: 
+https://www.mozilla.org/de/firefox/new/
 
 ## Gibt es eine App für dieses Netzwerk?
 Ocelot.social-Netzwerke gibt es als sogenannte _Progressive Web App (PWA)_:
