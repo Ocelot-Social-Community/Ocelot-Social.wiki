@@ -20,3 +20,24 @@ Deine E-Mail-Adresse, Dein Passwort, Deinen Profilnamen und Deinen eindeutigen B
 4. Möchtest Du Deine Beiträge und/oder Kommentare auch löschen, dann wähle die entsprechenden Kästchen aus. Lässt Du sie im Netzwerk, erhalten sie den Profilnamen _Anonymus_.
 5. Gib die angegebene Zeichenfolge ins Eingabefeld ein.
 6. Klick auf `Daten löschen`.
+
+## Kontoeinstellungen
+Klick in in der Kopfleiste auf dein Profilbild (oder die Initialen) und wähle `Einstellungen`. Die Kontoeinstellungen sind in folgene Bereiche unterteilt:
+### Deine Daten
+Hier kannst Du Deinen Profilnamen, eindeutigen Benutzernamen, Standort und deine Zusatzinformationen bearbeiten.
+### Deine E-Mail
+Hier kannst Du Deine E-Mail-Adresse ändern.
+### Sicherheit (Passwort ändern)
+Hier kannst Du Dein Passwort ändern.
+### Privatsphäre
+Hier kannst Du einstellen, ob die von Dir empfohlenen Beiträge auf Deiner Profilseite für die anderen angemeldeten Nutzer sichtbar sein sollen. Mehr Infos.
+### Soziale Medien
+Hier kannst Du Links zu Deinen Präsenzen auf anderen Sozialen Netzwerken oder Websites anfügen.
+### Stummgeschaltete Benutzer
+Hier sind die Nutzer aufgeführt, die Du stumm geschaltet hast, und Du kannst sie bei Bedarf entsperren. Mehr Infos.
+### Blockierte Benutzer
+Hier sind die Nutzer aufgeführt, die Du blockiert hast, und Du kannst sie bei Bedarf entsperren. Mehr Infos.
+### Drittanbieter
+Hier kannst du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Daten von Dir erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt klickst.  
+### Daten löschen
+Hier kannst Du Dein Konto löschen. Mehr Infos.
