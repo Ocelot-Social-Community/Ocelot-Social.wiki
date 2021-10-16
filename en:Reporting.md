@@ -4,7 +4,7 @@ You can report posts or comments that violate the network's rules to the moderat
 1. Check if the post or comment violates the Terms of Use or the Code of Conduct from your point of view.
 2. On the post or comment click the three dots and select `Report post` respectively `Report comment`.
 3. Select the category of violation.
-4. Click the `Report` button to notify the moderators.
+4. Click the `Send report` button to notify the moderators.
 ## Reporting a user
 You can report users who violate the network's rules to the moderation.
 1. Check if the user violates the Terms of Use or the Code of Conduct from your point of view.
