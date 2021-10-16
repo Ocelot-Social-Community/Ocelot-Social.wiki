@@ -6,6 +6,7 @@
 * [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
 * [Which browsers are recommended?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#which-browsers-are-recommended)
 * [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
+* [Is this network accessible for people with a disability?]()
 
 **Contributing and promoting:**
 * [How can I report a bug?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
@@ -60,6 +61,9 @@ If you use an iPhone or iPad you can add the network as a link or - as of iOS 12
 5. Tap on `Add`.
 
 Now the logo of the network is on your Home screen. Tap on it to get into the network.
+
+### Is this network accessible for people with a disability?
+Accessibility means the hurdleless access and use of our network for people with disabilities. Unfortunately, our network is not quite accessible and we are working on it.
 
 ### How can I help as a software developer?
 We are excited to work with you! Check out our [official website](https://ocelot-social.herokuapp.com/en/dev-community).
