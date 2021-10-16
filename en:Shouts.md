@@ -8,7 +8,9 @@ The number of shouts of a post is shown on the post preview, post page and searc
 Click the shout button on the post.
 
 ## Viewing shouted posts
-On the profile page you can view the posts that you shouted. Other users can view them too if you activated the option on the privacy page of your account settings. You can view the shouted posts of other users on their profile page accordingly.
+On the profile page you can view the posts that you shouted. Other users can view them too if you activated the option on the privacy page of your account settings. 
+
+You can view the shouted posts of other users on their profile page accordingly.
 
 ## Deleting a shout
 On the post that you shouted click the shout button (megaphone). 
