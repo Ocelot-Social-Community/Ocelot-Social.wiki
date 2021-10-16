@@ -1,7 +1,8 @@
-# Beitrag erstellen
-## 1. Neuen Beitrag erstellen
+# Beiträge
+## Beitrag erstellen
+### 1. Neuen Beitrag erstellen
 Klick auf der Beitragsübersicht oder auf deiner Profilseite unten rechts auf den `+` Button, um den Beitragseditor zu starten.
-## 2. Beitragsbild (optional)
+### 2. Beitragsbild (optional)
 Ein Beitragsbild erleichtert es den Benutzern des Netzwerks, rasch zu erkennen, worum es beim entsprechenden Beitrag geht. 
 
 Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzierte Bilder, dann halte Dich an deren Lizenzbedingungen (z.B. Erwähnung der Bildquelle oder des Urhebers).
@@ -10,20 +11,26 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 3. Danach musst Du den Ausschnitt des Bildes anpassen: Klick den Rahmen des Ausschnitts an, ziehe ihn bei gedrückter Maustaste in die richtige Größe und lass die Maustaste los. Klick auf den `Bestätigen`-Button.
 4. Falls das Bild für andere Menschen unangemessen sein könnte, obwohl es dem Verhaltenskodex entspricht, kannst du es mit einem Klick auf das Kästchen unterhalb des Bildes unscharf machen. Dadurch wird es in der Beitragsvorschau wie auch auf der Beitragsseite unscharf dargestellt.
 5. Falls Du das Bild verwerfen möchtest, klick oben rechts auf den Button mit dem `x`.
-## 3. Beitragstitel anfügen
+### 3. Beitragstitel anfügen
 1. Gib einen passenden Beitragstitel ein. Halte ihn kurz, relevant und informativ. Erlaubt sind 3 bis 100 Zeichen. Die aktuelle Anzahl Zeichen wird unter dem Eingabefeld angezeigt.
 2. Der Beitragstitel wird beim Speichern des Beitrags zum Bestandteil der Seitenadresse (URL). Beispielsweise wird der Titel _Paradies auf Erden_ zu https://beispiel.social/post/409c-960-6kj4-888/paradies-auf-erden. Ändert der Beitragstitel, so ändert entsprechend auch die URL.
-## 4. Hauptinhalt anfügen
-### 4.1 Text anfügen und formatieren
+### 4. Hauptinhalt anfügen
+#### 4.1 Text anfügen und formatieren
 1. Gib den Text des Beitrags ins Textfeld ein.
 2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Using-the-Text-Editor).
-### 4.2. Inhalte von Dritten einbetten (Videos)
+#### 4.2. Inhalte von Dritten einbetten (Videos)
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-Video-or-Audio).
-### 4.3. Benutzer erwähnen
+#### 4.3. Benutzer erwähnen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
-### 4.4. Tags anfügen
+#### 4.4. Tags anfügen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Using-Tags).
-## 5. Beitrag speichern
+### 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
-## 6. Sichtbarkeit von Beiträgen
+### 6. Sichtbarkeit von Beiträgen
 Die Beiträge können von allen Benutzern des Netzwerks gesehen werden, außer von denjenigen, die Du blockiert hast.
+
+## Beitrag bearbeiten
+Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die drei Punkte und wähle `Beitrag bearbeiten`.
+
+## Beitrag löschen
+Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die drei Punkte und wähle `Beitrag löschen`.
