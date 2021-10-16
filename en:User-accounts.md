@@ -6,7 +6,7 @@ Depending on the network configuration you can:
 * register if invited by an existing user
 * register if invited by the administrator
 ### Direct registration
-1. Enter the URL: https://example.org/registration/signup (replace _example.org_ by the actual domain).
+1. Enter the URL: https://example.social/registration/signup (replace _example.social by the actual domain).
 2. Follow the instructions and agree to the terms and conditions of the network operator.
 3. An activation code will be sent to you by e-mail by which you can activate your account.
 ### Registration by invitation
