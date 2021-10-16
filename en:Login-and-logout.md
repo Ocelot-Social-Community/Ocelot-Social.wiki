@@ -1,4 +1,4 @@
-# Login and Logout
+# Login and logout
 ## How to login
 As a registered user, you can login at https://example.social/login (replace example.social by the actual domain) using your e-mail address and your password.
 
