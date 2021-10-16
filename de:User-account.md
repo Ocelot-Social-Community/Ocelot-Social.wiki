@@ -1,4 +1,4 @@
-# Benutzerkonten
+# Benutzerkonto
 ## Benutzerkonto erstellen
 Je nach Konfiguration des Netzwerks kannst Du Dich:
 * direkt registrieren.
