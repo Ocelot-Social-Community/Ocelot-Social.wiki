@@ -45,3 +45,9 @@ On the post overview page you can filter posts by the users you follow. Click th
 ## Sorting posts
 On the post overview page you can sort posts by:
 * newest/oldest (date of publication)
+
+## Shouting (recommending) a post
+To learn how to recommend posts see the [shouts page](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Shouts).
+
+## Reporting a post
+If you like to report a post to the moderation please read the page on [reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting).
