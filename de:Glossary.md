@@ -18,7 +18,7 @@ Neudeutsch für einen Fehler, der sich in der Software eingenistet hat und sowoh
 
 [tʃeɪnd͡ʒ lɒɡ], n.
 
-Englisch für Änderungsprotokoll. Dieses verrät Dir die wichtigsten Dinge, die an der Software geändert wurden. Das Changelog von ocelot.social findest Du über den Link "Änderungen & Verlauf" in der Fußzeile jeder Seite.
+Englisch für Änderungsprotokoll. Dieses verrät Dir die wichtigsten Dinge, die an der Software geändert wurden. Das Changelog von ocelot.social findest Du, wenn Du in der Fußzeile einer Seite auf die Versionsnummer klickst.
 
 ## FAQ
 
