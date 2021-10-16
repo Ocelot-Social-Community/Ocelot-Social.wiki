@@ -28,9 +28,8 @@
 * Spanish
 
 ### Is there a mobile app for this network?
-There is no dedicated app for it yet. However, there are some other options:
+You can install any ocelot.social network as a _Progressive Web App (PWA) on your Home screen:
 #### Android
-If you use a smartphone with Android you can install the network as _Progressive Web App (PWA)_. This is how it works:
 1. Type the domain of our network into the browser of your smartphone (e.g. ocelot.social).
 2. Confirm the question if you like to add the network to the Home screen.
 3. Now you see the network's logo on your Home screen. Tap on it to get into the network.
