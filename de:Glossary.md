@@ -66,17 +66,17 @@ m.
 
 Auch "Hyperlink" genannt. Ein Verweis auf eine Datei im World Wide Web. Das kann eine Webseite sein, ein Dokument, ein Video, eine Bild-, Ton- oder andere Datei. Links sind oft unterstrichen oder erscheinen in einer anderen Farbe, damit sie als solche erkannt werden können. Ein Link ist weder links noch rechts und von daher unpolitisch. Dennoch kann er irgendwo stehen und Dich durchaus auch zu politischen Inhalten führen.
 
-## Pos
+## Post
 
 [pəʊst], m.
 
-Neudeutsch für Beitrag oder auch Veröffentlichung. Das entsprechende Verb heisst posten. Auch wenn der Begriff vom dem Gelben Riesen her stammt, hat er in einem digitalen Medium wie ocelot.social nur noch entfernt mit Postboten zu tun.
+Neudeutsch für Beitrag oder Veröffentlichung. Das entsprechende Verb heißt "posten". Auch wenn der Begriff vom Gelben Riesen her stammt, hat er in einem digitalen Medium wie ocelot.social nur noch entfernt mit Postboten zu tun.
 
 ## Release
 
 [ɹɪˈliːs], m.,n.
 
-Bezeichnet in der Informatik eine Veröffentlichung einer Software-Version. "To release" im Englischen bedeutet "loslassen". Es ist also das, was auf die Benutzerinnen und Benutzer losgelassen wird.
+Bezeichnet in der Informatik die Veröffentlichung einer Software-Version. "To release" im Englischen bedeutet "loslassen". Es ist also das, was auf die Benutzerinnen und Benutzer losgelassen wird.
 
 ## Tag
 
@@ -86,13 +86,13 @@ Auch bekannt unter "Hashtag". Ein Begriff aus dem Englischen, der eine Markierun
 
 Auf unserem Netzwerk kannst Du Tags in Deinen Beiträgen oder Kommentaren nutzen, um anderen Nutzern eine Stichwortsuche mit nur einen Klick zu ermöglichen.
 
-Beispiel: #menschheitsfamilie
+Beispiel: #ocelotsocial
 
 ## URL
 
 [uːʔɛʁˈʔɛl], f., m.
 
-Das Kürzel URL (engl. für Uniform Resource Locator) steht im allgemeinen Sprachgebrauch für eine Internetadresse. Sie beginnt mit der Zugriffsmethode – zum Beispiel http, https oder ftp – gefolgt von der eigentlichen Adresse.
+Das Kürzel URL (engl. für _Uniform Resource Locator_) steht im allgemeinen Sprachgebrauch für eine Internetadresse. Sie beginnt mit der Zugriffsmethode – zum Beispiel http, https oder ftp – gefolgt von der eigentlichen Adresse.
 
 Beispiel: https://ocelot.social/login
 
