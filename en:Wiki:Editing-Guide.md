@@ -34,8 +34,5 @@ Always add an edit message in English before saving the page. Examples: info on 
 ### Wiki homepage
 This page contains an index grouped by language.
 
-### User Guide index page
-This page is language specific.
-
-### Single pages
+### All other pages
 These pages are language specific, see the naming rules.
