@@ -1,7 +1,7 @@
 # Benutzeranleitung
 
 ## Allgemein
-* [Häufig gestellte Fragen (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ)
+* [Häufige Fragen (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ)
 * [Abkürzungen und Begriffe (Glossar)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Glossary)
 * [Probleme lösen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting)
 
