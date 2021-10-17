@@ -20,8 +20,8 @@ Der Seiteninhalt einschließlich der Überschriften ist sprachspezifisch. Ausnah
 
 Der Seiteninhalt ist auf diesem GitHub-Repository betreiberneutral. Verwende die Marke _ocelot.social_, wenn du einen Netzwerknamen nennen möchtest.
 
-### Edit message
-Ergänze vor dem Speichern die "Edit message" mit einem kurzen Hinweis auf Englisch. Beispiele: info on hashtags added / typo
+### Bearbeitungskommentar
+Ergänze vor dem Speichern die "Edit message" mit einem kurzen Kommentar auf Englisch. Beispiele: "info on hashtags added" oder "typo"
 
 ### Änderungen und Übersetzungen
 * Änderst Du **den Inhalt einer Seite**, so aktualisiere auch den Inhalt der anderen Sprachen.
