@@ -20,7 +20,7 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
 3. Falls Du keine Emojis direkt eingeben kannst, dann kopiere Sie aus dem Internet, zum Beispiel von [Emojipedia](https://emojipedia.org/).
 #### 4.2. Inhalte von Dritten einbetten (Videos)
-Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-video-or-audio#videos-und-audiodateien-teilen).
+Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-video-or-audio).
 #### 4.3. Benutzer erwähnen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
 #### 4.4. Tags anfügen
