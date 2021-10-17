@@ -17,8 +17,8 @@
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
 * **Not for profit**: Ocelot.social is non-profit, serving the public good. The network is developed and maintained by a non-profit association located in Germany, assisted by open source contributors around the world.
-* **Privacy**: Although you can have a free account we don’t sell your data to advertisers neither do we create any user profile based on your online behaviour.
-* **Funded by donations**: This network is funded by donations which means that you may or may not give some love back by a donation or by other ways of contributing.
+* **Privacy**: Your data won't be sold to advertisers neither are any user profile created based on your online behaviour (depending on the network operator).
+* **Funded by donations**: The ocelot.social software is funded by donations which means that you may or may not give some love back by a donation or by other ways of contributing.
 
 ### What are the features?
 You'll find the answer on our [official website](https://ocelot-social.herokuapp.com/en#network-features).
