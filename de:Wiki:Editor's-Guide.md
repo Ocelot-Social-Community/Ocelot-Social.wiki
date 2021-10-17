@@ -1,4 +1,4 @@
-# Anleitung für Editoren dieses Wiki
+# Anleitung für Editoren dieses Wikis
 Diese Anleitung ist für alle, die dieses Wiki bearbeiten oder übersetzen.
 
 ## Voraussetzungen
