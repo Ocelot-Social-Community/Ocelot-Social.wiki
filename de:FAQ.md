@@ -1,7 +1,9 @@
 # Häufige Fragen (FAQ)
 
-**Funktionen:**
+**Allgemeines:**
 * [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
+
+**Funktionen:**
 * [Welche Funktionen hat dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-funktionen-hat-dieses-netzwerk)
 * [In welchen Sprachen ist das Netzwerk verfügbar?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
 * [Welche Browser werden empfohlen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-browser-werden-empfohlen)
