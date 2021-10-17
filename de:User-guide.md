@@ -22,10 +22,10 @@
 * [Benachrichtigungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Notifications)
 * [Empfehlungen (Shouts)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts)
 * [Melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting)
-* [Suche](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
+* [Suchen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
 
 ## Benutzer
-* [Suche](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
+* [Suchen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
 * [Folgen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Following)
 * [Erwähnungen (Mentions)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions)
 * [Stummschalten and Blockieren](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking)
