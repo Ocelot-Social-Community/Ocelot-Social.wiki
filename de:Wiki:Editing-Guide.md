@@ -9,7 +9,7 @@ Diese Anleitung ist für alle, die dieses Wiki bearbeiten oder übersetzen.
 Bitte halte Dich an folgende Regeln:
 
 ### Seitennamen
-Alle Seiten (außer die Startseite des Wikis) haben einen Zweibuchstaben-Sprachcode gefolgt von einem Doppelpunkt und dem Seitennamen **in Englisch**. Das ermöglicht das Finden der spezifischen Seiten, um sie zu übersetzen.
+Alle Seiten (außer die Startseite des Wikis) haben einen Zweibuchstaben-Sprachcode gefolgt von einem Doppelpunkt und dem Seitennamen **in Englisch**. Das ermöglicht das Finden der entsprechenden Seiten in einer anderen Sprache, zum Beispiel, um sie zu übersetzen.
 
 Beispiele:
 * en:User Guide
