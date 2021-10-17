@@ -1,5 +1,6 @@
 # Häufige Fragen (FAQ)
 
+## Übersicht
 **Allgemeines:**
 * [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
 
