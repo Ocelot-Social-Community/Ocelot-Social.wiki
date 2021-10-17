@@ -1,4 +1,4 @@
-# Editing guide for this wiki
+# Guide for editors of this wiki
 This guide is intended for people who edit and/or translate this wiki.
 
 ## Prerequisites
