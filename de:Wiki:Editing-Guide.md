@@ -34,5 +34,5 @@ Ergänze vor dem Speichern die "Edit message" mit einem kurzen Hinweis auf Engli
 ### Wiki-Startseite
 Diese Seite enthält ein Verzeichnis, jeweils nach Sprache gruppiert.
 
-### Benutzeranleitung
-Alle Seiten der Benutzeranleitung sind sprachspezifisch. Bitte beachte die Regeln betreffend den Seitennamen.
+### Alle anderen Seiten
+Alle anderen Seiten in diesem Wiki sind sprachspezifisch. Bitte beachte die Regeln betreffend den Seitennamen.
