@@ -11,6 +11,9 @@
 * [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
 * [Ist das Netzwerk barrierefrei?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#ist-das-netzwerk-barrierefrei)
 
+**Eigenes Netzwerk betreiben:**
+* [Wie kann ich die Software installieren?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-die-software-installieren)
+
 **Mitmachen und Unterstützen:**
 * [Wie kann ich als Softwareentwickler mitmachen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-als-softwareentwickler-mitmachen)
 * [Wie kann ich spenden?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-spenden)
@@ -67,6 +70,9 @@ Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iO
 
 ## Ist das Netzwerk barrierefrei?
 Barrierefreiheit bezeichnet bei uns den Zugang zu unserem Netzwerk dergestallt, dass es auch von Menschen mit Beeinträchtigungen ohne Schwierigkeiten genutzt werden kann. Momentan ist unser Netzwerk leider noch nicht barrierefrei, aber wir arbeiten daran.
+
+## Wie kann ich die Software installieren?
+Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch). Wir unterstützen Dich gerne dabei! Unsere Kontaktangaben findest Du auf unserer [offizielle Website](https://ocelot.social/). 
 
 ## Wie kann ich als Softwareentwickler mitmachen?
 Wir freuen uns, mit dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
