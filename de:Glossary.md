@@ -1,6 +1,6 @@
 # Abkürzungen und Begriffe (Glossar)
 
-Dieses Glossar soll Dir helfen, auf ocelot.social-Netzwerken verwendete Begriffe zu verstehen.
+Dieses Glossar soll Dir helfen, die auf ocelot.social-Netzwerken verwendeten Begriffe zu verstehen.
 
 ## Blacklist
 
