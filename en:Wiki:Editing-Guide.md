@@ -9,7 +9,7 @@ This guide is intended for people who edit and/or translate this wiki.
 Please stick to the following rules:
 
 ### Page names
-All pages (except the wiki homepage) have a two letter language code prefix followed by a colon and the page name in English. This enables finding specific pages for translation.
+All pages (except the wiki homepage) have a two letter language code prefix followed by a colon and the page name in English. This enables finding the respective page in another language.
 
 Examples:
 * en:User Guide
