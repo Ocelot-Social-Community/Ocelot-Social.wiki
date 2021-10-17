@@ -69,7 +69,7 @@ Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iO
 6. Das Logo des Netzwerks erscheint nun auf der Homeseite. Tippe es an, um zum Netzwerk zu gelangen.
 
 ## Ist das Netzwerk barrierefrei?
-Barrierefreiheit bezeichnet bei uns den Zugang zu unserem Netzwerk dergestallt, dass es auch von Menschen mit Beeinträchtigungen ohne Schwierigkeiten genutzt werden kann. Momentan ist unser Netzwerk leider noch nicht barrierefrei, aber wir arbeiten daran.
+Barrierefreiheit bezeichnet den Zugang eines Dienstes dergestalt, dass er auch von Menschen mit Beeinträchtigungen ohne Schwierigkeiten genutzt werden kann. Momentan sind ocelot.socia-Netzwerke noch nicht barrierefrei, doch wir arbeiten daran.
 
 ## Wie kann ich die Software installieren?
 Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch). Wir unterstützen Dich gerne dabei! Unsere Kontaktangaben findest Du auf unserer [offizielle Website](https://ocelot.social/). 
@@ -78,7 +78,7 @@ Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Oc
 Wir freuen uns, mit dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
 
 ## Wie kann ich spenden?
-Deine Spende ist sehr willkommen and hilft, die Software des Netzwerks zu erweitern und verbessern. Auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/donations) findest Du weitere Angaben.
+Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/donations) findest Du weitere Angaben.
 
 ## Was kann ich tun, um ocelot.social bekannter zu machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
