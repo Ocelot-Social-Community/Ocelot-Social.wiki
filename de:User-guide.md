@@ -5,14 +5,14 @@
 * [Abkürzungen und Begriffe (Glossar)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Glossary)
 * [Probleme lösen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting)
 
-## User Account
+## Benutzerkonto
 * [Benutzerkonto erstellen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-erstellen)
 * [Einloggen und Ausloggen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Login-and-logout)
 * [Kontoeinstellungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#kontoeinstellungen)
 * [Benutzerprofil](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-profile)
 * [Einladungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Invitations)
 
-## Posts and comments
+## Beiträge und Kommentare
 * [Beiträge](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Posts)
 * [Kommentare](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Comments)
 * [Texteditor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor)
@@ -24,7 +24,7 @@
 * [Melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting)
 * [Suche](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
 
-## Users
+## Benutzer
 * [Suche](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
 * [Folgen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Following)
 * [Erwähnungen (Mentions)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions)
