@@ -1,2 +1,2 @@
 
-[How to edit this wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+[EN: Edit this wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Wiki:Editing-Guide) | [EN: Bearbeite dieses Wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Wiki:Editing-Guide)
