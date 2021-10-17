@@ -27,7 +27,7 @@
 * **Spendenfinanziert**: Die Software ocelot.social ist spendenbasiert, das heißt, Du kannst einen Ausgleich in Form einer Spende oder einer Mithilfe geben.
 
 ## Welche Funktionen hat dieses Netzwerk?
-Die Antwort findest Du auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/#network-features).
+Die Antwort findest Du auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/#netzwerk-funktionen).
 
 ## In welchen Sprachen ist das Netzwerk verfügbar?
 * Deutsch
