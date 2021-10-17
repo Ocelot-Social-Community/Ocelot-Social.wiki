@@ -7,7 +7,7 @@
 * [Frequently asked questions (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ)
 
 **Deutsch:**
-* [Über ocelot.social](https://github.com/Ocelot-Social-Community/Ocelot-Social) (nur in Englisch)
-* [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (nur in Englisch)
+* [Über ocelot.social](https://github.com/Ocelot-Social-Community/Ocelot-Social) (Englisch)
+* [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (Englisch)
 * [Benutzeranleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Guide)
 * [Häufige Fragen (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ)
