@@ -33,4 +33,5 @@
 * [Stummschalten and Blockieren](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking)
 * [Melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting)
 * [Suchen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
+* [Vernetzen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Connecting)
 * [Benutzer "Anonymous"](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Anonymous)
