@@ -4,6 +4,9 @@
 * [Frequently asked questions (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ)
 * [Glossary](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Glossary)
 * [Trouble shooting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Trouble-shooting)
+  * [Login problems](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Trouble-shooting#trouble-shooting-at-login)
+  * [E-mail problems](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Trouble-shooting#trouble-shooting-emails)
+  * [Report an error/bug](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Trouble-shooting#how-can-i-report-a-bug)
 
 ## User Account
 * [Registration](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-account#registering-for-an-account)
