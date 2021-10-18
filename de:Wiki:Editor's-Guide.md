@@ -3,7 +3,7 @@ Diese Anleitung ist für alle, die dieses Wiki bearbeiten oder übersetzen.
 
 
 ## Voraussetzungen
-* Du benötigst ein GitHub-Benutzerkonto.
+* Du benötigst ein GitHub-Benutzerkonto. -> [Konto erstellen](https://github.com/signup)
 * Du hast die [Bedienungsanleitung für GitHub-Wikis (Englisch)](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) gelesen.
 
 ## Wiki-Seitenstruktur
