@@ -33,4 +33,5 @@
 * [Muting and blocking](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking)
 * [Reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting)
 * [Search](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Search)
+* [Connecting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Connecting)
 * [User Anonymous](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Anonymous)
