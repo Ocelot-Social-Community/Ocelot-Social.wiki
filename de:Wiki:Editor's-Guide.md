@@ -52,6 +52,6 @@ Ergänze vor dem Speichern die "Edit message" mit einem kurzen Kommentar auf Eng
 * Übersetze alle Seiten auf Basis der englischen Version oder informiere die Übersetzer.
 * Füge auf der Wiki-Startseite und/oder der Benutzeranleitung-Startseite (evtl.) einen Link zur neuen Seite hinzu.
 
-## Übersetzer
-* DE: @sushidave
-* EN: @sushidave
+## Editoren / Übersetzer
+* DE: [@sushidave](https://github.com/sushidave)
+* EN: [@sushidave](https://github.com/sushidave)
