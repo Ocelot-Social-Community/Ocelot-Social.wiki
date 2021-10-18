@@ -52,6 +52,6 @@ Always add an edit message in English before saving the page. Examples: info on 
 * Make sure to translate all existing pages on the basis of the English version.
 * Add links on the wiki homepage and/or the user guide homepage.
 
-## Editors / Translators
+## Translators
 * DE: [@sushidave](https://github.com/sushidave)
 * EN: [@sushidave](https://github.com/sushidave)
