@@ -4,7 +4,7 @@
 * [About ocelot.social](https://github.com/Ocelot-Social-Community/Ocelot-Social)
 * [Installation Guide](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation)
 * [User Guide](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Guide)
-* [Frequently asked questions (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ)
+* [Frequently Asked Questions (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ)
 
 **Deutsch:**
 * [Über ocelot.social](https://github.com/Ocelot-Social-Community/Ocelot-Social) (Englisch)
