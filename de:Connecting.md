@@ -1,6 +1,6 @@
-# Vernetze dich mit Benutzern
+# Vernetze Dich mit Benutzern
 
-Obwohl das Netzwerk keine Private Nachrichten oder eine Chat-Funktion bietet, gibt es Möglichkeiten, wie sich Benutzer miteinander verknüpfen können:
+Obwohl das Netzwerk keine Private Nachrichten oder eine Chat-Funktion bietet, gibt es Möglichkeiten, wie sich Benutzer miteinander vernetzen können:
 
 ## Kommentieren
 Kommentiere den Beitrag oder Kommentar eines Benutzers, um mit ihm in Kontakt zu treten. Sei Dir bewusst, dass Dein Kommentar von anderen Benutzern gesehen werden kann.
@@ -20,5 +20,7 @@ Erstelle einen Beitrag, um andere Benutzer einzuladen, sich mit Dir zu vernetzen
 * #PermakulturBerlin
 * #Berlin
 
-## Suche nach Benutzern
+Auf diese Weise kannst Du eine Benutzergruppe bilden.
+
+## Suche
 Gib im Suchfeld den Namen Deines Ortes (z.B. _Berlin_), Region oder Deines Staates ein, um Beiträge von Benutzern in Deiner Umgebung zu finden, die sich vernetzen möchten und/oder eine Regionalgruppe bilden möchten. Du kannst nach Interesse suchen, z.B. _Permakultur_.
