@@ -29,7 +29,7 @@ Oder kontaktiere den Support des Netzwerks.
 6. Kommen allgemein keine E-Mails an, kann es an den POP/IMAP-Einstellungen in Deinem Mailprogramm liegen oder an einem Problem bei Deinem E-Mail-Provider. Wiederhole den Test sonst von einer anderen E-Mail-Adresse aus.
 7. Sollten diese Tipps nichts geholfen haben, dann kontaktiere bitte den Support (eventuell von einer anderen E-Mail-Adresse aus).
 
-# Wie kann ich einen Fehler (Bug) im Netzwerk melden?
+# Fehler melden
 Meldest Du uns einen Fehler, so trägst Du zur Verbesserung der Qualität des Netzwerks bei. So kannst Du einen Fehler - in der IT-Sprache "Bug" genannt - melden:
 1. Schau auf GitHub nach, ob der Fehler schon gemeldet wurde. Dafür benötigst Du Englischkenntnisse. Falls Dir GitHub noch bekannt ist, kannst Du diesen Schritt überspringen.
 2. Es gibt mehrere Wege, uns einen Fehler zu melden:
