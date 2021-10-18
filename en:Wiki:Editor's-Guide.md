@@ -23,11 +23,24 @@ The page content on this GitHub repository is operator neutral. Use _ocelot.soci
 ### Edit message
 Always add an edit message in English before saving the page. Examples: info on hashtags added / typo
 
-### Changes and translations
-* If you **change the content** of a page make sure to update the content of the other languages too.
-* If you **change the headings** of a page make sure to update any links that refer to this heading from other pages.
-* If you **change the page title** make sure to update any links that refer to this heading from other pages.
-* If you like to **add another language** to the wiki makes sure to translate all existing pages on the basis of the English version.
+### Additional tasks
+#### If changing a page content
+* Advise the translators.
+#### If changing a heading
+* Update any links that refer to this heading from other pages.
+#### If changing the page title
+* Update any links that refer to this heading from other pages.
+* Advise the translators.
+#### If adding a page
+* Add links on the Wiki homepage and/or the User Guide homepage.
+* Advise the translators. 
+#### If deleting a page
+* Delete links that refer to this page from other pages.
+* Delete links from the wiki homepage and/or the user guide homepage.
+* Advise the translators. 
+#### If adding another language
+* Make sure to translate all existing pages on the basis of the English version.
+* Add links on the wiki homepage and/or the user guide homepage.
 
 ## Wiki page structure
 
