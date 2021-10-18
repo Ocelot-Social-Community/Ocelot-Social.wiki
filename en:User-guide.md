@@ -28,9 +28,9 @@
 * [Search](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Search)
 
 ## Users
-* [Search](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Search)
 * [Following](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Following)
 * [Mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 * [Muting and blocking](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking)
 * [Reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting)
+* [Search](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Search)
 * [User Anonymous](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Anonymous)
