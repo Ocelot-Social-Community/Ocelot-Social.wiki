@@ -2,7 +2,7 @@
 This guide is intended for people who edit and/or translate this wiki.
 
 ## Prerequisites
-* You need a GitHub account.
+* You need a GitHub account. -> [Signup](https://github.com/signup)
 * You have read and understood the [GitHub Docs wiki guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis). 
 
 
