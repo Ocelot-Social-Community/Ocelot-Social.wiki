@@ -4,6 +4,9 @@
 * [Häufige Fragen (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ)
 * [Abkürzungen und Begriffe (Glossar)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Glossary)
 * [Probleme lösen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting)
+  * [Login-Probleme lösen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Trouble-shooting#login-probleme-l%C3%B6sen)
+  * [E-Mail-Probleme lösen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Trouble-shooting#e-mail-probleme-l%C3%B6sene)
+  * [Fehler melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Trouble-shooting#fehler-melden)
 
 ## Benutzerkonto
 * [Benutzerkonto erstellen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-erstellen)
