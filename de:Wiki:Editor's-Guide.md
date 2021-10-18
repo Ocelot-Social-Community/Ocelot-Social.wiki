@@ -23,11 +23,24 @@ Der Seiteninhalt ist auf diesem GitHub-Repository betreiberneutral. Verwende die
 ### Bearbeitungskommentar
 Ergänze vor dem Speichern die "Edit message" mit einem kurzen Kommentar auf Englisch. Beispiele: "info on hashtags added" oder "typo"
 
-### Änderungen und Übersetzungen
-* Änderst Du **den Inhalt einer Seite**, so aktualisiere auch den Inhalt der anderen Sprachen.
-* Änderst Du **die Überschrift(en) einer Seite**, so aktualisiere auch alle Links, welche von anderen Seiten auf diese Überschrift verweisen.
-* Änderst Du **den Seitennamen einer Seite**, so aktualisiere auch alle Links, welche von anderen Seiten auf diese Seite verweisen.
-* Fügst Du **eine Sprache** hinzu, so übersetze alle Seiten auf Basis der englischen Version.
+### Zusatzaufgaben bei Änderungen und Übersetzungen
+#### Ändern des Seiteninhalts
+* Informiere die Übersetzer.
+#### Ändern der Überschrift(en) einer Seite
+* Aktualisiere alle Links, welche von anderen Seiten auf diese Überschrift verweisen.
+#### Ändern des Seitennamens
+* Aktualisiere auch alle Links, welche von anderen Seiten auf diese Seite verweisen.
+* Informiere die Übersetzer.
+#### Seite hinzufügen
+* Füge auf der Wiki-Startseite und/oder der Benutzeranleitung-Startseite (evtl.) einen Link zur neuen Seite hinzu.
+* Informiere die Übersetzer.
+#### Seite löschen
+* Entferne alle Links, welche von anderen Seiten auf diese Seite verweisen.
+* Entferne die Links auf der Wiki-Startseite und/oder der Benutzeranleitung-Startseite (evtl.) einen Link zur neuen Seite hinzu.
+* Informiere die Übersetzer.
+#### Sprache hinzufügen
+* Übersetze alle Seiten auf Basis der englischen Version oder informiere die Übersetzer.
+* Füge auf der Wiki-Startseite und/oder der Benutzeranleitung-Startseite (evtl.) einen Link zur neuen Seite hinzu.
 
 ## Wiki-Seitenstruktur
 
