@@ -5,6 +5,16 @@ This guide is intended for people who edit and/or translate this wiki.
 * You need a GitHub account.
 * You have read and understood the [GitHub Docs wiki guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis). 
 
+
+## Wiki page structure
+
+### Wiki homepage
+This page contains an index grouped by language.
+
+### All other pages
+These pages are language specific, see the naming rules.
+
+
 ## Rules
 Please stick to the following rules:
 
@@ -41,11 +51,3 @@ Always add an edit message in English before saving the page. Examples: info on 
 #### If adding another language
 * Make sure to translate all existing pages on the basis of the English version.
 * Add links on the wiki homepage and/or the user guide homepage.
-
-## Wiki page structure
-
-### Wiki homepage
-This page contains an index grouped by language.
-
-### All other pages
-These pages are language specific, see the naming rules.
