@@ -49,7 +49,7 @@ Firefox empfehlen wir vor allem aus zwei Gründen:
 
 Natürlich steht es Dir frei, ein ocelot.social-Netzwerk mit einem anderen Browser zu besuchen. Firefox ist aus technischer Sicht derzeit am besten geeignet. Wir tun unser Bestes, um Dein Nutzererlebnis mit jedem Browser Deiner Wahl so reibungslos wie möglich zu gestalten.
 
-Hier kannst du den kostenlosen Firefox-Browser herunterladen und installieren: 
+Hier kannst Du den kostenlosen Firefox-Browser herunterladen und installieren: 
 https://www.mozilla.org/de/firefox/new/
 
 ## Gibt es eine App für dieses Netzwerk?
@@ -75,7 +75,7 @@ Barrierefreiheit bezeichnet den Zugang eines Dienstes dergestalt, dass er auch v
 Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch). Wir unterstützen Dich gerne dabei! Unsere Kontaktangaben findest Du auf unserer [offizielle Website](https://ocelot.social/). 
 
 ## Wie kann ich als Softwareentwickler mitmachen?
-Wir freuen uns, mit dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
+Wir freuen uns, mit Dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
 
 ## Wie kann ich spenden?
 Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/donations) findest Du weitere Angaben.
@@ -86,4 +86,4 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 * Gib ocelot.social einen Stern auf https://github.com/Ocelot-Social-Community/Ocelot-Social
 * Mach Werbung auf Deinen Sozialen Netzwerken.
 * Informiere Deine Freunde (Mundpropaganda).
-* Verfasse einen Artikel zu ocelot.social oder wende dich an die Lokalredaktion.
+* Verfasse einen Artikel zu ocelot.social oder wende Dich an die Lokalredaktion.
