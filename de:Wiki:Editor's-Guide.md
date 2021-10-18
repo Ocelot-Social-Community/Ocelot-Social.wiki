@@ -1,9 +1,19 @@
 # Anleitung für Editoren dieses Wikis
 Diese Anleitung ist für alle, die dieses Wiki bearbeiten oder übersetzen.
 
+
 ## Voraussetzungen
 * Du benötigst ein GitHub-Benutzerkonto.
 * Du hast die [Bedienungsanleitung für GitHub-Wikis (Englisch)](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) gelesen.
+
+## Wiki-Seitenstruktur
+
+### Wiki-Startseite
+Diese Seite enthält ein Verzeichnis, jeweils nach Sprache gruppiert.
+
+### Alle anderen Seiten
+Alle anderen Seiten in diesem Wiki sind sprachspezifisch. Bitte beachte die Regeln betreffend den Seitennamen.
+
 
 ## Regeln
 Bitte halte Dich an folgende Regeln:
@@ -41,11 +51,3 @@ Ergänze vor dem Speichern die "Edit message" mit einem kurzen Kommentar auf Eng
 #### Sprache hinzufügen
 * Übersetze alle Seiten auf Basis der englischen Version oder informiere die Übersetzer.
 * Füge auf der Wiki-Startseite und/oder der Benutzeranleitung-Startseite (evtl.) einen Link zur neuen Seite hinzu.
-
-## Wiki-Seitenstruktur
-
-### Wiki-Startseite
-Diese Seite enthält ein Verzeichnis, jeweils nach Sprache gruppiert.
-
-### Alle anderen Seiten
-Alle anderen Seiten in diesem Wiki sind sprachspezifisch. Bitte beachte die Regeln betreffend den Seitennamen.
