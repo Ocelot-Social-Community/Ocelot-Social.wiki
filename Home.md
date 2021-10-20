@@ -8,5 +8,6 @@
 
 **Deutsch:**
 * [Über ocelot.social](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:About-ocelot.social)
+* [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch)
 * [Benutzeranleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Guide)
 * [Häufige Fragen (FAQ)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ)
