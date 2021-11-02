@@ -66,6 +66,10 @@ m.
 
 Auch "Hyperlink" genannt. Ein Verweis auf eine Datei im World Wide Web. Das kann eine Webseite sein, ein Dokument, ein Video, eine Bild-, Ton- oder andere Datei. Links sind oft unterstrichen oder erscheinen in einer anderen Farbe, damit sie als solche erkannt werden können. Ein Link ist weder links noch rechts und von daher unpolitisch. Dennoch kann er irgendwo stehen und Dich durchaus auch zu politischen Inhalten führen.
 
+## Open-Source-Software (OSS)
+
+Quelloffener Programmiercode, der eingesehen, geändert, geteilt und genutzt werden kann. Open-Source-Lizenzen schützen Computerprogramme urheberrechtlich und erlauben eine kommerzielle Nutzung zum Beispiel in Form von professionellem Support, Trainingsangeboten oder Beratungleistungen. Ocelot.social ist Open-Source-Software.
+
 ## Post
 
 [pəʊst], m.
