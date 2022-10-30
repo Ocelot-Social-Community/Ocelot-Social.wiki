@@ -48,7 +48,6 @@ Mit dem Erstellen wirst du zum Inhaber der Gruppe.
 10. Klick auf `Neue Gruppe anlegen`.
 
 ### Gruppe bearbeiten
-Nur der Inhaber der Gruppe kann sie bearbeiten. 
 1. Klick in der Titelzeile auf dein Profilbild und wähle `Gruppen`.
 2. Klick bei der betreffenden Gruppe au die drei Punkte und wähle `Einstellungen`.
 3. Bearbeite die Einstellungen.
@@ -58,7 +57,6 @@ Nur der Inhaber der Gruppe kann sie bearbeiten.
 Diese Funktion ist noch in der Entwicklung.
 
 ### Mitglied hinzufügen
-Nur der Inhaber kann Mitglieder zur Gruppe hinzufügen.
 1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
 2. Gib bei Benutzer hinzufügen den eindeutigen Benutzernamen (@benutzername) ein und klick auf die Lupe.
 
