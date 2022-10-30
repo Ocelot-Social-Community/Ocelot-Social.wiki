@@ -1,5 +1,6 @@
 # Gruppen
 ## Gruppe suchen
+Diese Möglichkeiten stehen dir zur Verfügung:
 * Gib im Suchfeld einen Suchbegriff ein und klick auf den Gruppennamen im Suchergebnis. Um spezifisch nur nach Gruppen zu suchen, gib das `&`-Zeichen als Vorzeichen ein.
 * Klick der Titelzeile auf `Gruppen`. Du kannst dort deine oder alle Gruppen anzeigen lassen.
 * Bis du bereits Mitglied einer Gruppe, dann findest du sie mit einem Klick auf den Profilbild in der Titelzeile und dann unter `Gruppen`.
