@@ -35,3 +35,6 @@
 * [Search](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Search)
 * [Connecting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Connecting)
 * [User Anonymous](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Anonymous)
+
+## Groups
+* [Groups](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups)
