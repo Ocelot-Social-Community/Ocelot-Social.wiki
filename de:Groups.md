@@ -9,6 +9,9 @@ Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst du:
 * erst nach Freischaltung durch den Gruppen-Administrator beitreten
 * nur auf Einladung des Gruppen-Administrators beitreten
 
+## Beitrag schreiben/kommentieren
+siehe [Beiträge und Kommentare](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Guide#beitr%C3%A4ge-und-kommentare)
+
 ## Eine Gruppe verlassen
 1. Klick auf der Gruppenseite auf `Bin Mitglied`.
 2. Klick auf `Verlassen`.
@@ -60,11 +63,10 @@ Diese Funktion ist noch in der Entwicklung.
 1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
 2. Gib bei _Benutzer hinzufügen_ den eindeutigen Benutzernamen (@benutzername) ein und klick auf die Lupe.
 
-### Mitgliederrolle bearbeiten
+### Benutzerrolle bearbeiten
 1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
 2. Wähle eine andere Benutzerrolle:
 
-### Benutzerrollen der Gruppe
 #### Ausstehendes Mitglied
 * wurde in die Gruppe eingeladen
 * wird nach dessen Zustimmung zum einfachen Mitglied
