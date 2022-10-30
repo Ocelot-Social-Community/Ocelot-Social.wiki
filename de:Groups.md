@@ -6,8 +6,8 @@
 ## Einer Gruppe beitreten
 Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst du:
 * der Gruppe direkt beitreten
-* erst nach Freischaltung durch den Gruppen-Administrator beitreten
-* nur auf Einladung des Gruppen-Administrators beitreten
+* erst nach Freischaltung durch den Gruppen-Inhaber beitreten
+* nur auf Einladung des Gruppen-Inhabers beitreten
 
 ## Beitrag schreiben/kommentieren
 siehe [Beiträge und Kommentare](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Guide#beitr%C3%A4ge-und-kommentare)
@@ -22,21 +22,21 @@ siehe [Beiträge und Kommentare](https://github.com/Ocelot-Social-Community/Ocel
 * Beiträge für alle Benutzer des Netzwerks sichtbar
 * Gruppenmitglieder für alle Benutzer des Netzwerks sichtbar
 * nur die Gruppenmitglieder können Beiträge schreiben und kommentieren
-* Benutzer können der Gruppe beitreten (evtl. Freischaltung durch den Administrator nötig) und sie wieder verlassen
+* Benutzer können der Gruppe beitreten (evtl. Freischaltung durch den Gruppen-Inhaber nötig) und sie wieder verlassen
 
 ### Geschlossene Gruppe
 * kann über die Suche gefunden werden
 * Inhalte nur für Gruppenmitglieder sichtbar
 * Gruppenmitglieder für alle Benutzer oder nur für Gruppenmitglieder sichtbar (je nach Gruppeneinstellung)
-* Benutzer können eingeladen werden oder der Gruppe nach Freischaltung durch den Administrator beitreten (je nach Gruppeneinstellung)
+* Benutzer können eingeladen werden oder der Gruppe nach Freischaltung durch den Inhaber beitreten (je nach Gruppeneinstellung)
 
 ### Versteckte Gruppe
 * kann nicht über die Suche gefunden werden
 * Beiträge nur für Gruppenmitglieder sichtbar
 * Mitgliederliste nur für Gruppenmitglieder sichtbar
-* Mitgliedschaft nur auf Einladung durch den Administrator
+* Mitgliedschaft nur auf Einladung durch den Gruppen-Inhaber
 
-## Für Gruppen-Administratoren/Inhaber
+## Für Gruppen-Inhaber
 ### Gruppe erstellen
 Mit dem Erstellen wirst du zum Inhaber der Gruppe.
 1. Klick in der Titelzeile auf dein Profilbild und wähle `Gruppen`.
@@ -78,7 +78,7 @@ Diese Funktion ist noch in der Entwicklung.
 * kann Mitglieder einladen und löschen
 * kann die Benutzerrolle der Mitglieder ändern
 #### Administrator
-...?
+* momentan noch identisch mit dem einfachen Mitglied
 
 ### Mitglied entfernen
 Diese Funktion ist noch in der Entwicklung.
