@@ -58,7 +58,7 @@ Diese Funktion ist noch in der Entwicklung.
 
 ### Mitglied hinzufügen
 1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
-2. Gib bei Benutzer hinzufügen den eindeutigen Benutzernamen (@benutzername) ein und klick auf die Lupe.
+2. Gib bei _Benutzer hinzufügen_ den eindeutigen Benutzernamen (@benutzername) ein und klick auf die Lupe.
 
 ### Mitgliederrolle bearbeiten
 1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
