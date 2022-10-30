@@ -19,7 +19,7 @@ siehe [Beiträge und Kommentare](https://github.com/Ocelot-Social-Community/Ocel
 ## Gruppentypen
 ### Öffentliche Gruppe
 * kann über die Suche gefunden werden
-* Beiträge für alle Benutzer des Netzwerks sichtbar
+* Beiträge für alle Benutzer des Netzwerks sichtbar und weden auf der allgemeinen Beitragsübersichts-Seite angezeigt
 * Gruppenmitglieder für alle Benutzer des Netzwerks sichtbar
 * nur die Gruppenmitglieder können Beiträge schreiben und kommentieren
 * Benutzer können der Gruppe beitreten (evtl. Freischaltung durch den Gruppen-Inhaber nötig) und sie wieder verlassen
@@ -27,6 +27,7 @@ siehe [Beiträge und Kommentare](https://github.com/Ocelot-Social-Community/Ocel
 ### Geschlossene Gruppe
 * kann über die Suche gefunden werden
 * Inhalte nur für Gruppenmitglieder sichtbar
+* Beiträge werden dem Gruppenmitglied auch auf der allgemeinen Beitragsübersichts-Seite angezeigt
 * Gruppenmitglieder für alle Benutzer oder nur für Gruppenmitglieder sichtbar (je nach Gruppeneinstellung)
 * Benutzer können eingeladen werden oder der Gruppe nach Freischaltung durch den Inhaber beitreten (je nach Gruppeneinstellung)
 
