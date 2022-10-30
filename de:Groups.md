@@ -3,7 +3,7 @@
 Diese Möglichkeiten stehen dir zur Verfügung:
 * Gib im Suchfeld einen Suchbegriff ein und klick auf das betreffende Suchergebnis. Um spezifisch nur nach Gruppen zu suchen, gib das `&`-Zeichen als Vorzeichen ein.
 * Klick der Titelzeile auf `Gruppen`. Du kannst dort deine oder alle Gruppen anzeigen lassen.
-* Bis du bereits Mitglied einer Gruppe, dann findest du sie mit einem Klick auf den Profilbild in der Titelzeile und dann unter `Gruppen`.
+* Bis du bereits Mitglied einer Gruppe, dann findest du sie mit einem Klick auf dein Profilbild in der Titelzeile und dann unter `Gruppen`.
 
 ## Einer Gruppe beitreten
 Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst du:
