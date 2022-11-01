@@ -42,7 +42,11 @@ You can only delete your own posts.
 On the post overview or on the post itself click the three dots and select `Delete post`.
 
 ## Filtering posts
-On the post overview page you can filter posts by the users you follow. Click the filter button next to the search bar and click `Users I follow`.
+On the post overview page you can filter posts by:
+* the users you follow
+* category
+
+Click the filter button next to the search bar and click the respective option.
 
 ## Sorting posts
 On the post overview page you can sort posts by:
