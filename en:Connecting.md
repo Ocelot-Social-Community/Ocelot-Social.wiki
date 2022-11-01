@@ -13,14 +13,13 @@ In your account settings you can add data the enable other users to find and con
 
 Mind that these details can be seen by all users.
 
+## Connect in groups
+Create a [group](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en%3AGroups/) or join an existing one.
+
 ## Use tags
 Create a post to invite other users to connect with you and add specific tags like:
-* #GroupBikersLondon
-* #GroupLondon
 * #BikersLondon
 * #London
-
-Like that you can build a user group.
 
 ## Search
 In the search bar, enter the name of your city (e.g. _London_), region or state to find posts of users who like to connect or join/build a regional group. You can try keywords of special interests too, e.g. _bikers_.
