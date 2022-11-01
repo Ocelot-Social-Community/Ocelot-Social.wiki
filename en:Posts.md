@@ -26,6 +26,8 @@ Only use images for which you have the rights to use. For licenced images adhere
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 #### 4.4 Adding tags
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags)
+#### 4.5 Choose category
+Click the categories the post belongs to.
 ### 5. Save the post
 Click the `Save` button.
 ### 6. Visibility of posts
