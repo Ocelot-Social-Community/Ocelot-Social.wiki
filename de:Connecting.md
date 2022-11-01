@@ -13,14 +13,13 @@ In deinen Kontoeinstellungen kannst Du Angaben anfügen, die es Benutzern erleic
 
 Beachte, dass diese Angaben von allen Benutzern des Netzwerks gesehen werden können.
 
+## Vernetze dich in Gruppen
+Erstelle eine [Gruppe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de%3AGroups/) oder trete einer bestehenden bei.
+
 ## Verwende Tags
 Erstelle einen Beitrag, um andere Benutzer einzuladen, sich mit Dir zu vernetzen. Füge im Beitrag besondere Tags hinzu, zum Beispiel:
-* #GruppePermakulturBerlin
-* #GruppeBerlin
 * #PermakulturBerlin
 * #Berlin
-
-Auf diese Weise kannst Du eine Benutzergruppe bilden.
 
 ## Suche
 Gib im Suchfeld den Namen Deines Ortes (z.B. _Berlin_), Region oder Deines Staates ein, um Beiträge von Benutzern in Deiner Umgebung zu finden, die sich vernetzen möchten und/oder eine Regionalgruppe bilden möchten. Du kannst nach Interesse suchen, z.B. _Permakultur_.
