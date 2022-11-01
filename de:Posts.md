@@ -41,7 +41,11 @@ Du kannst nur Deine eigenen Beiträge löschen.
 Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die drei Punkte und wähle `Beitrag löschen`.
 
 ## Beiträge filtern
-Auf der Beitragsübersicht kannst Du Beiträge nach den Benutzern filtern, denen Du folgst. Klick dazu auf den Filter-Button neben dem Suchfeld und danach auf `Benutzern, denen ich folge`.
+Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
+* den Benutzern, denen Du folgst
+* Kategorien
+
+Klick dazu auf den Filter-Button neben dem Suchfeld und danach auf die entsprechende Option.
 
 ## Beiträge sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
