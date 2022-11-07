@@ -10,4 +10,4 @@ Gleichzeitig soll es in Zukunft möglich sein, diese Netzwerke miteinander zu ve
 
 Es geht uns also um ein Netzwerk von Netzwerken und darum, dass die Daten möglichst nahe am Nutzer und dem Betreiber seines Vertrauens bleiben.
 
-Mehr Infos auf unserer [offiziellen Website](https://ocelot-social/).
+Mehr Infos auf unserer [offiziellen Website](https://ocelot.social/).
