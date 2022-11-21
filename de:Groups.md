@@ -1,18 +1,18 @@
 # Gruppen
 ## Gruppe suchen
-Diese Möglichkeiten stehen dir zur Verfügung:
+Diese Möglichkeiten stehen Dir zur Verfügung:
 * Gib im Suchfeld einen Suchbegriff ein und klick auf das betreffende Suchergebnis. Um spezifisch nur nach Gruppen zu suchen, gib das `&`-Zeichen als Vorzeichen ein.
-* Klick in der Titelzeile auf dein Profilbild und dann auf `Gruppen`. Je nach Konfiguration des Netzwerks gibt es einen Menüpunkt `Gruppen` oder ein Gruppen-Symbol.
+* Klick in der Titelzeile auf Dein Profilbild und dann auf `Gruppen`. Je nach Konfiguration des Netzwerks gibt es einen Menüpunkt `Gruppen` oder ein Gruppen-Symbol.
 
 ## Einer Gruppe beitreten
-Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst du:
+Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst Du:
 * der Gruppe direkt beitreten
 * erst nach Freischaltung durch den Gruppen-Inhaber beitreten
 * nur auf Einladung des Gruppen-Inhabers beitreten
 
 ## Beitrag schreiben/kommentieren
 Um einen Beitrag zu schreiben, klick auf der Gruppen-Seite auf das Pluszeichen.
-Um einen Beitrag einer Gruppe zu kommentieren, musst du Mitglied dieser Gruppe sein.
+Um einen Beitrag einer Gruppe zu kommentieren, musst Du Mitglied dieser Gruppe sein.
 Für alles Weitere siehe unter [Beiträge und Kommentare](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Guide#beitr%C3%A4ge-und-kommentare).
 
 ## Eine Gruppe verlassen
@@ -42,20 +42,20 @@ Für alles Weitere siehe unter [Beiträge und Kommentare](https://github.com/Oce
 
 ## Für Gruppen-Inhaber
 ### Gruppe erstellen
-Mit dem Erstellen wirst du zum Inhaber der Gruppe.
-1. Klick in der Titelzeile auf dein Profilbild und wähle `Gruppen`.
+Mit dem Erstellen wirst Du zum Inhaber der Gruppe.
+1. Klick in der Titelzeile auf Dein Profilbild und wähle `Gruppen`.
 2. Klick auf das `+`-Zeichen.
 3. Gib den Gruppennamen ein.
 4. Wähle den Gruppentyp aus. Die Eigenschaften der Typen sind weiter unten erklärt.
 5. Optional: Gib das Ziel der Gruppe ein.
-6. Gib eine Beschreibung der Gruppe ein. Erklärungen zum Texteditor findest du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
+6. Gib eine Beschreibung der Gruppe ein. Erklärungen zum Texteditor findest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
 7. Wähle den Aktionsradius der Gruppe aus.
 8. Optional: Gib den Ort der Gruppe ein.
 9. Wähle die Kategorien der Gruppe aus.
 10. Klick auf `Neue Gruppe anlegen`.
 
 ### Gruppe bearbeiten
-1. Klick in der Titelzeile auf dein Profilbild und wähle den Menüpunkt `Gruppen`.
+1. Klick in der Titelzeile auf Dein Profilbild und wähle den Menüpunkt `Gruppen`.
 2. Klick bei der betreffenden Gruppe au die drei Punkte und wähle `Einstellungen`.
 3. Bearbeite die Einstellungen.
 4. Klick auf `Änderungen speichern`.
