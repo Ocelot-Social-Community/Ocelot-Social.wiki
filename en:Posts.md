@@ -50,6 +50,8 @@ On the post overview page you can filter posts by:
 
 Click the filter button next to the search bar and click the respective option.
 
+You can save your filter by clicking the `Save` button.
+
 ## Sorting posts
 On the post overview page you can sort posts by:
 * newest/oldest (date of publication)
