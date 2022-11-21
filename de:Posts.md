@@ -49,6 +49,8 @@ Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 
 Klick dazu auf den Filter-Button neben dem Suchfeld und danach auf die entsprechende Option.
 
+Deinen Filter kannst Du speichern, indem Du auf den `Speichern`-Knopf klickst.
+
 ## Beiträge sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 * älteste/neuste (Datum der Veröffentlichung)
