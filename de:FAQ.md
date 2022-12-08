@@ -23,7 +23,7 @@
 ## Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?
 * **Open Source**: Der Programmiercode dieses Netzwerks ist quelloffen. Der Code ist somit öffentlich verfügbar und kann jederzeit überprüft, kopiert, verwendet, geändert und weiterentwickelt werden. Du kannst Dich aktiv als Entwicklerin/Entwickler oder Übersetzerin/Übersetzer an der Verbesserung und Weiterentwicklung beteiligen.
 * **Gemeinnützig**: Ocelot.social ist nichtkommerziell, sondern gemeinnützig. Es wird von einem gemeinnützigen Verein mit Sitz in Deutschland entwickelt und gepflegt, beteiligt sind auch ehrenamtliche Software-Entwickler aus zahlreichen Ländern.
-* **Datenschutz**: Deine Daten werden in der Regel nicht an Werbetreibende verkauft und es werden keine Benutzerprofile erstellt (abhängig vom Betreiber).
+* **Datenschutz**: Deine Daten werden nicht an Werbetreibende verkauft und es werden keine Benutzerprofile erstellt, außer der Betreiber des betreffenden Netzwerks weist in seiner Datenschutzerklärung ausdrücklich darauf hin.
 * **Spendenfinanziert**: Die Software ocelot.social ist spendenbasiert, das heißt, Du kannst einen Ausgleich in Form einer Spende oder einer Mithilfe geben.
 * **Selbstbestimmung**: Unabhängigkeit von den Nutzungsbedingungen der bekannten großen Sozialen Netzwerke: Der Betreiber eines Ocelot.Social-Netzwerks legt seine eigenen Nutzungsbedingungen fest.
 
