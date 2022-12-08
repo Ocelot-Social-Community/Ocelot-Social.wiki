@@ -25,7 +25,7 @@
 * **Not for profit**: Ocelot.social is non-profit, serving the public good. The network is developed and maintained by a non-profit association located in Germany, assisted by open source contributors around the world.
 * **Privacy**: Your data won't be sold to advertisers neither are any user profile created based on your online behaviour (depending on the network operator).
 * **Funded by donations**: The ocelot.social software is funded by donations which means that you may or may not give some love back by a donation or by other ways of contributing.
-* **Self-determination**: Independence from the terms of use of the well-known large providers: The operator of an Ocelot.Social network can define his own terms of use.
+* **Self-determination**: Independence from the terms of use of the well-known major social networks: The operator of an Ocelot.Social network sets its own terms of use.
 
 ### What are the features?
 You'll find the answer on our [official website](https://ocelot-social.herokuapp.com/en#network-features).
