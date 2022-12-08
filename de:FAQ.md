@@ -25,7 +25,7 @@
 * **Gemeinnützig**: Ocelot.social ist nichtkommerziell, sondern gemeinnützig. Es wird von einem gemeinnützigen Verein mit Sitz in Deutschland entwickelt und gepflegt, beteiligt sind auch ehrenamtliche Software-Entwickler aus zahlreichen Ländern.
 * **Datenschutz**: Deine Daten werden in der Regel nicht an Werbetreibende verkauft und es werden keine Benutzerprofile erstellt (abhängig vom Betreiber).
 * **Spendenfinanziert**: Die Software ocelot.social ist spendenbasiert, das heißt, Du kannst einen Ausgleich in Form einer Spende oder einer Mithilfe geben.
-* **Selbstbestimmung**: Unabhängigkeit von den Nutzungsbedingugen der bekannten großen Anbieter: Der Betreiber eines Ocelot.Social-Netzwerks kann seine eigenen Nutzungsbedingungen festlegen.
+* **Selbstbestimmung**: Unabhängigkeit von den Nutzungsbedingungen der bekannten großen Anbieter: Der Betreiber eines Ocelot.Social-Netzwerks kann seine eigenen Nutzungsbedingungen festlegen.
 
 ## Welche Funktionen hat dieses Netzwerk?
 Die Antwort findest Du auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/#netzwerk-funktionen).
