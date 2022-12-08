@@ -12,7 +12,7 @@
 * [Ist das Netzwerk barrierefrei?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#ist-das-netzwerk-barrierefrei)
 
 **Eigenes Netzwerk betreiben:**
-* [Wie kann ich ein eigenes Netzwerk mit Ocelot.Social betreiben?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie kann-ich-ein-eigenes-netzwerk-mit-ocelot-social-betreiben)
+* [Wie kann ich ein eigenes Netzwerk mit Ocelot.Social betreiben?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-ein-eigenes-netzwerk-mit-ocelotsocial-betreiben)
 * [Wie kann ich die Software installieren?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-die-software-installieren)
 
 **Mitmachen und Unterstützen:**
