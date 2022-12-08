@@ -12,7 +12,7 @@
 * [Is this network accessible for people with a disability?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-this-network-accessible-for-people-with-a-disability)
 
 **Operating your own network:**
-* [How can I operate an own Ocelot.Social network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-operate-an-own-ocelot-social-network)
+* [How can I operate an own Ocelot.Social network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-operate-an-own-ocelotsocial-network)
 * [How can I install the software?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-install-the-software)
 
 **Contributing and promoting:**
