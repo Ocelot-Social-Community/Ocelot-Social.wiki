@@ -12,7 +12,8 @@
 * [Is this network accessible for people with a disability?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-this-network-accessible-for-people-with-a-disability)
 
 **Operating your own network:**
-* [How can I install the software?]()
+* [How can I operate an own Ocelot.Social network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-operate-an-own-ocelot-social-network)
+* [How can I install the software?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-install-the-software)
 
 **Contributing and promoting:**
 * [How can I report a bug?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
@@ -71,6 +72,9 @@ Now the logo of the network is on your Home screen. Tap on it to get into the ne
 
 ### Is this network accessible for people with a disability?
 Accessibility means the hurdleless access and use of our network for people with disabilities. Unfortunately, our network is not quite accessible and we are working on it.
+
+### How can I operate an own Ocelot.Social network?
+You need a domain and a web hosting (= space on a suitable web server), on which the Ocelot.software can be installed. On request we offer you a hosted service.
 
 ### How can I install the software?.
 See our [installation guide](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation). We are happy to support you! You'll find our contact details on our [official website](https://ocelot.social/).
