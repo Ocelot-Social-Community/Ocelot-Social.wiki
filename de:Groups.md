@@ -61,7 +61,7 @@ Mit dem Erstellen wirst Du zum Inhaber der Gruppe.
 4. Klick auf `Änderungen speichern`.
 
 ### Gruppe löschen
-Diese Funktion ist noch in der Entwicklung. [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
+Diese Funktion wird noch entwickelt. [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 
 ### Mitglied hinzufügen
 1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
