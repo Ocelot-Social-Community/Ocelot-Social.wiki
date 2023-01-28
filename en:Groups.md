@@ -59,7 +59,7 @@ By creating a group you become the owner of the group.
 4. Click on `Save changes`.
 
 ## Delete a group
-This function is still under development.
+This function is still under development. [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 
 ## Add a member
 1. Click on `Members` in the group settings.
