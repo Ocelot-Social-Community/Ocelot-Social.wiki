@@ -86,4 +86,4 @@ Diese Funktion ist noch nicht verfügbar. [#5388](https://github.com/Ocelot-Soci
 * momentan noch identisch mit dem einfachen Mitglied
 
 ### Mitglied entfernen
-Diese Funktion ist noch in der Entwicklung.
+Diese Funktion ist noch nicht verfügbar [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
