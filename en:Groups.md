@@ -78,12 +78,13 @@ This function is waiting to be developed. [#5388](https://github.com/Ocelot-Soci
 
 ### Owner
 * can change the settings of the group
-* can delete the group
-* can invite and delete members
+* can delete the group - still under development [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
+* can invite members
+* can remove members - still under development [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
 * can change the user role of the members
 
 ### Administrator
 * currently the same as a simple member
 
 ## Remove a member
-This function is still under development.
+This function is still under development [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
