@@ -59,7 +59,7 @@ By creating a group you become the owner of the group.
 4. Click on `Save changes`.
 
 ## Delete a group
-This function is waiting to be developed. [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
+This function is to be developed. [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 
 ## Add a member
 1. Click on `Members` in the group settings.
@@ -78,13 +78,13 @@ This function is waiting to be developed. [#5388](https://github.com/Ocelot-Soci
 
 ### Owner
 * can change the settings of the group
-* can delete the group - still under development [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
+* can delete the group - to be developed [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 * can invite members
-* can remove members - still under development [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+* can remove members - to be developed [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
 * can change the user role of the members
 
 ### Administrator
 * currently the same as a simple member
 
 ## Remove a member
-This function is still under development [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+This function is to be developed [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
