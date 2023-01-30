@@ -76,14 +76,16 @@ Diese Funktion ist noch nicht verfügbar. [#5388](https://github.com/Ocelot-Soci
 * wird nach dessen Zustimmung zum einfachen Mitglied
 #### Einfaches Mitglied
 * kann Beiträge schreiben und kommentieren
+
+#### Administrator
+Derzeit ist die Administrator-Rolle noch identisch mit dem einfachen Mitglied. In Zukunft sollen Administratoren zum Beispiel Mitglieder einladen oder ausstehende Mitglieder freischalten können. [#5386](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5386)
+
 #### Inhaber
 * kann die Einstellungen der Gruppe ändern
 * kann Mitglieder einladen
 * kann Mitglieder entfernen - noch nicht verfügbar [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
-* kann die Benutzerrolle der Mitglieder ändern, aber nicht die eigene
+* kann die Benutzerrolle der Mitglieder ändern (Ausnahmen: die eigene und die von Inhabern)
 * kann die Gruppe löschen - nocht nicht verfügbar [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
-#### Administrator
-* momentan noch identisch mit dem einfachen Mitglied
 
 ### Mitglied entfernen
-Diese Funktion ist noch nicht verfügbar [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+Diese Funktion ist noch nicht verfügbar. [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
