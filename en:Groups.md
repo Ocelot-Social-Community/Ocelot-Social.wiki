@@ -76,15 +76,15 @@ This function is to be developed. [#5388](https://github.com/Ocelot-Social-Commu
 ### Simple member
 * can post and comment
 
+#### Administrator
+Currently, this role is identical to the simple member's role. In the future, administrators should be able to e.g. invite members and activate pending members. [#5386](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5386)
+
 ### Owner
 * can change the settings of the group
 * can delete the group - to be developed [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 * can invite members
+* can change the user role of the members (exceptions: own role and role of owners)
 * can remove members - to be developed [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
-* can change the user role of the members
-
-### Administrator
-* currently the same as a simple member
 
 ## Remove a member
 This function is to be developed [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
