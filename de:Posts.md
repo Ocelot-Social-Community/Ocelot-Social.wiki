@@ -1,7 +1,7 @@
 # Beiträge
 ## Beitrag erstellen
 ### 1. Neuen Beitrag erstellen
-Klick auf der Beitragsübersicht oder auf deiner Profilseite unten rechts auf den `+` Button, um den Beitragseditor zu starten.
+Klick auf der Beitragsübersicht oder auf deiner Profilseite auf den `+` Button, um den Beitragseditor zu starten.
 ### 2. Beitragsbild (optional)
 Ein Beitragsbild erleichtert es den Benutzern des Netzwerks, rasch zu erkennen, worum es beim entsprechenden Beitrag geht. 
 
@@ -47,9 +47,11 @@ Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 * den Benutzern, denen Du folgst
 * Kategorien
 
-Klick dazu auf den Filter-Button neben dem Suchfeld und danach auf die entsprechende Option.
+Klick dazu auf den Filter-Button unterhalb der Kopfzeile (bis Version 2.3.0: neben dem Suchfeld) und wähle die entsprechenden Optionen. 
 
 Deinen Filter kannst Du speichern, indem Du auf den `Speichern`-Knopf klickst.
+
+Seit Version 2.4.0: Filterst Du Beiträge nach Kategorien, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
 
 ## Beiträge sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
