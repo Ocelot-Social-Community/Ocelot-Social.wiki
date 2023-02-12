@@ -9,3 +9,6 @@ Im Netzwerk kannst Du nach Beiträgen, Hashtags und Benutzern suchen.
 
 ## Suche durch Hashtags in Beiträgen
 Wenn ein Beitrag Hashtags beinhaltet, kannst Du auf einen von ihnen klicken, um alle Beiträge zu finden, die denselben Hashtag enthalten.
+
+## Suche nach Standort
+Auf der [Karte](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Map) kannst Du Benutzer und Gruppen nach ihrem Standort suchen.
