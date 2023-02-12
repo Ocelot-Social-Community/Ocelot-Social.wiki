@@ -2,6 +2,7 @@
 ## Search group
 These options are available to you:
 * Enter a search term in the search field and click on the relevant search result. To search specifically for groups only, enter the `&` sign as a prefix.
+* Search on the [map](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Map).
 * In the top bar click on your profile picture and then on `Groups`. Depending on how your network is configured, there may be a `Groups` menu item or a group icon in the top bar.
 
 ## Join a group
@@ -48,7 +49,7 @@ By creating a group you become the owner of the group.
 5. Optional: Enter the destination of the group.
 6. Enter a description of the group. Explanations about the text editor can be found here.
 7. Select the action radius of the group.
-8. Optional: Enter the location of the group.
+8. Optional: Enter the location of the group. It will be shown on the [map](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Map) too.
 9. Select the topics of the group.
 10. Click on `Create new group`.
 
