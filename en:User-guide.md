@@ -38,3 +38,6 @@
 
 ## Groups
 * [Groups](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups)
+
+## Map
+* [Map](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Map)
