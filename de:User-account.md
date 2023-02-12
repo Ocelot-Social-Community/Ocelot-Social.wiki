@@ -24,7 +24,7 @@ Hier kannst Du folgendes bearbeiten:
 
 *1) Der Profilname dient im Benutzerprofil, in Beiträgen, Kommentaren und Benachrichtigungen als Name der Autorin/des Autors und somit als Erkennungsmerkmal, das eindeutig ist im ganzen Netzwerk. Er besteht aus mindestens drei Zeichen. Hingegen kann der Benutzername in Beiträgen und Kommentaren zum [Erwähnen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) und Benachrichtigen anderer Mitglieder verwendet werden und ist Bestandteil der Seitenadresse des Benutzerprofils. Er darf nur aus Kleinbuchstaben, Zahlen, Bindestrichen und Unterstrichen bestehen.
 
-*2) Die Angabe Deines Standortes erleichtert es anderen Benutzern, sich mit Dir zu vernetzen. Mögliche Angaben sind Deine Stadt, Deine Bundesland/Kanton oder Dein Staat. Wenn Du Wert auf Anonymität legst, dann gib nur Dein Bundesland/Deinen Kanton, nur Deinen Staat ein oder gar keinen Standort.
+*2) Die Angabe Deines Standortes erleichtert es anderen Benutzern, sich mit Dir zu vernetzen. Mögliche Angaben sind Deine Stadt, Deine Bundesland/Kanton oder Dein Staat. Wenn Du Wert auf Anonymität legst, dann gib nur Dein Bundesland/Deinen Kanton, nur Deinen Staat ein oder gar keinen Standort. Dein Standort wird auch auf der [Karte](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Map) gezeigt.
 
 ### Deine E-Mail
 Hier kannst Du Deine E-Mail-Adresse ändern.
