@@ -26,7 +26,7 @@ This is where you you can edit:
 *1): The profile name helps to identify a user in posts, comments and notifications. It consists of at least three characters. 
 On the other hand, the user name is a unique identifier within the network that can be used in posts and comments to [mention](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) and notify other users. In can consist of lower case letters, numbers, hyphens and underlines only. It is part of the address (URL) of the user's profile page.
 
-*2): By adding your location you make it easier for users to connect with you. You can either publish your city and your state, your country or nothing at all. For better privacy only publish your state or your nation or no location at all.
+*2): By adding your location you make it easier for users to connect with you. You can either publish your city and your state, your country or nothing at all. For better privacy only publish your state or your nation or no location at all. Your location will be shown on the [map](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Map).
 
 ### Your e-mail
 This is where you can change your e-mail address.
