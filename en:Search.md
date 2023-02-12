@@ -9,3 +9,6 @@ In the network you can search for posts, hashtags and users.
 
 ## Using hashtags in posts
 Provided a post contains hashtags you can click on one of them to search for all posts containing the same hashtag.
+
+## Search by location
+On the [map](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Map) you can search users and groups by their location.
