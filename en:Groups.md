@@ -17,22 +17,22 @@ To write a post, click on the plus sign on the group page. To comment on a post 
 * On the group page, click on `I'm a member`.
 * Click on `Leave`.
 
-## Group types
-### Public group
+## Visibility of groups
+### Public
 * can be found via search
 * posts are visible to all users of the network and are also displayed on the general posts overview page
 * the members list is visible to all users of the network
 * only group members can post posts in a group and and comment posts of a group
 * users can join and leave the group (may require activation by the group owner)
 
-### Closed group
+### Closed
 * can be found via search
 * content is only visible to group members
 * posts are only visible for group members and are also shown on the general post overview page
 * the members list is only visible to group members
 * users can be invited or join the group after activation by the owner
 
-### Hidden group
+### Secret
 * cannot be found via search and not on the group list unless the user is a member
 * posts are only visible to group members and are also shown on the general posts overview page
 * the members list is only visible to group members
@@ -44,12 +44,12 @@ By creating a group you become the owner of the group.
 1. Click on your profile picture in the title bar and select `Groups`.
 2. Click on the `+` button.
 3. Enter the group name.
-4. Select the group type. The properties of the types are explained below.
+4. Select the visibility of the group. The properties of the types are explained above.
 5. Optional: Enter the destination of the group.
 6. Enter a description of the group. Explanations about the text editor can be found here.
 7. Select the action radius of the group.
 8. Optional: Enter the location of the group.
-9. Select the categories of the group.
+9. Select the topics of the group.
 10. Click on `Create new group`.
 
 ## Edit a group
