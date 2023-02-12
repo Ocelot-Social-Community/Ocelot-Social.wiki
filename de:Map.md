@@ -1,0 +1,22 @@
+# Karte 
+Ab Version 2.4.0 ist eine Landkarte verfügbar.
+
+## Karte aufrufen
+Klick auf den Globus-Button in der Kopfzeile.
+
+## Was findest Du auf der Karte?
+Auf der Landkarte wird der Standort von Benutzern und Gruppen gezeigt, falls sie diesen in ihrem Profil angeben. 
+
+Mit einem Klick auf den Link im Kästchen einer Nadel gelangst du zum entsprechenden Profil. 
+
+Hinweis:
+* Ist im Profil das **Land** angegeben, so wird als Standort der **Mittelpunkt des Landes** gezeigt.
+* Ist im Profil die **Region** angegeben, so wird als Standort der **Hauptort der Region** gezeigt.
+
+## Bedienungsoptionen
+Auf der Karte kannst Du: 
+* nach Ort, Region oder Land suchen
+* hin- und herauszoomen
+* sie als Vollbild darstellen
+* den Kartentyp ändern
+* sie auf deinen Standort zentrieren (benötigt eine Freigabe)
