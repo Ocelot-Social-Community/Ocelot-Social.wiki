@@ -2,7 +2,7 @@
 
 ## Creating a post
 ### 1. Create a new post
-On the posts page or on your profile page click the `+` button at the bottom right corner to launch the post editor.
+On the posts page or on your profile page click the `+` button to launch the post editor.
 ### 2. Add a featured post image (optional)
 A featured image can help users recognize what your post is about. 
 
@@ -48,9 +48,11 @@ On the post overview page you can filter posts by:
 * the users you follow
 * category
 
-Click the filter button next to the search bar and click the respective option.
+Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
 
 You can save your filter by clicking the `Save` button.
+
+As of version 2.4.0: If you filter posts by categories, the respective category icons are highlighted in the post preview.
 
 ## Sorting posts
 On the post overview page you can sort posts by:
