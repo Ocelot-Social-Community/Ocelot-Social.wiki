@@ -7,7 +7,9 @@ Halte Dich bei dem, was Du schreibst, an den Verhaltenscodex des Netzwerks. Faus
 ## Kommentar schreiben
 Klick ins leere Kommentarfeld, schreib Deinen Kommentar und klick auf `Kommentieren`. Du kannst den Texteditor verwenden, um deinen Text zu formatieren, und [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) einfügen, um Benutzer zu erwähnen und benachrichtigen.
 
-Falls das Kommentieren gesperrt ist, dann liegt das daran, dass Du den Autor des Beitrags oder der Autor Dich [gesperrt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hat.
+Falls das Kommentieren gesperrt ist, dann liegt das daran:
+* dass der Beitrag in einer Gruppe veröffentlicht wurde und nur deren Mitglieder ihn kommentieren können.
+* dass Du den Autor des Beitrags oder der Autor Dich [gesperrt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hat.
 
 ## Auf Kommentare antworten
 Klick auf den `Antworten`-Knopf unterhalb des Kommentars, damit der Benutzername dieses Benutzers als Erwähnung in Deinen Kommentar übernommen und er benachrichtigt wird. Weitere [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) kannst Du von Hand hinzufügen.
