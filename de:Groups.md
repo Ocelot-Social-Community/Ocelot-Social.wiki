@@ -19,22 +19,22 @@ Für alles Weitere siehe unter [Beiträge und Kommentare](https://github.com/Oce
 1. Klick auf der Gruppenseite auf `Bin Mitglied`.
 2. Klick auf `Verlassen`.
 
-## Gruppentypen
-### Öffentliche Gruppe
+## Öffentlichkeit der Gruppe
+### Öffentlich
 * kann über die Suche gefunden werden
 * Beiträge für alle Benutzer des Netzwerks sichtbar und werden auch auf der allgemeinen Beitragsübersichts-Seite angezeigt
 * die Mitgliederliste ist für alle Benutzer des Netzwerks sichtbar
 * nur die Gruppenmitglieder können Beiträge schreiben und kommentieren
 * Benutzer können der Gruppe beitreten (evtl. Freischaltung durch den Gruppen-Inhaber nötig) und sie wieder verlassen
 
-### Geschlossene Gruppe
+### Geschlossen
 * kann über die Suche gefunden werden
 * Inhalte nur für Gruppenmitglieder sichtbar
 * Beiträge sind nur für die Gruppenmitglieder sichtbar und werden auch auf der allgemeinen Beitragsübersichts-Seite angezeigt
 * die Mitgliederliste ist nur für Gruppenmitglieder sichtbar
 * Benutzer können eingeladen werden oder der Gruppe nach Freischaltung durch den Inhaber beitreten
 
-### Versteckte Gruppe
+### Geheim
 * kann nicht über die Suche und nicht auf der Gruppenliste gefunden werden, es sei denn der Benutzer ist Mitglied
 * Beiträge sind nur für Gruppenmitglieder sichtbar und werden auch auf der allgemeinen Beitragsübersichts-Seite angezeigt
 * die Mitgliederliste ist nur für Gruppenmitglieder sichtbar
@@ -46,12 +46,12 @@ Mit dem Erstellen wirst Du zum Inhaber der Gruppe.
 1. Klick in der Titelzeile auf Dein Profilbild und wähle `Gruppen`.
 2. Klick auf das `+`-Zeichen.
 3. Gib den Gruppennamen ein.
-4. Wähle den Gruppentyp aus. Die Eigenschaften der Typen sind weiter unten erklärt.
+4. Wähle die Öffentlichkeit der Gruppe aus. Die Eigenschaften der Typen sind oben erklärt.
 5. Optional: Gib das Ziel der Gruppe ein.
 6. Gib eine Beschreibung der Gruppe ein. Erklärungen zum Texteditor findest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
 7. Wähle den Aktionsradius der Gruppe aus.
 8. Optional: Gib den Ort der Gruppe ein.
-9. Wähle die Kategorien der Gruppe aus.
+9. Wähle die Themen der Gruppe aus.
 10. Klick auf `Neue Gruppe anlegen`.
 
 ### Gruppe bearbeiten
