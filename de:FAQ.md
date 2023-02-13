@@ -153,5 +153,5 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 
 ## Kontakt
 Wenn Du Interesse als zukünftiger Netzwerkbetreiber oder Nutzer hast, nehme gerne Kontakt mit uns auf:
-* E-Mail: [hello@ocelot.social](mailto:hello@ocelot.social)
+* [hello@ocelot.social](mailto:hello@ocelot.social)
 * [Discord](https://discord.com/invite/DFSjPaX)
