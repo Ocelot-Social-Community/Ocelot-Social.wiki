@@ -20,6 +20,9 @@
 * [Wie kann ich spenden?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-spenden)
 * [Was kann ich tun, um ocelot.social bekannter zu machen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#was-kann-ich-tun-um-ocelotsocial-bekannter-zu-machen)
 
+**Kontakt**
+* [Kontaktiere uns](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#kontakt)
+
 
 ## Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?
 * **Open Source**: Der Programmiercode dieses Netzwerks ist quelloffen. Der Code ist somit öffentlich verfügbar und kann jederzeit überprüft, kopiert, verwendet, geändert und weiterentwickelt werden. Du kannst Dich aktiv als Entwicklerin/Entwickler oder Übersetzerin/Übersetzer an der Verbesserung und Weiterentwicklung beteiligen.
@@ -121,13 +124,24 @@ Barrierefreiheit bezeichnet den Zugang eines Dienstes dergestalt, dass er auch v
 Du benötigst eine Domain und ein Webhosting (= Platz auf einem geeigneten Webserver), auf dem die Ocelot.Software installiert werden kann. Auf Anfrage bieten wir dir einen Hosted Service an.
 
 ## Wie kann ich die Software installieren?
-Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch). Wir unterstützen Dich gerne dabei! Unsere Kontaktangaben findest Du auf unserer [offizielle Website](https://ocelot.social/).
+Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch). Wir unterstützen Dich gerne dabei! Unsere Kontaktangaben findest Du weiter unten.
 
 ## Wie kann ich als Softwareentwickler mitmachen?
-Wir freuen uns, mit Dir zu arbeiten! Mehr Infos auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
+Wir freuen uns, mit Dir zu arbeiten!
+
+### Discord
+
+Unsere Kommunikation findest du auf [Discord](https://discord.com/invite/DFSjPaX).
+
+Dort haben wir nahezu jeden Tag ein Daily Standup um UTC 10:30h (CET 11:30h) im Conference Room oder unter einem im #coding-Kanal gesendeten Link. Zur Sommerzeit UTC 09:30h (CEST 11:30h). Melde dich gerne, wenn du eine Pairing-Session zur Einführung möchtest oder andere Fragen hast.
+
+### GitHub
+Unser GitHub Repository mit dem Programm-Code findest du auf [https://github.com/Ocelot-Social-Community/Ocelot-Social](https://github.com/Ocelot-Social-Community/Ocelot-Social).
+
+Kommentiere auf ein Issue, dass dich interessiert, und wir melden uns darauf bei dir.
 
 ## Wie kann ich spenden?
-Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Auf unseren [offiziellen Website](https://ocelot-social.herokuapp.com/donations) findest Du weitere Angaben.
+Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Die Software wird hauptsächlich vom Entwicklerverein [busFaktor() e.V.](https://www.busfaktor.org/de) entwickelt. Du kannt uns mit einer [Spende](https://www.busfaktor.org/de/spenden) an den busFaktor() e.V. unterstützen, mit dem Stichwort: ocelot.social. Vielen Dank dafür! ❤️
 
 ## Was kann ich tun, um ocelot.social bekannter zu machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
@@ -136,3 +150,8 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 * Mach Werbung auf Deinen Sozialen Netzwerken.
 * Informiere Deine Freunde (Mundpropaganda).
 * Verfasse einen Artikel zu ocelot.social oder wende Dich an die Lokalredaktion.
+
+## Kontakt
+Wenn Du Interesse als zukünftiger Netzwerkbetreiber oder Nutzer hast, nehme gerne Kontakt mit uns auf:
+* E-Mail: [hello@ocelot.social](mailto:hello@ocelot.social)
+* [Discord](https://discord.com/invite/DFSjPaX)
