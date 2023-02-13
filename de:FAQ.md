@@ -29,7 +29,51 @@
 * **Selbstbestimmung**: Unabhängigkeit von den Nutzungsbedingungen der bekannten großen Sozialen Netzwerke: Der Betreiber eines Ocelot.Social-Netzwerks legt seine eigenen Nutzungsbedingungen fest.
 
 ## Welche Funktionen hat dieses Netzwerk?
-Die Antwort findest Du auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/#netzwerk-funktionen).
+
+### Benutzer
+* Registrierung
+* Benutzerprofil
+* Beitrag erstellen
+* Benutzer folgen
+* Benutzer sperren
+* Benutzer stummschalten
+* Benutzer einladen
+* Benutzer, Beitrag oder Kommentar melden
+* Benutzerrollen: Benutzer, Moderator, Administrator
+### Beitrag
+* Beitragsbild
+* Umfangreicher Editor mit Überschriften, Textstilen, eingebetteten Inhalten von Drittanbietern, Listen, Erwähnungen, Hashtags
+* Kategorien
+* Beitragssprache
+* Beitrag kommentieren
+* Beiträge filtern
+#### Kommentare
+* Umfangreicher Editor mit allen Funktionen des Beitrags bis auf Hashtags
+#### Ansicht
+* Nachrichtenliste (Newsfeed)
+### Gruppen
+* Gruppenprofil
+* Benutzerrollen der Gruppe: Mitglied, Administrator, Inhaber
+* Mitglieder verwalten: einlaen, freischalten, löschen
+### Karte
+* Standorte von Benutzern und Gruppen
+* Suche
+### Suche
+* nach Benutzern, Gruppen, Beiträgen, Hashtags
+
+### Moderation
+Benutzer mit den Rollen Administrator und Moderator können moderieren:
+* Liste gemeldeter Benutzer, Beiträge, Kommentare
+* Benutzer, Beträge oder Kommentare unsichtbar machen
+* abschließende Entscheidung festsetzen
+
+### Administration
+Benutzer der Rolle Administrator können administrieren:
+* Beitrag in Nachrichtenliste (Newsfeed) oben anpinnen
+* ist Moderator
+* Statistiken einsehen
+* Benutzerdaten einsehen
+* Benutzer löschen
 
 ## In welchen Sprachen ist das Netzwerk verfügbar?
 * Deutsch
