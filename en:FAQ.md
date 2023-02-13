@@ -153,5 +153,5 @@ Your donation is very welcome and helps to enhance and improve the network. This
 
 ## Contact
 Are you interested in operating your own ocelot network becoming a user? Please contact us here:
-* E-mail: [hello@ocelot.social](mailto:hello@ocelot.social)
+* [hello@ocelot.social](mailto:hello@ocelot.social)
 * [Discord](https://discord.com/invite/DFSjPaX)
