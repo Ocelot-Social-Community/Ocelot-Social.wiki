@@ -29,7 +29,51 @@
 * **Self-determination**: Independence from the terms of use of the well-known major social networks: The operator of an Ocelot.Social network sets its own terms of use.
 
 ### What are the features?
-You'll find the answer on our [official website](https://ocelot-social.herokuapp.com/en#network-features).
+
+### Users and Accounts
+* Registration
+* User profile
+* Create post
+* Following
+* Blocking
+* Muting
+* Invitation
+* Reporting a user, post or comment
+* User roles: User, moderator, administrator
+### Posts
+* Post image
+* Editor for headings, styles, embedding content from 3rd parties, lists, mentions, hashtags
+* Categories
+* Post language
+* Commenting posts
+* Post filters
+#### Comments
+* Editor with the same features as for posts except hashtags
+#### Views
+* Post list (feed)
+### Groups
+* Group profile
+* User roles for groups: Member, adiministrator, owner
+* Member managemet: Invite, admit, delete
+### Map
+* Location of users and groups
+* Search
+### Search
+* for users, groups, posts and hashtags
+
+### Moderators
+Users with the moderator or administrator role can moderate:
+* List of reported users, posts and comments
+* Hide users, posts or comments
+* Define final decision
+
+### Administrators
+Users with the administrator role can manage:
+* Pin a post on the news feed
+* is a moderator
+* view statistics
+* view user details
+* delete users
 
 ### In what languages is the network available?
 * Dutch
