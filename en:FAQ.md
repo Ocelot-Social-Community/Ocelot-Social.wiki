@@ -21,6 +21,9 @@
 * [How can I make a donation?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-make-a-donation)
 * [How can I promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-promote-ocelotsocial)
 
+**Contact**
+* [Please contact us](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#contact)
+
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
 * **Not for profit**: Ocelot.social is non-profit, serving the public good. The network is developed and maintained by a non-profit association located in Germany, assisted by open source contributors around the world.
@@ -121,13 +124,24 @@ Accessibility means the hurdleless access and use of our network for people with
 You need a domain and a web hosting (= space on a suitable web server), on which the Ocelot.software can be installed. On request we offer you a hosted service.
 
 ### How can I install the software?.
-See our [installation guide](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation). We are happy to support you! You'll find our contact details on our [official website](https://ocelot.social/).
+See our [installation guide](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation). We are happy to support you! You'll find our contact details below.
 
 ### How can I help as a software developer?
-We are excited to work with you! Check out our [official website](https://ocelot-social.herokuapp.com/en/dev-community).
+We are excited to work with you! 
+
+### Discord
+
+You find our developers on [Discord](https://discord.com/invite/DFSjPaX).
+
+There we have an almost daily stand-up meeting at UTC 10:30h (CET 11:30h) in the Conference Room or at a Link that is published in the #coding-Kanal. At daylight saving time: UTC 09:30h (CEST 11:30h). Please contact us if you would like to have a pairing session for your start of if you have any questions.
+
+### GitHub
+You will find our GitHub repository and the code at [https://github.com/Ocelot-Social-Community/Ocelot-Social](https://github.com/Ocelot-Social-Community/Ocelot-Social).
+
+Please comment an issue that you would like to work on and we will contact you.
 
 ### How can I make a donation?
-Your donation is very welcome and helps to enhance and improve the network. More information on our [official website](https://ocelot-social.herokuapp.com/en/donations).
+Your donation is very welcome and helps to enhance and improve the network. This software is mostly developped and maintained by the association [busFaktor() e.V.](https://www.busfaktor.org/en). Please support us with a [donation](https://www.busfaktor.org/en/donations) tobusFaktor() e.V.. Thanks a lot! ❤️
 
 ### How can I promote ocelot.social?
 * Add the link [ocelot.social](https://ocelot.social) to your website.
@@ -136,3 +150,8 @@ Your donation is very welcome and helps to enhance and improve the network. More
 * Promote it on your social networks.
 * Tell your friends about it by word-of-mouth.
 * Write a press article on ocelot.social or contact the editorial office of your local newspage or radio station.
+
+## Contact
+Are you interested in operating your own ocelot network becoming a user? Please contact us here:
+* E-mail: [hello@ocelot.social](mailto:hello@ocelot.social)
+* [Discord](https://discord.com/invite/DFSjPaX)
