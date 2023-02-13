@@ -133,7 +133,7 @@ We are excited to work with you!
 
 You find our developers on [Discord](https://discord.com/invite/DFSjPaX).
 
-There we have an almost daily stand-up meeting at UTC 10:30h (CET 11:30h) in the Conference Room or at a Link that is published in the #coding-Kanal. At daylight saving time: UTC 09:30h (CEST 11:30h). Please contact us if you would like to have a pairing session for your start of if you have any questions.
+There we have almost daily a stand-up meeting at UTC 10:30h / CET 11:30 (daylight saving time at UTC 09:30h / CEST 11:30h) in the Conference Room or at a Link that is published in the #coding-Kanal. Please contact us if you would like to have a pairing session for your start of if you have any questions.
 
 ### GitHub
 You will find our GitHub repository and the code at [https://github.com/Ocelot-Social-Community/Ocelot-Social](https://github.com/Ocelot-Social-Community/Ocelot-Social).
