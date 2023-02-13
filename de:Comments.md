@@ -9,7 +9,8 @@ Klick ins leere Kommentarfeld, schreib Deinen Kommentar und klick auf `Kommentie
 
 Falls das Kommentieren nicht möglich ist, liegt es daran:
 * dass der Beitrag in einer [Gruppe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Groups) veröffentlicht wurde und nur deren Mitglieder ihn kommentieren können.
-* dass Du den Autor des Beitrags oder der Autor Dich [gesperrt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hat.
+* dass Du den Autor des Beitrags [gesperrt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hast.
+* dass der Autor Dich [gesperrt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hat.
 
 ## Auf Kommentare antworten
 Klick auf den `Antworten`-Knopf unterhalb des Kommentars, damit der Benutzername dieses Benutzers als Erwähnung in Deinen Kommentar übernommen und er benachrichtigt wird. Weitere [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) kannst Du von Hand hinzufügen.
