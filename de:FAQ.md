@@ -141,7 +141,7 @@ Unser GitHub Repository mit dem Programm-Code findest du auf [https://github.com
 Kommentiere auf ein Issue, dass dich interessiert, und wir melden uns darauf bei dir.
 
 ## Wie kann ich spenden?
-Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Die Software wird hauptsächlich vom Entwicklerverein [busFaktor() e.V.](https://www.busfaktor.org/de) entwickelt. Du kannt uns mit einer [Spende](https://www.busfaktor.org/de/spenden) an den busFaktor() e.V. unterstützen, mit dem Stichwort: ocelot.social. Vielen Dank dafür! ❤️
+Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Die Software wird hauptsächlich vom Entwicklerverein [busFaktor() e.V.](https://www.busfaktor.org/de) entwickelt. Die Spendenangaben findest du [hier](https://www.busfaktor.org/de/spenden). Vielen Dank dafür! ❤️
 
 ## Was kann ich tun, um ocelot.social bekannter zu machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
