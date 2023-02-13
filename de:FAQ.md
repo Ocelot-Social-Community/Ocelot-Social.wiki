@@ -54,7 +54,7 @@
 ### Gruppen
 * Gruppenprofil
 * Benutzerrollen der Gruppe: Mitglied, Administrator, Inhaber
-* Mitglieder verwalten: einlaen, freischalten, löschen
+* Mitglieder verwalten: einladen, freischalten, löschen
 ### Karte
 * Standorte von Benutzern und Gruppen
 * Suche
