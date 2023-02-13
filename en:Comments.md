@@ -9,7 +9,8 @@ Click into the empty comment field below a post, write a comment and click the `
 
 if commenting is not possible it means that:
 * the post has been published in a [group](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups) and only their members can comment it.
-* you blocked the author of the post or the author blocked you. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking).
+* you [blocked](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking) the author of the post. 
+* the author [blocked](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking) you.
 
 ## Replying to comments
 Click the reply button below the comment to add the username of this user as a mention into your comment. You can add more [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) manually.
