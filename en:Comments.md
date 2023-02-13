@@ -8,7 +8,7 @@ Please stick to your network's Code of Conduct in what you write. Rule of thumb:
 Click into the empty comment field below a post, write a comment and click the `Comment` button. You can use the [text editor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor) to format your text and [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) to mention and notify other users. [Hashtags](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags) don't work in comments.
 
 if commenting is not possible it means that:
-* the post has been published in a group and only their members can comment it.
+* the post has been published in a [group](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups) and only their members can comment it.
 * you blocked the author of the post or the author blocked you. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking).
 
 ## Replying to comments
