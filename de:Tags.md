@@ -18,5 +18,5 @@ Tags können für viele Zwecke genutzt werden, auch um Gruppen zu bilden und sic
 * mindestens ein Groß- oder Kleinbuchstabe – auch in anderen Schriften der Welt möglich
 * Zahlen (0 bis 9)
 * Unterstrich
-4. Kommt der Tag-Begriff im Netzwerk schon vor, dann wähle ihn aus der Liste aus. Falls er in der Liste markiert ist, dann drück die `Eingabetaste`.
-5. Ist der Begriff neu, dann wähle ihn aus der Liste aus oder drück die `Leerschlag`-Taste.
+4. Kommt der Tag im Netzwerk schon vor, dann wähle ihn aus der Liste aus. Falls er in der Liste markiert ist, dann drück die `Eingabetaste`.
+5. Ist der Tag neu, dann wähle ihn unter "Neuer Hashtag" aus oder drück die `Leerschlag`-Taste.
