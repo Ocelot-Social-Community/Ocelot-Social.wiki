@@ -13,7 +13,7 @@ Tags können für viele Zwecke genutzt werden, auch um Gruppen zu bilden und sic
 **Hinweis**: Tags können nur in Beiträgen und nicht in Kommentaren verwendet werden.
 ### Tag einfügen
 1. Setze den Cursor in Deinen Beitrag.
-2- Gib das Doppelkreuz-Zeichen (`#`) ein. Davor muss ein Leerschlag oder der Zeilenbeginn sein. Auf der deutschen Tastatur befindet sich das Doppelkreuz meist auf der Taste zwischen dem `Ä` und der `Eingabetaste`. Auf der Schweizer Tastatur liegt es als dritte Belegung auf der Zifferntaste `3`. Kopiere es sonst von der [Doppelkreuz-Seite](https://de.wikipedia.org/wiki/Doppelkreuz_(Schriftzeichen)) der Wikipedia und füge es im Beitrag ein.
+2. Gib das Doppelkreuz-Zeichen (`#`) ein. Davor muss ein Leerschlag oder der Zeilenbeginn sein. Auf der deutschen Tastatur befindet sich das Doppelkreuz meist auf der Taste zwischen dem `Ä` und der `Eingabetaste`. Auf der Schweizer Tastatur liegt es als dritte Belegung auf der Zifferntaste `3`. Kopiere es sonst von der [Doppelkreuz-Seite](https://de.wikipedia.org/wiki/Doppelkreuz_(Schriftzeichen)) der Wikipedia und füge es im Beitrag ein.
 3. Gib den entsprechenden Begriff ein. Folgende Zeichen sind dabei möglich: 
 * mindestens ein Groß- oder Kleinbuchstabe – auch in anderen Schriften der Welt möglich
 * Zahlen (0 bis 9)
