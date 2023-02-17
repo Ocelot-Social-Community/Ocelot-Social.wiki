@@ -18,4 +18,4 @@ Hashtags can be used for many purposes, even to build groups and connect with ot
 * number(s)
 * underline(s)
 4. If the tag already exists in the network please click on it on the list. If it is highlighted there just press the `Enter` key.
-5. If it is a new keyword please click under "New hashtag" or press the `Space` key.
+5. If it is a new keyword please click the new hashtag unter "New hashtag" or press the `Space` key.
