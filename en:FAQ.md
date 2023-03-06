@@ -149,7 +149,7 @@ If you are a user of the communication platform Discord then please report the b
 
 GitHub is the online platform for Open Source software. This is how you can report a bug on GitHub:
 
-1. Visit the [GitHub page of Human Connection](https://github.com/Ocelot-Social/Ocelot-Social/).
+1. Visit the [GitHub page of Ocelot.Social](https://github.com/Ocelot-Social/Ocelot-Social/).
 2. In the menu click on `Issues`.
 3. Enter a keyword in the search field to check if the bug has already been reported on GitHub.
 4. If not, click on the button `New Issue`.
