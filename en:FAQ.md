@@ -162,8 +162,6 @@ GitHub is the online platform for Open Source software. This is how you can repo
 9. Click on `Submit new issue`.
 10. Log out of GitHub.
 
-Many thanks for your help!                                                     
-
 You can follow the status of development anytime and will be notified by e-mail about comments and changes of this issue.
 
 ### How can I help as a software developer?
