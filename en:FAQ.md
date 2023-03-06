@@ -147,7 +147,7 @@ Please contact our support by [email](#contact) providing these details:
 
 If you are a user of the communication platform Discord then please report the bug in our [Discord channel](#contact).
 
-#### c) GitHub
+#### c) Report it on GitHub
 
 GitHub is the online platform for Open Source software. This is how you can report a bug on GitHub:
 
