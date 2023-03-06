@@ -2,26 +2,27 @@
 
 ## Übersicht
 **Allgemeines:**
-* [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
+* [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
 
 **Funktionen:**
-* [Welche Funktionen hat dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-funktionen-hat-dieses-netzwerk)
-* [In welchen Sprachen ist das Netzwerk verfügbar?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
-* [Welche Browser werden empfohlen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#welche-browser-werden-empfohlen)
-* [Gibt es eine App für dieses Netzwerk?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-für-dieses-netzwerk)
-* [Ist das Netzwerk barrierefrei?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#ist-das-netzwerk-barrierefrei)
+* [Welche Funktionen hat dieses Netzwerk?](#welche-funktionen-hat-dieses-netzwerk)
+* [In welchen Sprachen ist das Netzwerk verfügbar?](#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
+* [Welche Browser werden empfohlen?](#welche-browser-werden-empfohlen)
+* [Gibt es eine App für dieses Netzwerk?](#gibt-es-eine-app-für-dieses-netzwerk)
+* [Ist das Netzwerk barrierefrei?](#ist-das-netzwerk-barrierefrei)
 
 **Eigenes Netzwerk betreiben:**
-* [Wie kann ich ein eigenes Netzwerk mit Ocelot.Social betreiben?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-ein-eigenes-netzwerk-mit-ocelotsocial-betreiben)
-* [Wie kann ich die Software installieren?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-die-software-installieren)
+* [Wie kann ich ein eigenes Netzwerk mit Ocelot.Social betreiben?](#wie-kann-ich-ein-eigenes-netzwerk-mit-ocelotsocial-betreiben)
+* [Wie kann ich die Software installieren?](#wie-kann-ich-die-software-installieren)
 
 **Mitmachen und Unterstützen:**
-* [Wie kann ich als Softwareentwickler mitmachen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-als-softwareentwickler-mitmachen)
-* [Wie kann ich spenden?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-spenden)
-* [Was kann ich tun, um ocelot.social bekannter zu machen?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#was-kann-ich-tun-um-ocelotsocial-bekannter-zu-machen)
+* [Wie kann ich einen Fehler des Netzwerks melden?](#wie-kann-ich-einen-fehler-des-netzwerks-melden)
+* [Wie kann ich als Softwareentwickler mitmachen?](#wie-kann-ich-als-softwareentwickler-mitmachen)
+* [Wie kann ich spenden?](#wie-kann-ich-spenden)
+* [Wie kann ich ocelot.social bekannter machen?](#wie-kann-ich-ocelotsocial-bekannter-machen)
 
 **Kontakt**
-* [Kontaktiere uns](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#kontakt)
+* [Kontaktiere uns](#kontakt)
 
 
 ## Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?
@@ -126,6 +127,45 @@ Du benötigst eine Domain und ein Webhosting (= Platz auf einem geeigneten Webse
 ## Wie kann ich die Software installieren?
 Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation) (auf Englisch). Wir unterstützen Dich gerne dabei! Unsere Kontaktangaben findest Du weiter unten.
 
+## Wie kann ich einen Fehler des Netzwerks melden?
+
+Indem Du den Fehler den Entwicklern meldest, trägst Du zur Verbesserung dieses Netzwerks bei. Es stehen Dir mehrere Möglichkeiten zur Verfügung:
+
+### a) E-Mail
+
+Sende eine Nachricht an unsere [E-Mail-Adresse](https://github.com/Ocelot-Social-Community/Ocelot-Social#contact) mit folgenden Angaben:
+
+* Was funktioniert nicht? Füge wenn möglich eine Bildschirmkopie bei.
+* Wann trat der Fehler auf (Datum und Uhrzeit)?
+* Wo tritt der Fehler auf, bei welcher Seite/Ansicht?
+* Welche Aktionen führst Du durch, bis es zum Fehler kommt? (sogenannter "Klickpfad")
+* Welchen Browser und welche -Version verwendest Du?
+* Welches Betriebssytem verwendest Du und welche -Version?
+
+### b) Discord
+
+Wenn Du ein Benutzerkonto für die Kommunikationsplattform Discord hast, dann melde uns den Fehler in unserem [Discord-Kanal](https://github.com/Ocelot-Social-Community/Ocelot-Social#contact).
+
+### c) Fehler auf GitHub melden
+
+GitHub ist eine Plattform für Open-Source-Software. Die Benutzeroberfläche ist auf Englisch, denn die meisten internationalen Open-Source-Entwickler sprechen zwar Englisch aber kein Deutsch. Bitte schreib darum wenn möglich auf Englisch. 
+
+Falls Du kein Englisch kannst, dann darfst Du den Fehler auch gerne auf Deutsch melden und wir übersetzen das dann für die Entwickler. Oder nutze einfach einen der anderen Kanäle, siehe weiter unten.
+
+So meldest Du auf GitHub einen Fehler:
+
+1. Geh auf die [GitHub-Seite von ocelot.social](https://github.com/Ocelot-Social/Ocelot-Social/).
+2. Klick im Menü auf den Reiter `Issues`.
+3. Überprüfe mit einer Stichwortsuche, ob der Fehler schon gemeldet wurde.
+4. Wenn nicht, dann klick auf den Knopf `New Issue` und melde Dich mit Deinen GitHub-Zugangsdaten an. Hast Du noch kein Konto, dann erstelle Dir kostenlos eines.
+5. Klick bei `Bug Report` auf den Knopf `Get started`.
+6. Gib einen sinnvollen Titel ein.
+7. Fülle die benötigten Angaben im Textfeld aus. Abschnitte, welche mit ## (= Untertitel) und mit <!-- (= Kommentare) beginnen, kannst Du stehen lassen.
+8. Klick auf den Knopf `Submit new issue`.
+9. Logge Dich aus GitHub aus.
+
+Bei Kommentaren und Änderungen zum gemeldeten Fehler wirst Du automatisch per E-Mail informiert und kannst den Stand der Entwicklung einsehen.
+
 ## Wie kann ich als Softwareentwickler mitmachen?
 Wir freuen uns, mit Dir zu arbeiten!
 
@@ -143,7 +183,7 @@ Kommentiere auf ein Issue, dass dich interessiert, und wir melden uns darauf bei
 ## Wie kann ich spenden?
 Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Die Software wird hauptsächlich vom Entwicklerverein [busFaktor() e.V.](https://www.busfaktor.org/de) entwickelt. Die Spendenangaben findest du [hier](https://www.busfaktor.org/de/spenden). Vielen Dank dafür! ❤️
 
-## Was kann ich tun, um ocelot.social bekannter zu machen?
+## Wie kann ich ocelot.social bekannter machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
 * Gib Ocelot ein Like bei https://alternativeto.net/software/ocelot-social/.
 * Gib ocelot.social einen Stern auf https://github.com/Ocelot-Social-Community/Ocelot-Social
@@ -152,6 +192,5 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 * Verfasse einen Artikel zu ocelot.social oder wende Dich an die Lokalredaktion.
 
 ## Kontakt
-Wenn Du Interesse als zukünftiger Netzwerkbetreiber oder Nutzer hast, nehme gerne Kontakt mit uns auf:
 * [hello@ocelot.social](mailto:hello@ocelot.social)
 * [Discord](https://discord.com/invite/DFSjPaX)
