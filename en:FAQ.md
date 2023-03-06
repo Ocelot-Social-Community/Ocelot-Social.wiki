@@ -128,7 +128,9 @@ See our [installation guide](https://github.com/Ocelot-Social-Community/Ocelot-S
 
 ### How can I report a bug?
 
-By reporting an error you contribute to the quality of this network. There are several ways to report an error:
+By reporting an error you contribute to the quality of this network. Thank you!
+
+There are several ways to report an error:
 
 #### a) Email
 
