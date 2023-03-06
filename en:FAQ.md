@@ -2,27 +2,27 @@
 
 ## Overview
 **General:**
-* [How is ocelot.social different from other social networks?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-is-ocelotsocial-different-from-other-social-networks)
+* [How is ocelot.social different from other social networks?](#how-is-ocelotsocial-different-from-other-social-networks)
 
 **Features:**
-* [What are the features?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#what-are-the-features)
-* [In what languages is the network available?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#in-what-languages-is-the-network-available)
-* [Which browsers are recommended?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#which-browsers-are-recommended)
-* [Is there a mobile app for this network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
-* [Is this network accessible for people with a disability?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-this-network-accessible-for-people-with-a-disability)
+* [What are the features?](#what-are-the-features)
+* [In what languages is the network available?](#in-what-languages-is-the-network-available)
+* [Which browsers are recommended?](#which-browsers-are-recommended)
+* [Is there a mobile app for this network?](#is-there-a-mobile-app)
+* [Is this network accessible for people with a disability?](#is-this-network-accessible-for-people-with-a-disability)
 
 **Operating your own network:**
-* [How can I operate an own Ocelot.Social network?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-operate-an-own-ocelotsocial-network)
-* [How can I install the software?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-install-the-software)
+* [How can I operate an own Ocelot.Social network?](#how-can-i-operate-an-own-ocelotsocial-network)
+* [How can I install the software?](#how-can-i-install-the-software)
 
 **Contributing and promoting:**
-* [How can I report a bug?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
-* [How can I help as a software developer?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-help-as-a-software-developer)
-* [How can I make a donation?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-make-a-donation)
-* [How can I promote ocelot.social?](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-promote-ocelotsocial)
+* [How can I report a bug?](#how-can-i-report-a-bug)
+* [How can I help as a software developer?](#how-can-i-help-as-a-software-developer)
+* [How can I make a donation?](#how-can-i-make-a-donation)
+* [How can I promote ocelot.social?](#how-can-i-promote-ocelotsocial)
 
 **Contact**
-* [Please contact us](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#contact)
+* [Please contact us](#contact)
 
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
@@ -125,6 +125,44 @@ You need a domain and a web hosting (= space on a suitable web server), on which
 
 ### How can I install the software?.
 See our [installation guide](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation). We are happy to support you! You'll find our contact details below.
+
+### How can I report a bug?
+
+By reporting an error you contribute to the quality of this network. There are several ways to report an error:
+
+#### a) Email
+
+Please contact our support by [email](#contact) providing these details:
+
+* What doesn't work? Add a screenshot if possible.
+* When did the error occur (date, time)?
+* Where did the error occur, on which page or view?
+* What steps did you take until the error occured? (so-called "click path")
+* Which browser and which version do you use?
+* Which operating system and which version do you use?
+
+#### b) Discord
+
+If you are a user of the communication platform Discord then please report the bug in our [Discord channel](#contact).
+
+#### c) GitHub
+
+GitHub is the online platform for Open Source software. This is how you can report a bug on GitHub:
+
+1. Visit the [GitHub page of Human Connection](https://github.com/Ocelot-Social/Ocelot-Social/).
+2. In the menu click on `Issues`.
+3. Enter a keyword in the search field to check if the bug has already been reported on GitHub.
+4. If not, click on the button `New Issue`.
+5. Log into GitHub - or create a user account if you don't have any.
+6. On the line `Bug Report` click on the button `Get started`.
+7. Enter a meaningful title.
+8. Complete the required details in the text field. Leave the sections starting with special characters.
+9. Click on `Submit new issue`.
+10. Log out of GitHub.
+
+Many thanks for your help!                                                     
+
+You can follow the status of development anytime and will be notified by e-mail about comments and changes of this issue.
 
 ### How can I help as a software developer?
 We are excited to work with you! 
