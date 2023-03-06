@@ -129,7 +129,9 @@ Siehe die [Installationsanleitung](https://github.com/Ocelot-Social-Community/Oc
 
 ## Wie kann ich einen Fehler des Netzwerks melden?
 
-Indem Du den Fehler den Entwicklern meldest, trägst Du zur Verbesserung dieses Netzwerks bei. Es stehen Dir mehrere Möglichkeiten zur Verfügung:
+Indem Du den Fehler den Entwicklern meldest, trägst Du zur Verbesserung dieses Netzwerks bei. Herzlichen Dank!
+
+Es stehen Dir mehrere Möglichkeiten zur Verfügung:
 
 ### a) E-Mail
 
@@ -163,6 +165,7 @@ So meldest Du auf GitHub einen Fehler:
 7. Fülle die benötigten Angaben im Textfeld aus. Abschnitte, welche mit ## (= Untertitel) und mit <!-- (= Kommentare) beginnen, kannst Du stehen lassen.
 8. Klick auf den Knopf `Submit new issue`.
 9. Logge Dich aus GitHub aus.
+
 
 Bei Kommentaren und Änderungen zum gemeldeten Fehler wirst Du automatisch per E-Mail informiert und kannst den Stand der Entwicklung einsehen.
 
