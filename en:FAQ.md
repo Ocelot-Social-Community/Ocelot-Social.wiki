@@ -185,7 +185,7 @@ Your donation is very welcome and helps to enhance and improve the network. This
 * Add the link [ocelot.social](https://ocelot.social) to your website.
 * Give ocelot.social a Like at https://alternativeto.net/software/ocelot-social/ or add your comment or review there.
 * Star our project on GitHub at https://github.com/Ocelot-Social-Community/Ocelot-Social/.
-* Subscribe to the [YouTube channel of busFaktor() e.V.](https://youtube.com/channel/UCJcS3MhONRJsw_V__1PuBpQ) and their videos a like.
+* Subscribe to the [YouTube channel of busFaktor() e.V.](https://youtube.com/channel/UCJcS3MhONRJsw_V__1PuBpQ) and give a like to their videos.
 * Promote it on your social networks.
 * Tell your friends about it by word-of-mouth.
 * Write a press article on ocelot.social or contact the editorial office of your local newspage or radio station.
