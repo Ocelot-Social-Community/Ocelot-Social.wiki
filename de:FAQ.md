@@ -188,7 +188,7 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 
 ## Wie kann ich ocelot.social bekannter machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
-* Gib Ocelot ein Like bei https://alternativeto.net/software/ocelot-social/.
+* Gib Ocelot ein Like bei https://alternativeto.net/software/ocelot-social/ bzw. schreibe dort einen Kommentar oder eine Bewertung.
 * Gib ocelot.social einen Stern auf https://github.com/Ocelot-Social-Community/Ocelot-Social
 * Mach Werbung auf Deinen Sozialen Netzwerken.
 * Informiere Deine Freunde (Mundpropaganda).
