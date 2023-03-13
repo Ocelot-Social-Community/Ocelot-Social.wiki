@@ -190,6 +190,7 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
 * Gib Ocelot ein Like bei https://alternativeto.net/software/ocelot-social/ bzw. schreibe dort einen Kommentar oder eine Bewertung.
 * Gib ocelot.social einen Stern auf https://github.com/Ocelot-Social-Community/Ocelot-Social
+* Abonniere den [YouTube-Kanal von busFaktor() e.V.](https://youtube.com/channel/UCJcS3MhONRJsw_V__1PuBpQ) und gib den Videos ein Daumenhoch.
 * Mach Werbung auf Deinen Sozialen Netzwerken.
 * Informiere Deine Freunde (Mundpropaganda).
 * Verfasse einen Artikel zu ocelot.social oder wende Dich an die Lokalredaktion.
