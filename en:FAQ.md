@@ -183,7 +183,7 @@ Your donation is very welcome and helps to enhance and improve the network. This
 
 ### How can I promote ocelot.social?
 * Add the link [ocelot.social](https://ocelot.social) to your website.
-* Give ocelot.social a Like at https://alternativeto.net/software/ocelot-social/.
+* Give ocelot.social a Like at https://alternativeto.net/software/ocelot-social/ or add your comment or review there.
 * Star our project on GitHub at https://github.com/Ocelot-Social-Community/Ocelot-Social/.
 * Promote it on your social networks.
 * Tell your friends about it by word-of-mouth.
