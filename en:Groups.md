@@ -6,6 +6,7 @@ These options are available to you:
 * In the top bar click on your profile picture and then on `Groups`. Depending on how your network is configured, there may be a `Groups` menu item or a group icon in the top bar.
 
 ## Join a group
+On the group page select `Join`.
 Depending on the group type and the settings of the group (see below) you can:
 * join the group directly
 * join the group only after your membership has been activated by the group owner
