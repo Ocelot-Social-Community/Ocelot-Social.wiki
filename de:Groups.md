@@ -86,9 +86,10 @@ Derzeit ist die Administrator-Rolle noch identisch mit dem Mitglied. In Zukunft 
 #### Inhaber
 * kann die Einstellungen der Gruppe ändern
 * kann Mitglieder einladen
-* kann Mitglieder entfernen - noch nicht verfügbar [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+* kann Mitglieder ausladen
 * kann die Benutzerrolle der Mitglieder ändern (Ausnahmen: die eigene und die von Inhabern)
-* kann die Gruppe löschen - nocht nicht verfügbar [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
+* kann die Gruppe löschen - noch nicht verfügbar [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 
 ### Mitglied entfernen
-Diese Funktion ist noch nicht verfügbar. [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+1. Klick in den Gruppeneinstellungen auf `Mitglieder`.
+2. Klick beim Benutzer auf `Entfernen`.
