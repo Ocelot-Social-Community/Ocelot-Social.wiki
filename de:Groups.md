@@ -1,4 +1,5 @@
 # Gruppen
+
 ## Gruppe suchen
 Diese Möglichkeiten stehen Dir zur Verfügung:
 * Gib im Suchfeld einen Suchbegriff ein und klick auf das betreffende Suchergebnis. Um spezifisch nur nach Gruppen zu suchen, gib das `&`-Zeichen als Vorzeichen ein.
@@ -6,6 +7,7 @@ Diese Möglichkeiten stehen Dir zur Verfügung:
 * Klick in der Titelzeile auf Dein Profilbild und dann auf `Gruppen`. Je nach Konfiguration des Netzwerks gibt es einen Menüpunkt `Gruppen` oder ein Gruppen-Symbol.
 
 ## Einer Gruppe beitreten
+Klick auf der Gruppenseite auf `Beitreten`. 
 Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst Du:
 * der Gruppe direkt beitreten
 * erst nach Freischaltung durch den Gruppen-Inhaber beitreten
@@ -74,12 +76,12 @@ Diese Funktion ist noch nicht verfügbar. [#5388](https://github.com/Ocelot-Soci
 
 #### Ausstehendes Mitglied
 * wurde in die Gruppe eingeladen
-* wird nach dessen Zustimmung zum einfachen Mitglied
-#### Einfaches Mitglied
+* wird nach dessen Zustimmung zum Mitglied
+#### Mitglied
 * kann Beiträge schreiben und kommentieren
 
 #### Administrator
-Derzeit ist die Administrator-Rolle noch identisch mit dem einfachen Mitglied. In Zukunft sollen Administratoren zum Beispiel Mitglieder einladen oder ausstehende Mitglieder freischalten können. [#5386](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5386)
+Derzeit ist die Administrator-Rolle noch identisch mit dem Mitglied. In Zukunft sollen Administratoren zum Beispiel Mitglieder einladen oder ausstehende Mitglieder freischalten können. [#5386](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5386)
 
 #### Inhaber
 * kann die Einstellungen der Gruppe ändern
