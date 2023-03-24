@@ -13,4 +13,4 @@ Eine Benachrichtigung erhältst Du:
 ## Benachrichtigungen anschauen
 Hast Du neue, ungelesene Nachrichten, dann erscheint das Glocken-Symbol in der Kopfzeile in Grün einschließlich der Anzahl der neuen Nachrichten. Klick auf diese Glocke, um eine Vorschau der Nachrichten zu sehen. 
 
-Klick auf eine Nachricht, um zum entsprechenden Beitrag oder Kommentar zu gelangen, oder auf `Alle Benachrichtigungen`, um zur Benachrichtigungsseite zu gelangen. Dort kannst Du die Nachrichten nach gelesenen und ungelesenen filtern.
+Klick auf eine Nachricht, um zum entsprechenden Beitrag oder Kommentar zu gelangen, oder auf `Alle Benachrichtigungen`, um zur Benachrichtigungsseite zu gelangen. Dort kannst Du die Nachrichten nach gelesenen und ungelesenen filtern bzw. alle als gelesen markieren.
