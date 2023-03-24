@@ -12,6 +12,6 @@ You get a notification:
 ## Viewing your notifications
 If you have unread messages the bell symbol in the page header turns green and shows the number of unread messages. Click the bell to preview your notifications. 
 
-Next, click a notification to view the respective post or comment or click `All notifications` to get to the notifications page where you can filter notifications by read or unread.
+Next, click a notification to view the respective post or comment or click `All notifications` to get to the notifications page where you can filter notifications by read or unread and mark all as read.
 
 
