@@ -86,7 +86,8 @@ Currently, this role is identical to the simple member's role. In the future, ad
 * can delete the group - to be developed [#5388](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5388)
 * can invite members
 * can change the user role of the members (exceptions: own role and role of owners)
-* can remove members - to be developed [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+* can remove members
 
 ## Remove a member
-This function is to be developed [#5389](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/5389)
+1. Click on `Members` in the group settings.
+2. Next to the member click on `Remove`.
