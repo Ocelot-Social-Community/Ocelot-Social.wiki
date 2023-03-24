@@ -3,7 +3,11 @@
 You can notify other users in posts or comments by using mentions. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions).
 
 ## When do you get a notification?
-You get a notification if someone publishes a comment in one of your posts or [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) you in any post or comment.
+You get a notification:
+* if someone has added a comment in one of your posts
+* if someone [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) you in any post or comment
+* if your role in a group has been changed
+* as a group owner if a member has joined or left
 
 ## Viewing your notifications
 If you have unread messages the bell symbol in the page header turns green and shows the number of unread messages. Click the bell to preview your notifications. 
