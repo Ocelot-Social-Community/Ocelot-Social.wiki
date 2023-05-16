@@ -26,7 +26,7 @@ Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/d
 #### 4.4. Tags anfügen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Tags).
 #### 4.5. Kategorien
-Wähle die Kategorien, zu denen der Beitrag gehört.
+Wähle die Kategorien, zu denen der Beitrag gehört. Bei Gruppenbeiträgen sind die Kategorien der Gruppe vorausgewählt.
 ### 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
 ### 6. Sichtbarkeit von Beiträgen
