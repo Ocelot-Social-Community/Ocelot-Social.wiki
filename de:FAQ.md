@@ -24,6 +24,7 @@
 **Kontakt**
 * [Kontaktiere uns](#kontakt)
 
+## ALLGEMEINES
 
 ## Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?
 * **Open Source**: Der Programmiercode dieses Netzwerks ist quelloffen. Der Code ist somit öffentlich verfügbar und kann jederzeit überprüft, kopiert, verwendet, geändert und weiterentwickelt werden. Du kannst Dich aktiv als Entwicklerin/Entwickler oder Übersetzerin/Übersetzer an der Verbesserung und Weiterentwicklung beteiligen.
@@ -31,6 +32,8 @@
 * **Datenschutz**: Deine Daten werden nicht an Werbetreibende verkauft und es werden keine Benutzerprofile erstellt, außer der Betreiber des betreffenden Netzwerks weist in seiner Datenschutzerklärung ausdrücklich darauf hin.
 * **Spendenfinanziert**: Die Software ocelot.social ist spendenbasiert, das heißt, Du kannst einen Ausgleich in Form einer Spende oder einer Mithilfe geben.
 * **Selbstbestimmung**: Unabhängigkeit von den Nutzungsbedingungen der bekannten großen Sozialen Netzwerke: Der Betreiber eines Ocelot.Social-Netzwerks legt seine eigenen Nutzungsbedingungen fest.
+
+## FUNKTIONEN
 
 ## Welche Funktionen hat dieses Netzwerk?
 
@@ -121,6 +124,8 @@ Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iO
 ## Ist das Netzwerk barrierefrei?
 Barrierefreiheit bezeichnet den Zugang eines Dienstes dergestalt, dass er auch von Menschen mit Beeinträchtigungen ohne Schwierigkeiten genutzt werden kann. Momentan sind ocelot.socia-Netzwerke noch nicht barrierefrei, doch wir arbeiten daran.
 
+## EIGENES NETZWERK BETREIBEN
+
 ## Wie kann ich ein eigenes Netzwerk mit Ocelot.Social betreiben?
 Du benötigst eine Domain und ein Webhosting (= Platz auf einem geeigneten Webserver), auf dem die Ocelot.Software installiert werden kann. Auf Anfrage bieten wir dir einen Hosted Service an.
 
@@ -169,6 +174,8 @@ So meldest Du auf GitHub einen Fehler:
 
 Bei Kommentaren und Änderungen zum gemeldeten Fehler wirst Du automatisch per E-Mail informiert und kannst den Stand der Entwicklung einsehen.
 
+## MITMACHEN UND UNTERSTÜTZEN
+
 ## Wie kann ich als Softwareentwickler mitmachen?
 Wir freuen uns, mit Dir zu arbeiten!
 
@@ -195,6 +202,8 @@ Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweit
 * Informiere Deine Freunde (Mundpropaganda).
 * Verfasse einen Artikel zu ocelot.social oder wende Dich an die Lokalredaktion.
 
-## Kontakt
+## KONTAKT
+
+## Kontaktiere uns
 * [hello@ocelot.social](mailto:hello@ocelot.social)
 * [Discord](https://discord.com/invite/DFSjPaX)
