@@ -24,12 +24,16 @@
 **Contact**
 * [Please contact us](#contact)
 
+## GENERAL
+
 ### How is ocelot.social different from other social networks?
 * **Open Source**: The software code of this network is Open Source. This means that the code is public and can be copied, used, modified, enhanced and verified by anyone. You can contribute as a developer or translator to improve and enhance this project.
 * **Not for profit**: Ocelot.social is non-profit, serving the public good. The network is developed and maintained by a non-profit association located in Germany, assisted by open source contributors around the world.
 * **Privacy**: Your data will not be sold to advertisers and no user profiling will be done unless the operator of the network in question explicitly states this in its privacy policy.
 * **Funded by donations**: The ocelot.social software is funded by donations which means that you may or may not give some love back by a donation or by other ways of contributing.
 * **Self-determination**: Independence from the terms of use of the well-known major social networks: The operator of an Ocelot.Social network sets its own terms of use.
+
+## FEATURES
 
 ### What are the features?
 
@@ -120,11 +124,15 @@ Now the logo of the network is on your Home screen. Tap on it to get into the ne
 ### Is this network accessible for people with a disability?
 Accessibility means the hurdleless access and use of our network for people with disabilities. Unfortunately, our network is not quite accessible and we are working on it.
 
+## OPERATING YOUR OWN NETWORK
+
 ### How can I operate an own Ocelot.Social network?
 You need a domain and a web hosting (= space on a suitable web server), on which the Ocelot.software can be installed. On request we offer you a hosted service.
 
 ### How can I install the software?.
 See our [installation guide](https://github.com/Ocelot-Social-Community/Ocelot-Social#installation). We are happy to support you! You'll find our contact details below.
+
+## CONTRIBUTING AND PROMOTING
 
 ### How can I report a bug?
 
@@ -190,7 +198,9 @@ Your donation is very welcome and helps to enhance and improve the network. This
 * Tell your friends about it by word-of-mouth.
 * Write a press article on ocelot.social or contact the editorial office of your local newspage or radio station.
 
-## Contact
+## CONTACT
+
+## Contact us
 Are you interested in operating your own ocelot network becoming a user? Please contact us here:
 * [hello@ocelot.social](mailto:hello@ocelot.social)
 * [Discord](https://discord.com/invite/DFSjPaX)
