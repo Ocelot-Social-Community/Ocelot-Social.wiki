@@ -1,28 +1,28 @@
 # Häufige Fragen (FAQ)
 
 ## Übersicht
-**Allgemeines:**
+**[Allgemeines:](#allgemeines)**
 * [Wie unterscheidet sich ocelot.social von anderen Sozialen Netzwerken?](#wie-unterscheidet-sich-ocelotsocial-von-anderen-sozialen-netzwerken)
 
-**Funktionen:**
+**[Funktionen:](#funktionen)**
 * [Welche Funktionen hat dieses Netzwerk?](#welche-funktionen-hat-dieses-netzwerk)
 * [In welchen Sprachen ist das Netzwerk verfügbar?](#in-welchen-sprachen-ist-das-netzwerk-verfügbar)
 * [Welche Browser werden empfohlen?](#welche-browser-werden-empfohlen)
 * [Gibt es eine App für dieses Netzwerk?](#gibt-es-eine-app-für-dieses-netzwerk)
 * [Ist das Netzwerk barrierefrei?](#ist-das-netzwerk-barrierefrei)
 
-**Eigenes Netzwerk betreiben:**
+**[Eigenes Netzwerk betreiben:](#eigenes-netzwerk-betreiben)**
 * [Wie kann ich ein eigenes Netzwerk mit Ocelot.Social betreiben?](#wie-kann-ich-ein-eigenes-netzwerk-mit-ocelotsocial-betreiben)
 * [Wie kann ich die Software installieren?](#wie-kann-ich-die-software-installieren)
 
-**Mitmachen und Unterstützen:**
+**[Mitmachen und Unterstützen:](#mitmachen-und-unterstützen)**
 * [Wie kann ich einen Fehler des Netzwerks melden?](#wie-kann-ich-einen-fehler-des-netzwerks-melden)
 * [Wie kann ich als Softwareentwickler mitmachen?](#wie-kann-ich-als-softwareentwickler-mitmachen)
 * [Wie kann ich spenden?](#wie-kann-ich-spenden)
 * [Wie kann ich ocelot.social bekannter machen?](#wie-kann-ich-ocelotsocial-bekannter-machen)
 
-**Kontakt**
-* [Kontaktiere uns](#kontakt)
+**[Kontakt:](#kontakt)**
+* [Kontaktiere uns](#kontaktiere-uns)
 
 ## ALLGEMEINES
 
