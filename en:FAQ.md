@@ -1,28 +1,28 @@
 # Frequently asked questions (FAQ)
 
 ## Overview
-**General:**
+**[General:](#general)**
 * [How is ocelot.social different from other social networks?](#how-is-ocelotsocial-different-from-other-social-networks)
 
-**Features:**
+**[Features:](#features)**
 * [What are the features?](#what-are-the-features)
 * [In what languages is the network available?](#in-what-languages-is-the-network-available)
 * [Which browsers are recommended?](#which-browsers-are-recommended)
 * [Is there a mobile app for this network?](#is-there-a-mobile-app)
 * [Is this network accessible for people with a disability?](#is-this-network-accessible-for-people-with-a-disability)
 
-**Operating your own network:**
+**[Operating your own network:](#operating-your-own-network)**
 * [How can I operate an own Ocelot.Social network?](#how-can-i-operate-an-own-ocelotsocial-network)
 * [How can I install the software?](#how-can-i-install-the-software)
 
-**Contributing and promoting:**
+**[Contributing and promoting:](#contributing-and-promoting)**
 * [How can I report a bug?](#how-can-i-report-a-bug)
 * [How can I help as a software developer?](#how-can-i-help-as-a-software-developer)
 * [How can I make a donation?](#how-can-i-make-a-donation)
 * [How can I promote ocelot.social?](#how-can-i-promote-ocelotsocial)
 
-**Contact**
-* [Please contact us](#contact)
+**[Contact](#contact)**
+* [Please contact us](#contact-us)
 
 ## GENERAL
 
