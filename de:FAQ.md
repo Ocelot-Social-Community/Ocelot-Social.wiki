@@ -181,17 +181,17 @@ Wir freuen uns, mit Dir zu arbeiten!
 
 ### Discord
 
-Unsere Kommunikation findest du auf [Discord](https://discord.com/invite/DFSjPaX).
+Unsere Kommunikation findest Du auf [Discord](https://discord.com/invite/DFSjPaX).
 
-Dort haben wir nahezu jeden Tag ein Daily-Standup um UTC 10:30h / CET 11:30h (zur Sommerzeit um UTC 09:30h / CEST 11:30h) im Conference Room oder unter einem im #coding-Kanal gesendeten Link. Melde dich gerne, wenn du eine Pairing-Session zur Einführung möchtest oder andere Fragen hast.
+Dort haben wir nahezu jeden Tag ein Daily-Standup um UTC 10:30h / CET 11:30h (zur Sommerzeit um UTC 09:30h / CEST 11:30h) im Conference Room oder unter einem im #coding-Kanal gesendeten Link. Melde dich gerne, wenn Du eine Pairing-Session zur Einführung möchtest oder andere Fragen hast.
 
 ### GitHub
-Unser GitHub Repository mit dem Programm-Code findest du auf [https://github.com/Ocelot-Social-Community/Ocelot-Social](https://github.com/Ocelot-Social-Community/Ocelot-Social).
+Unser GitHub Repository mit dem Programm-Code findest Du auf [https://github.com/Ocelot-Social-Community/Ocelot-Social](https://github.com/Ocelot-Social-Community/Ocelot-Social).
 
 Kommentiere auf ein Issue, dass dich interessiert, und wir melden uns darauf bei dir.
 
 ## Wie kann ich spenden?
-Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Die Software wird hauptsächlich vom Entwicklerverein [busFaktor() e.V.](https://www.busfaktor.org/de) entwickelt. Die Spendenangaben findest du [hier](https://www.busfaktor.org/de/spenden). Vielen Dank dafür! ❤️
+Deine Spende ist sehr willkommen and hilft, die ocelot.social-Software zu erweitern und verbessern. Die Software wird hauptsächlich vom Entwicklerverein [busFaktor() e.V.](https://www.busfaktor.org/de) entwickelt. Die Spendenangaben findest Du [hier](https://www.busfaktor.org/de/spenden). Vielen Dank dafür! ❤️
 
 ## Wie kann ich ocelot.social bekannter machen?
 * Setze einen Link zu [ocelot.social](https://ocelot.social) auf Deine Website.
