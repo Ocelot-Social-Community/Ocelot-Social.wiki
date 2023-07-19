@@ -16,7 +16,10 @@ Notice:
 ## Options
 On the map you can:
 * search by city, region or country
-* zoom in and out
+* zoom in and out (also by Shift+hold mouse key down and move mouse)
+* tilt (hold mouse key down and move mouse - or - Shift+arrow up/down)
+* rotate (hold mouse key down and move mouse - or - Shift+arrow left/right)
+* reset to north
 * display it in full screen
 * change the map type
 * center it on your location (requires your approval)
