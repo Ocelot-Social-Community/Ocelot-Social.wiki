@@ -5,7 +5,7 @@ Ab Version 2.4.0 ist eine Landkarte verfügbar.
 Klick auf den Globus-Button in der Kopfzeile.
 
 ## Was findest Du auf der Karte?
-Auf der Landkarte wird der Standort von Benutzern und Gruppen gezeigt, falls sie diesen in ihrem Profil angeben. 
+Auf der Landkarte wird der Standort von Benutzern und Gruppen gezeigt, falls sie diesen in ihrem Profil angeben.
 
 Mit einem Klick auf den Link im Kästchen einer Nadel gelangst du zum entsprechenden Profil. 
 
@@ -16,7 +16,10 @@ Hinweis:
 ## Bedienungsoptionen
 Auf der Karte kannst Du: 
 * nach Ort, Region oder Land suchen
-* hin- und herauszoomen
+* hinein- und herauszoomen (auch mit Shift+Maustaste gedrückt halten und Maus bewegen)
+* kippen (Maustaste gedrückt halten und Maus bewegen oder mit Shift+Pfeil nach oben/unten)
+* drehen (Maustaste gedruckt halten und Maus bewegen oder mit Shift+Pfeil nach links/rechts)
+* nach Norden ausrichten
 * sie als Vollbild darstellen
 * den Kartentyp ändern
 * sie auf deinen Standort zentrieren (benötigt eine Freigabe)
