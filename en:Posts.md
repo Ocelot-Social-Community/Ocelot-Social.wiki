@@ -3,6 +3,9 @@
 ## Creating a post
 ### 1. Create a new post
 On the posts page or on your profile page click the `+` button to launch the post editor.
+
+If you prefer to create an event, read more [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Events).
+
 ### 2. Add a featured post image (optional)
 A featured image can help users recognize what your post is about. 
 
