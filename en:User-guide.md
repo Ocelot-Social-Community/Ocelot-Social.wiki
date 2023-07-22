@@ -17,6 +17,7 @@
 
 ## Posts and comments
 * [Posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts)
+* [Events](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Events)
 * [Comments](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Comments)
 * [Text editor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor)
 * [Sharing video and audio](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Sharing-video-or-audio)
