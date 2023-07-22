@@ -2,6 +2,9 @@
 ## Beitrag erstellen
 ### 1. Neuen Beitrag erstellen
 Klick auf der Beitragsübersicht oder auf deiner Profilseite auf den `+` Button, um den Beitragseditor zu starten.
+
+Falls du ein Event erstellen möchtest, klicke [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Events).
+
 ### 2. Beitragsbild (optional)
 Ein Beitragsbild erleichtert es den Benutzern des Netzwerks, rasch zu erkennen, worum es beim entsprechenden Beitrag geht. 
 
