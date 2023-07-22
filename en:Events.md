@@ -43,7 +43,7 @@ On the post overview page you can sort events by:
 
 Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
 
-## Shouting (recommending) a events
+## Shouting (recommending) an event
 To learn how to recommend events see the [shouts page](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Shouts).
 
 ## Reporting an event
