@@ -6,13 +6,13 @@
 2. Select `Create A New Event`.
 
 ### 2. Add a featured post image (optional)
-Same procedure as with posts.
+Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts).
 
-### 3. Add a post title
-Same procedure as with posts.
+### 3. Add an event title
+Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts).
 
 ### 4. Add the main content
-Same procedure as with posts. Additionally, you can add the start and end time, the venue and city, plus you can indicate whether it's an online event.
+Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts). Additionally, you can add the start and end time, the venue and city, plus you can indicate whether it's an online event.
 
 ## Editing an event
 You can only edit your own events.
