@@ -1,1 +1,50 @@
-Content follows
+# Events
+
+## Creating an event
+### 1. Create a new event
+1. On the posts page or on your profile page click the `+` button to launch the post editor.
+2. Select `Create A New Event`.
+
+### 2. Add a featured post image (optional)
+Same procedure as with posts.
+
+### 3. Add a post title
+Same procedure as with posts.
+
+### 4. Add the main content
+Same procedure as with posts. Additionally, you can add the start and end time, the venue and city, plus you can indicate whether it's an online event.
+
+## Editing an event
+You can only edit your own events.
+1. On the post overview or on the event itself click the three dots and select `Edit post`.
+2. Edit the event.
+3. Click `Save`.
+
+## Deleting an event
+You can only delete your own events.
+On the post overview or on the event itself click the three dots and select `Delete post`.
+
+## Filtering events
+On the post overview page you can filter posts by:
+* posts and/or events
+* the users you follow
+* category
+* all / not ended posts
+
+Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
+
+You can save your filter by clicking the `Save` button.
+
+As of version 2.4.0: If you filter events by categories, the respective category icons are highlighted in the post preview.
+
+## Sorting events
+On the post overview page you can sort events by:
+* newest/oldest (date of publication)
+
+Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
+
+## Shouting (recommending) a events
+To learn how to recommend events see the [shouts page](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Shouts).
+
+## Reporting an event
+If you like to report an event to the moderation please read the page on [reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting).
