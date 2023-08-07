@@ -40,5 +40,8 @@
 ## Groups
 * [Groups](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups)
 
+## Chat
+* [Chat](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Chat)
+
 ## Map
 * [Map](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Map)
