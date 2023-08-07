@@ -17,7 +17,7 @@ To chat with a user, you have two options:
 ## Chat views
 ### Chat main page
 On the chat main page you will find all chats with your chat partners. 
-Here you can filter by chat partner, start a new chat (see above) or siding/showing the list of chat partners.
+Here you can filter by chat partner/room, start a new chat (see above) or siding/showing the list of chat rooms.
 
 ### Chat side pane
 This pane is only for chatting with a single chat partner. 
