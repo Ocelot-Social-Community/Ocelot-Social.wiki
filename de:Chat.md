@@ -20,3 +20,6 @@ Im Chat-Hauptfenster findest Du alle Chats mit deinen Chatpartnern. Hier kannst 
 
 ### Das seitliche Chat-Fenster
 Dieses Fenster ist nur für die Unterhaltung mit einem einzelnen Chatpartner. Das Fenster kannst Du über die entsprechenden Buttons vergrößern (= auf die Chat-Hauptseite wechseln) oder es schließen.
+
+## Benachrichtigung
+Für neue Chat-Nachrichten erfolgt keine Benachrichtigung per E-Mail. Stattdessen zeigt der Zähler beim Meine Chats-Button in der Kopfzeile die Anzahl der neuen Chat-Nachrichten.
