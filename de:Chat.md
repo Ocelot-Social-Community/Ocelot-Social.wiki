@@ -17,7 +17,7 @@ Um mit einem Nutzer zu chatten, hast Du zwei Möglichkeiten:
 ## Chat-Fenster
 ### Hauptfenster
 Im Hauptfenster findest Du alle Chats mit deinen Chatpartnern. 
-Hier kannst Du nach Chatpartner filtern, mit einen neuen Chat beginnen (siehe oben) und die Liste der Chatpartner auf- und zuklappen.
+Hier kannst Du nach Chatpartner/Chatraum filtern, mit einen neuen Chat beginnen (siehe oben) und die Liste der Chaträume auf- und zuklappen.
 
 ### Seitliches Fenster
 Dieses Fenster ist nur für die Unterhaltung mit einem einzelnen Chatpartner. Das Fenster kannst Du über die entsprechenden Buttons vergrößern (= auf die Chat-Hauptseite wechseln) oder es schließen.
