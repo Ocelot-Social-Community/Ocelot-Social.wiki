@@ -28,6 +28,7 @@ On the post overview or on the event itself click the three dots and select `Del
 On the post overview page you can filter posts by:
 * posts and/or events
 * the users you follow
+* your groups
 * category
 * all / not ended posts
 
