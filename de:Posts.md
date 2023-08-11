@@ -48,13 +48,15 @@ Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die
 ## Beiträge filtern
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 * den Benutzern, denen Du folgst
+* deinen Gruppen
 * Kategorien
 
 Klick dazu auf den Filter-Button unterhalb der Kopfzeile (bis Version 2.3.0: neben dem Suchfeld) und wähle die entsprechenden Optionen. 
 
 Deinen Filter kannst Du speichern, indem Du auf den `Speichern`-Knopf klickst.
 
-Seit Version 2.4.0: Filterst Du Beiträge nach Kategorien, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
+Seit Version 2.4.0: 
+Filterst Du Beiträge nach Kategorien, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
 
 ## Beiträge sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
