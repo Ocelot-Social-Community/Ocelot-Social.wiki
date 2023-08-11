@@ -5,9 +5,10 @@ Ab Version 2.4.0 ist eine Landkarte verfügbar.
 Klick auf den Globus-Button in der Kopfzeile.
 
 ## Was findest Du auf der Karte?
-Auf der Landkarte wird der Standort von Benutzern und Gruppen gezeigt, falls sie diesen in ihrem Profil angeben.
+* Den Standort von Benutzern und Gruppen, falls sie diesen in ihrem Profil angeben.
+* Den Ort von Veranstaltungen.
 
-Mit einem Klick auf den Link im Kästchen einer Nadel gelangst du zum entsprechenden Profil. 
+Mit einem Klick auf den Link im Kästchen einer Nadel gelangst du zum entsprechenden Profil bzw. Event.
 
 Hinweis:
 * Ist im Profil das **Land** angegeben, so wird als Standort der **Mittelpunkt des Landes** gezeigt.
