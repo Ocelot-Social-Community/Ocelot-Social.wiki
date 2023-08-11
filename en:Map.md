@@ -5,7 +5,8 @@ A map is available as of version 2.4.0.
 Click on the globe icon in the top bar.
 
 ## What is shown on the map?
-The map shows the location of users and groups, if they specify it in their profile. 
+* The location of users and groups, if they specify it in their profile.
+* The location of events.
 
 Clicking on the link in the box of a pin will take you to the respective profile.
 
