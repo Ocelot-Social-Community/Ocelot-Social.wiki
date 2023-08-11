@@ -49,13 +49,15 @@ On the post overview or on the post itself click the three dots and select `Dele
 ## Filtering posts
 On the post overview page you can filter posts by:
 * the users you follow
+* your groups
 * category
 
 Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
 
 You can save your filter by clicking the `Save` button.
 
-As of version 2.4.0: If you filter posts by categories, the respective category icons are highlighted in the post preview.
+As of version 2.4.0:
+If you filter posts by categories, the respective category icons are highlighted in the post preview.
 
 ## Sorting posts
 On the post overview page you can sort posts by:
