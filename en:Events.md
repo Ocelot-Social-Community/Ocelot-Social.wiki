@@ -3,7 +3,7 @@
 ## Creating an event
 ### 1. Create a new event
 1. On the posts page or on your profile page click the `+` button to launch the post editor.
-2. Select `Create A New Event`.
+2. In the submenu choose `Event`.
 
 ### 2. Add a featured post image (optional)
 Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts).
