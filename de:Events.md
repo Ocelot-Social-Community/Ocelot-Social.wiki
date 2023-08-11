@@ -44,8 +44,8 @@ Auf der Beitragsübersicht kannst Du Beiträge sortieren nach:
 
 Klick dazu auf den Filter-Button unterhalb der Kopfzeile (bis Version 2.3.0: neben dem Suchfeld) und wähle die entsprechenden Optionen. 
 
-## Beitrag empfehlen
+## Veranstaltung empfehlen
 Wie Du eine Veranstaltung empfehlen kannst, erfährst Du auf der [Empfehlungs-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts).
 
-## Beitrag melden
+## Veranstaltung melden
 Möchtest Du eine Veranstaltung der Moderation melden, dann lies die [Melden-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting).
