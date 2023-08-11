@@ -28,6 +28,7 @@ Klick beim Event auf der Beitragsübersicht oder auf der Beitragsseite auf die d
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 * Beiträgen und/oder Events
 * den Benutzern, denen Du folgst
+* deinen Gruppen
 * Kategorien
 * alle / nicht beendete Events 
 
