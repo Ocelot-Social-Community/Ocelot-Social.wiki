@@ -2,7 +2,7 @@
 ## Veranstaltung erstellen
 ### 1. Neue Veranstaltung erstellen
 1. Klick auf der Beitragsübersicht oder auf deiner Profilseite auf den `+` Button, um den Beitragseditor zu starten.
-2. Wähle `Erstelle eine neue Veranstaltung`.
+2. Wähle im Untermenü `Veranstaltung`.
 
 ### 2. Beitragsbild (optional)
 Das Vorgehen ist dasselbe wie bei neuen [Beiträgen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Posts).
