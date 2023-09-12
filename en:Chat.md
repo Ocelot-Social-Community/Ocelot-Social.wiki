@@ -7,7 +7,7 @@ To chat with a user, you have two options:
 ### a) Chat button in the header
 1. Hit the `My chats` button in the header to go to the main chat page.
 2. Hit the `+` sign, enter the username or profile name of the user in question and select the user from the list.
-3. Enter your chat message in the `Type message` field and hit the `Send` button on the far right.
+3. Enter your chat message (up to 2000 characters) in the `Type message` field and hit the `Send` button on the far right.
 
 ### b) User's profile page
 1. Go to the user's profile page.
