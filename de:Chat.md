@@ -7,7 +7,7 @@ Um mit einem Nutzer zu chatten, hast Du zwei Möglichkeiten:
 ### a) Über den Chat-Button in der Kopfzeile
 1. Wähle den `Meine Chats`-Button in der Kopfzeile, um zur Chat-Hauptseite zu gelangen. 
 1. Wähle das `+`-Zeichen, gib den Benutzer- oder Profilnamen des betreffenden Nutzers ein und wähle den Nutzer aus.
-2. Gib im Feld `Nachricht schreiben` Deine Nachricht ein und wähle den `Senden`-Button ganz rechts.
+2. Gib im Feld `Nachricht schreiben` Deine Nachricht ein (bis zu 2000 Zeichen) und wähle den `Senden`-Button ganz rechts.
 
 ### b) Über die Profilseite des Nutzers
 1. Rufe die Profilseite des Nutzers auf.
