@@ -47,6 +47,7 @@
 * Invitation
 * Reporting a user, post or comment
 * User roles: User, moderator, administrator
+
 ### Posts
 * Post image
 * Editor for headings, styles, embedding content from 3rd parties, lists, mentions, hashtags
@@ -54,17 +55,22 @@
 * Post language
 * Commenting posts
 * Post filters
+
 #### Comments
 * Editor with the same features as for posts except hashtags
+
 #### Views
 * Post list (feed)
+
 ### Groups
 * Group profile
 * User roles for groups: Member, adiministrator, owner
 * Member managemet: Invite, admit, delete
+
 ### Map
-* Location of users and groups
+* Location of users, groups and events
 * Search
+
 ### Search
 * for users, groups, posts and hashtags
 
