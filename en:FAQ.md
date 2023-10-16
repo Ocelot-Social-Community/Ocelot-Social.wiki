@@ -64,8 +64,9 @@
 
 ### Groups
 * Group profile
-* User roles for groups: Member, adiministrator, owner
-* Member managemet: Invite, admit, delete
+* Group visibility: open, closed, hidden
+* User roles for groups: Member, administrator, owner
+* Member management: Invite, admit, delete
 
 ### Map
 * Location of users, groups and events
