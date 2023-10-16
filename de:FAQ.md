@@ -47,6 +47,7 @@
 * Benutzer einladen
 * Benutzer, Beitrag oder Kommentar melden
 * Benutzerrollen: Benutzer, Moderator, Administrator
+
 ### Beitrag
 * Beitragsbild
 * Umfangreicher Editor mit Überschriften, Textstilen, eingebetteten Inhalten von Drittanbietern, Listen, Erwähnungen, Hashtags
@@ -54,17 +55,22 @@
 * Beitragssprache
 * Beitrag kommentieren
 * Beiträge filtern
+
 #### Kommentare
 * Umfangreicher Editor mit allen Funktionen des Beitrags bis auf Hashtags
+
 #### Ansicht
 * Nachrichtenliste (Newsfeed)
+
 ### Gruppen
 * Gruppenprofil
 * Benutzerrollen der Gruppe: Mitglied, Administrator, Inhaber
 * Mitglieder verwalten: einladen, freischalten, löschen
+
 ### Karte
-* Standorte von Benutzern und Gruppen
+* Standorte von Benutzern, Gruppen und Veranstaltungen
 * Suche
+
 ### Suche
 * nach Benutzern, Gruppen, Beiträgen, Hashtags
 
@@ -107,11 +113,13 @@ https://www.mozilla.org/de/firefox/new/
 
 ## Gibt es eine App für dieses Netzwerk?
 Ocelot.social-Netzwerke gibt es als sogenannte _Progressive Web App (PWA)_:
+
 #### Android
 So installierst Du die App auf der Homeseite:
 1. Gib in Deinem Browser die Domain des Netzwerks ein (zum Beispiel ocelot.social).
 2. Bestätige die Frage, ob Du das Netzwerk auf der Homeseite hinzufügen möchtest.
 3. Das Logo des Netzwerks erscheint nun auf der Homeseite. Tippe es an, um zum Netzwerk zu gelangen.
+
 #### iOS
 Nutzt Du ein iPhone oder iPad, dann kannst Du das Netzwerk als Link oder - ab iOS 12.2 - als sogenannte _Progressive Web App (PWA)_ auf dem Home-Bildschirm hinzufügen:
 1. Starte die Safari app.
