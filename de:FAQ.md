@@ -64,6 +64,7 @@
 
 ### Gruppen
 * Gruppenprofil
+* Sichtbarkeit: öffentlich, geschlossen, versteckt
 * Benutzerrollen der Gruppe: Mitglied, Administrator, Inhaber
 * Mitglieder verwalten: einladen, freischalten, löschen
 
