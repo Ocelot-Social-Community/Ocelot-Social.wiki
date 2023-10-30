@@ -28,7 +28,7 @@ Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/d
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
 #### 4.4. Tags anfügen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Tags).
-#### 4.5. Kategorien
+#### 4.5. Kategorien *1
 Wähle die Kategorien, zu denen der Beitrag gehört. Bei Gruppenbeiträgen sind die Kategorien der Gruppe vorausgewählt.
 ### 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
@@ -49,14 +49,14 @@ Klick beim Beitrag auf der Beitragsübersicht oder auf der Beitragsseite auf die
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 * den Benutzern, denen Du folgst
 * deinen Gruppen
-* Kategorien
+* Kategorien *1
 
 Klick dazu auf den Filter-Button unterhalb der Kopfzeile (bis Version 2.3.0: neben dem Suchfeld) und wähle die entsprechenden Optionen. 
 
 Deinen Filter kannst Du speichern, indem Du auf den `Speichern`-Knopf klickst.
 
 Seit Version 2.4.0: 
-Filterst Du Beiträge nach Kategorien, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
+Filterst Du Beiträge nach Kategorien *1, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
 
 ## Beiträge sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
@@ -67,3 +67,5 @@ Wie du einen Beitrag empfehlen kannst, erfährst Du auf der [Empfehlungs-Seite](
 
 ## Beitrag melden
 Möchtest Du einen Beitrag der Moderation melden, dann lies die [Melden-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting).
+
+*1 = vorhanden je nach Einstellung des Netzwerks
