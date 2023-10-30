@@ -29,14 +29,15 @@ On the post overview page you can filter posts by:
 * posts and/or events
 * the users you follow
 * your groups
-* category
+* category *1
 * all / not ended posts
 
 Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
 
 You can save your filter by clicking the `Save` button.
 
-As of version 2.4.0: If you filter events by categories, the respective category icons are highlighted in the post preview.
+As of version 2.4.0: 
+If you filter events by categories *1, the respective category icons are highlighted in the post preview.
 
 ## Sorting events
 On the post overview page you can sort events by:
@@ -49,3 +50,5 @@ To learn how to recommend events see the [shouts page](https://github.com/Ocelot
 
 ## Reporting an event
 If you like to report an event to the moderation please read the page on [reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting).
+
+*1 = availability of this feature depends on the network settings
