@@ -29,7 +29,7 @@ Only use images for which you have the rights to use. For licenced images adhere
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 #### 4.4 Adding tags
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags)
-#### 4.5 Choose category
+#### 4.5 Choose category *1
 Click the categories the post belongs to. For posts in a group, the categories of the group are preselected.
 ### 5. Save the post
 Click the `Save` button.
@@ -50,14 +50,14 @@ On the post overview or on the post itself click the three dots and select `Dele
 On the post overview page you can filter posts by:
 * the users you follow
 * your groups
-* category
+* category *1
 
 Click the filter button below the top bar (up to version 2.3.0: next to the search bar) and click the respective option.
 
 You can save your filter by clicking the `Save` button.
 
 As of version 2.4.0:
-If you filter posts by categories, the respective category icons are highlighted in the post preview.
+If you filter posts by categories *1, the respective category icons are highlighted in the post preview.
 
 ## Sorting posts
 On the post overview page you can sort posts by:
@@ -68,3 +68,5 @@ To learn how to recommend posts see the [shouts page](https://github.com/Ocelot-
 
 ## Reporting a post
 If you like to report a post to the moderation please read the page on [reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting).
+
+*1 = availability of this feature depends on the network settings
