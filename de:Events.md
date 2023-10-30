@@ -29,14 +29,14 @@ Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 * Beiträgen und/oder Veranstaltungen
 * den Benutzern, denen Du folgst
 * deinen Gruppen
-* Kategorien
+* Kategorien *1
 * alle / nicht beendete Veranstaltungen 
 
 Klick dazu auf den Filter-Button unterhalb der Kopfzeile (bis Version 2.3.0: neben dem Suchfeld) und wähle die entsprechenden Optionen. 
 
 Deinen Filter kannst Du speichern, indem Du auf den `Speichern`-Knopf klickst.
 
-Seit Version 2.4.0: Filterst Du Veranstaltungen nach Kategorien, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
+Seit Version 2.4.0: Filterst Du Veranstaltungen nach Kategorien *1, so werden die betreffenden Kategorie-Symbole in der Beitragsvorschau markiert dargestellt.
 
 ## Veranstaltungen sortieren 
 Auf der Beitragsübersicht kannst Du Beiträge sortieren nach:
@@ -49,3 +49,5 @@ Wie Du eine Veranstaltung empfehlen kannst, erfährst Du auf der [Empfehlungs-Se
 
 ## Veranstaltung melden
 Möchtest Du eine Veranstaltung der Moderation melden, dann lies die [Melden-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting).
+
+*1 = vorhanden je nach Einstellung des Netzwerks
