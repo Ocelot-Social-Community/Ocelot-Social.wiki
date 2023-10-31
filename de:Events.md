@@ -12,7 +12,7 @@ Das Vorgehen ist dasselbe wie bei neuen [Beiträgen](https://github.com/Ocelot-S
 
 ### 4. Hauptinhalt anfügen
 Das Vorgehen ist dasselbe wie bei neuen [Beiträgen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Posts). 
-Zudem kannst Du den Beginn und das Ende der Veranstaltung angeben, den Veranstaltungsort (z.B. Bezeichnung des Hauses), die Stadt und angeben, ob die Veranstaltung online stattfindet.
+Zudem kannst Du den Beginn und das Ende der Veranstaltung angeben, den Veranstaltungsort (z.B. Bezeichnung des Hauses), die Stadt und angeben, ob die Veranstaltung online stattfindet. Zeiten werden in die Lokalzeit das Standort des jeweiligen Lesers umgerechnet.
 
 ## Veranstaltung bearbeiten
 Du kannst nur Deine eigenen Veranstaltungen bearbeiten.
