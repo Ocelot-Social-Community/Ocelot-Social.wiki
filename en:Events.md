@@ -12,7 +12,7 @@ Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot
 Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts).
 
 ### 4. Add the main content
-Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts). Additionally, you can add the start and end time, the venue and city, plus you can indicate whether it's an online event.
+Same procedure as with [posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts). Additionally, you can add the start and end time, the venue and city, plus you can indicate whether it's an online event. Date and time appear in the local time of the respective reader.
 
 ## Editing an event
 You can only edit your own events.
