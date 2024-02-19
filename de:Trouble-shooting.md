@@ -30,39 +30,4 @@ Oder kontaktiere den Support des Netzwerks.
 7. Sollten diese Tipps nichts geholfen haben, dann kontaktiere bitte den Support (eventuell von einer anderen E-Mail-Adresse aus).
 
 # Fehler melden
-Meldest Du uns einen Fehler, so trägst Du zur Verbesserung der Qualität des Netzwerks bei. So kannst Du einen Fehler - in der IT-Sprache "Bug" genannt - melden:
-1. Schau auf GitHub nach, ob der Fehler schon gemeldet wurde. Dafür benötigst Du Englischkenntnisse. Falls Dir GitHub noch bekannt ist, kannst Du diesen Schritt überspringen.
-2. Es gibt mehrere Wege, uns einen Fehler zu melden:
-
-## a) E-Mail
-Sende eine E-Mail an den Support Deines Netzwerks (siehe den Link in der Fußzeile des Netzwerks) mit folgenden Angaben:
-* Was funktioniert nicht? Füge wenn möglich eine Bildschirmkopie bei.
-* Wann trat der Fehler auf (Datum und Uhrzeit)?
-* Wo tritt der Fehler auf, bei welcher Seite/Ansicht?
-* Welche Aktionen führst Du durch, bis es zum Fehler kommt?
-* Welchen Browser und welche -Version verwendest Du?
-* Welches Betriebssytem verwendest Du und welche Version?
-
-## b) Discord
-Hast Du ein Benutzerkonto bei Discord, dann melde uns den Fehler in unserem Discord-Kanal, siehe den Link auf unserer [offiziellen Website](https://ocelot-social.herokuapp.com/dev-community).
-
-## c) GitHub
-GitHub ist die Entwicklerplattform für Open-Source-Software, auf welcher der Code des Netzwerks entwickelt wird.
-
-Die Benutzeroberfläche von GitHub ist auf Englisch, was auch die Kommunikationssprache auf dieser Plattform ist, denn die meisten internationalen Open-Source-Entwickler sprechen zwar Englisch aber kein Deutsch. Bitte schreib darum wenn möglich auf Englisch.
-
-Falls Du kein Englisch kannst, dann darfst Du uns den Fehler auch gerne auf Deutsch melden und wir übersetzen das dann für die Entwickler. Oder Du nutzt einen der anderen Kanäle, siehe oben.
-
-So meldest Du auf GitHub einen Fehler:
-1. Geh auf die [Liste der Issues](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues) auf unserer GitHub-Seite.
-2. Überprüfe mit einer Stichwortsuche, ob der Fehler schon gemeldet wurde.
-3. Falls er noch nicht gemeldt wurde, dann klick auf den Button `New Issue`.
-4. Falls Du noch keine Zugangsdaten hast, dann erstelle sie erst, und sonst logge Dich ein.
-5. Klick bei _Bug Report_ auf den Button `Get started`.
-6. Gib einen sinnvollen Titel ein.
-7. Fülle die benötigten Angaben im Textfeld aus, siehe oben im Abschnit "E-Mail". Die Abschnitte, die mit ## (= Untertitel) und mit <!– (= Kommentare) beginnen, kannst Du stehen lassen.
-8. Klick auf den Knopf `Submit new issue`.
-9. Logge Dich aus GitHub aus.
-10. Bei Kommentaren und Änderungen zum gemeldeten Fehler wirst Du automatisch per E-Mail informiert und kannst den Stand der Entwicklung einsehen.
-
-Herzlichen Dank für deine Mithilfe!
+Meldest Du uns einen Fehler, so trägst Du zur Verbesserung der Qualität des Netzwerks bei. Wie Du einen Fehler melden kannst, erfährst du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-einen-fehler-des-netzwerks-melden). Herzlichen Dank für deine Mithilfe!
