@@ -155,7 +155,7 @@ Sende eine Nachricht an unsere [E-Mail-Adresse](https://github.com/Ocelot-Social
 * Wann trat der Fehler auf (Datum und Uhrzeit)?
 * Wo tritt der Fehler auf, bei welcher Seite/Ansicht?
 * Welche Aktionen führst Du durch, bis es zum Fehler kommt? (sogenannter "Klickpfad")
-* Welchen Browser und welche -Version verwendest Du?
+* Welchen Browser und welche Browserversion verwendest Du?
 * Welches Betriebssytem verwendest Du und welche -Version?
 
 ### b) Discord
