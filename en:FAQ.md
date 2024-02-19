@@ -129,7 +129,7 @@ If you use an iPhone or iPad you can add the network as a link or - as of iOS 12
 Now the logo of the network is on your Home screen. Tap on it to get into the network.
 
 ### Is this network accessible for people with a disability?
-Accessibility means the hurdleless access and use of our network for people with disabilities. Unfortunately, our network is not quite accessible and we are working on it.
+Accessibility means an easy access and use of our network for people with disabilities. Unfortunately, our network is not quite accessible and we are working on it.
 
 ## OPERATING YOUR OWN NETWORK
 
@@ -154,8 +154,8 @@ Please contact our support by [email](#contact) providing these details:
 * What doesn't work? Add a screenshot if possible.
 * When did the error occur (date, time)?
 * Where did the error occur, on which page or view?
-* What steps did you take until the error occured? (so-called "click path")
-* Which browser and which version do you use?
+* What steps did you take until the error occurred? (so-called "click path")
+* Which browser and which browser version do you use?
 * Which operating system and which version do you use?
 
 #### b) Discord
@@ -194,7 +194,7 @@ You will find our GitHub repository and the code at [https://github.com/Ocelot-S
 Please comment an issue that you would like to work on and we will contact you.
 
 ### How can I make a donation?
-Your donation is very welcome and helps to enhance and improve the network. This software is mostly developped and maintained by the association [busFaktor() e.V.](https://www.busfaktor.org/en). Please support us with a [donation](https://www.busfaktor.org/en/donations) tobusFaktor() e.V.. Thanks a lot! ❤️
+Your donation is very welcome and helps to enhance and improve the network. This software is mostly developed and maintained by the association [busFaktor() e.V.](https://www.busfaktor.org/en). Please support us with a [donation](https://www.busfaktor.org/en/donations) to busFaktor() e.V.. Thanks a lot! ❤️
 
 ### How can I promote ocelot.social?
 * Add the link [ocelot.social](https://ocelot.social) to your website.
@@ -203,7 +203,7 @@ Your donation is very welcome and helps to enhance and improve the network. This
 * Subscribe to the [YouTube channel of busFaktor() e.V.](https://youtube.com/channel/UCJcS3MhONRJsw_V__1PuBpQ) and give a like to their videos.
 * Promote it on your social networks.
 * Tell your friends about it by word-of-mouth.
-* Write a press article on ocelot.social or contact the editorial office of your local newspage or radio station.
+* Write a press article on ocelot.social or contact the editorial office of your local news page or radio station.
 
 ## CONTACT
 
