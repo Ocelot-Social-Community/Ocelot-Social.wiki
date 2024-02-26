@@ -156,7 +156,7 @@ Sende eine Nachricht an unsere [E-Mail-Adresse](https://github.com/Ocelot-Social
 * Wo tritt der Fehler auf, bei welcher Seite/Ansicht?
 * Welche Aktionen führst Du durch, bis es zum Fehler kommt? (sogenannter "Klickpfad")
 * Welchen Browser und welche Browserversion verwendest Du?
-* Welches Betriebssytem verwendest Du und welche -Version?
+* Welches Betriebssytem verwendest Du und welche -version?
 
 ### b) Discord
 
@@ -164,22 +164,21 @@ Wenn Du ein Benutzerkonto für die Kommunikationsplattform Discord hast, dann me
 
 ### c) Fehler auf GitHub melden
 
-GitHub ist eine Plattform für Open-Source-Software. Die Benutzeroberfläche ist auf Englisch, denn die meisten internationalen Open-Source-Entwickler sprechen zwar Englisch aber kein Deutsch. Bitte schreib darum wenn möglich auf Englisch. 
+GitHub ist eine Plattform für Open-Source-Software. Die Benutzeroberfläche ist auf Englisch, denn die meisten internationalen Open-Source-Entwickler sprechen kein Deutsch. Bitte schreib darum wenn möglich auf Englisch. 
 
-Falls Du kein Englisch kannst, dann darfst Du den Fehler auch gerne auf Deutsch melden und wir übersetzen das dann für die Entwickler. Oder nutze einfach einen der anderen Kanäle, siehe weiter unten.
+Falls Du kein Englisch kannst, dann darfst Du den Fehler auch gerne auf Deutsch melden und wir übersetzen das für die Entwickler. Oder nutze einfach einen der anderen Kanäle, siehe oben.
 
 So meldest Du auf GitHub einen Fehler:
 
-1. Geh auf die [GitHub-Seite von ocelot.social](https://github.com/Ocelot-Social/Ocelot-Social/).
+1. Geh auf die [GitHub-Seite von ocelot.social](https://github.com/Ocelot-Social-Community/Ocelot-Social/).
 2. Klick im Menü auf den Reiter `Issues`.
 3. Überprüfe mit einer Stichwortsuche, ob der Fehler schon gemeldet wurde.
-4. Wenn nicht, dann klick auf den Knopf `New Issue` und melde Dich mit Deinen GitHub-Zugangsdaten an. Hast Du noch kein Konto, dann erstelle Dir kostenlos eines.
+4. Wenn nicht, dann klick auf den Knopf `New Issue` und melde Dich mit Deinen GitHub-Zugangsdaten an. Hast Du noch kein Konto, dann erstelle Dir kostenlos eins.
 5. Klick bei `Bug Report` auf den Knopf `Get started`.
 6. Gib einen sinnvollen Titel ein.
 7. Fülle die benötigten Angaben im Textfeld aus. Abschnitte, welche mit ## (= Untertitel) und mit <!-- (= Kommentare) beginnen, kannst Du stehen lassen.
 8. Klick auf den Knopf `Submit new issue`.
 9. Logge Dich aus GitHub aus.
-
 
 Bei Kommentaren und Änderungen zum gemeldeten Fehler wirst Du automatisch per E-Mail informiert und kannst den Stand der Entwicklung einsehen.
 
