@@ -37,68 +37,11 @@
 
 ### What are the features?
 
-### Users and Accounts
-* Registration
-* User profile
-* Create post
-* Following
-* Blocking
-* Muting
-* Invitation
-* Reporting a user, post or comment
-* User roles: User, moderator, administrator
-
-### Posts
-* Post image
-* Editor for headings, styles, embedding content from 3rd parties, lists, mentions, hashtags
-* Categories
-* Post language
-* Commenting posts
-* Post filters
-
-#### Comments
-* Editor with the same features as for posts except hashtags
-
-#### Views
-* Post list (feed)
-
-### Groups
-* Group profile
-* Group visibility: open, closed, hidden
-* User roles for groups: Member, administrator, owner
-* Member management: Invite, admit, delete
-
-### Map
-* Location of users, groups and events
-* Search
-
-### Search
-* for users, groups, posts and hashtags
-
-### Moderators
-Users with the moderator or administrator role can moderate:
-* List of reported users, posts and comments
-* Hide users, posts or comments
-* Define final decision
-
-### Administrators
-Users with the administrator role can manage:
-* Pin a post on the news feed
-* is a moderator
-* view statistics
-* view user details
-* delete users
+See our [official website](https://ocelot.social/en/features/).
 
 ### In what languages is the network available?
-* Dutch
-* English
-* French
-* German
-* Italian
-* Polish
-* Portuguese
-* Russian
-* Spanish
+
+See our [official website](https://ocelot.social/en/features/#languages).
 
 ### Which browsers are recommended?
 The browser that works best with an ocelot.social network is **Firefox** by Mozilla. Less suitable, however, are the Edge browser and the Internet Explorer by Microsoft as well as old browser versions.
