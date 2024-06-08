@@ -37,68 +37,11 @@
 
 ## Welche Funktionen hat dieses Netzwerk?
 
-### Benutzer
-* Registrierung
-* Benutzerprofil
-* Beitrag erstellen
-* Benutzer folgen
-* Benutzer sperren
-* Benutzer stummschalten
-* Benutzer einladen
-* Benutzer, Beitrag oder Kommentar melden
-* Benutzerrollen: Benutzer, Moderator, Administrator
-
-### Beitrag
-* Beitragsbild
-* Umfangreicher Editor mit Überschriften, Textstilen, eingebetteten Inhalten von Drittanbietern, Listen, Erwähnungen, Hashtags
-* Kategorien
-* Beitragssprache
-* Beitrag kommentieren
-* Beiträge filtern
-
-#### Kommentare
-* Umfangreicher Editor mit allen Funktionen des Beitrags bis auf Hashtags
-
-#### Ansicht
-* Nachrichtenliste (Newsfeed)
-
-### Gruppen
-* Gruppenprofil
-* Sichtbarkeit: öffentlich, geschlossen, versteckt
-* Benutzerrollen der Gruppe: Mitglied, Administrator, Inhaber
-* Mitglieder verwalten: einladen, freischalten, löschen
-
-### Karte
-* Standorte von Benutzern, Gruppen und Veranstaltungen
-* Suche
-
-### Suche
-* nach Benutzern, Gruppen, Beiträgen, Hashtags
-
-### Moderation
-Benutzer mit den Rollen Administrator und Moderator können moderieren:
-* Liste gemeldeter Benutzer, Beiträge, Kommentare
-* Benutzer, Beträge oder Kommentare unsichtbar machen
-* abschließende Entscheidung festsetzen
-
-### Administration
-Benutzer der Rolle Administrator können administrieren:
-* Beitrag in Nachrichtenliste (Newsfeed) oben anpinnen
-* ist Moderator
-* Statistiken einsehen
-* Benutzerdaten einsehen
-* Benutzer löschen
+Siehe auf der [offiziellen Website](https://ocelot.social/de/features/).
 
 ## In welchen Sprachen ist das Netzwerk verfügbar?
-* Deutsch
-* Englisch
-* Französisch
-* Italienisch
-* Niederländisch
-* Polnisch
-* Portugiesisch
-* Russisch
-* Spanisch
+
+Siehe auf der [offiziellen Website](https://ocelot.social/de/features/#sprachen).
 
 ## Welche Browser werden empfohlen?
 Der Browser, der sich am besten für ocelot.oocial-Netzwerke eignet, ist **Firefox** von Mozilla. Wenig geeignet sind hingegen der Edge-Browser und der Internet Explorer von Microsoft, sowie alte Browser-Versionen.
