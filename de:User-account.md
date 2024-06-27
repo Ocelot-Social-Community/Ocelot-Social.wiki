@@ -5,7 +5,7 @@ Je nach Konfiguration des Netzwerks kannst Du Dich:
 * nur auf Einladung eines bestehenden Benutzers registrieren.
 * nur auf Einladung des Administrators registrieren.
 ### Öffentliche Registrierung
-1. Öffne die Registrierungsseite: `https://ocelot.social/registration/` (ersetze _ocelot.social_ durch die entsprechende Domain)
+1. Öffne die Registrierungsseite: `https://ocelot.social/registration` (ersetze _ocelot.social_ durch die entsprechende Domain)
 2. Folge den Anweisungen und stimme den Bedingungen des Betreibers zu.
 3. Ein Code wird an Deine E-Mail-Adresse gesendet, mit der Du Dein Benutzerkonto aktivieren kannst.
 ### Registrierung auf Einladung
