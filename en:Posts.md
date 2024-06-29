@@ -23,8 +23,8 @@ Only use images for which you have the rights to use. For licenced images adhere
 1. Enter the main content of your post in the text editor.
 2. Use the toolbar to format text, insert links and more. Find out more about it [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor). 
 3. If you like to use emojis but can't insert them directly copy them from a site on the Internet such as [Emojipedia](https://emojipedia.org/).
-#### 4.2 Embedding content (video and audio)
-[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Sharing-video-or-audio)
+#### 4.2 Embedding content (pictures, videos and audio files)
+[More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-pictures-videos-and-audios)
 #### 4.3 Mention other users
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 #### 4.4 Adding tags
