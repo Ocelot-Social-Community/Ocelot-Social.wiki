@@ -1,0 +1,10 @@
+# Bilder, Videos und Audiodateien teilen
+Medien wie Bilder, Videos und Autodateien können nicht direkt ins Netzwerk geladen werden. Jedoch kannst Du sie auf entsprechenden Webseiten und Plattformen hochladen und mittels Link in Deinen Beiträgen oder Kommentaren einbetten. Das geht auch mit 
+
+Stelle sicher, dass der Inhalt den Nutzungsbedingungen des Netzwerkanbieters und den gesetzlichen Bedingungen entspricht.
+
+So kannst Du ein Bild, ein Video oder eine Audiodatei einfügen:
+1. Falls die Mediendatei noch nicht im Internet verfügbar ist, lade Sie bei einer entsprechenden Plattform hoch. Für Bilder beispielsweise [Pixelfed](https://www.pixelfed.org/), Imgur oder Flickr, für Videos [PeerTube](https://joinpeertube.org/), Vimeo oder YouTube und für Audiodateien [Funkwhale](https://www.funkwhale.audio/) oder Spotify.
+1. Kopiere die Adresse (URL) der Mediendatei.
+2. Füge sie an der gewünschten Stelle im Beitrag oder Kommentar ein.
+3. Eine Vorschau des Inhaltes wird im Beitrag/Kommentar eingebettet, wenn die Drittanbieter-Einbettung in deinen Kontoeinstellungen eingeschaltet ist. Andernfalls wird nur der Link dargestellt.
