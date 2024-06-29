@@ -20,7 +20,7 @@
 * [Veranstaltungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Events)
 * [Kommentare](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Comments)
 * [Texteditor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor)
-* [Videos und Audiodateien teilen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-video-or-audio)
+* [Bilder, Videos und Audiodateien teilen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-pictures-videos-and-audios)
 * [Tags](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Tags)
 * [Erwähungen (Mentions)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions)
 * [Benachrichtigungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Notifications)
