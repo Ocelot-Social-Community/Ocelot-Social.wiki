@@ -1,5 +1,5 @@
 # Bilder, Videos und Audiodateien teilen
-Medien wie Bilder, Videos und Autodateien können nicht direkt ins Netzwerk geladen werden. Jedoch kannst Du sie auf entsprechenden Webseiten und Plattformen hochladen und mittels Link in Deinen Beiträgen oder Kommentaren einbetten. Das geht auch mit 
+Medien wie Bilder, Videos und Autodateien können nicht direkt ins Netzwerk geladen werden. Jedoch kannst Du sie auf entsprechenden Webseiten und Plattformen hochladen und mittels Link in Deinen Beiträgen oder Kommentaren einbetten.
 
 Stelle sicher, dass der Inhalt den Nutzungsbedingungen des Netzwerkanbieters und den gesetzlichen Bedingungen entspricht.
 
