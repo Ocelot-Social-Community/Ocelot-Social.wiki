@@ -5,7 +5,7 @@ Stelle sicher, dass der Inhalt den Nutzungsbedingungen des Netzwerkanbieters und
 
 So kannst Du ein Bild, ein Video oder eine Audiodatei einfügen:
 1. Falls die Mediendatei noch nicht im Internet verfügbar ist, lade Sie bei einer entsprechenden Plattform hoch, beispielsweise:
-* für Bilder bei [Pixelfed](https://www.pixelfed.org/), Imgur, Flickr odere eine [Alternative](https://alternativeto.net/software/pixelfed/)
+* für Bilder bei [Pixelfed](https://www.pixelfed.org/), Imgur, Flickr oder eine [Alternative](https://alternativeto.net/software/pixelfed/)
 * für Videos bei [PeerTube](https://joinpeertube.org/), Vimeo, YouTube oder eine [Alternative](https://alternativeto.net/software/peertube/)
 * für Audiodateien bei [Funkwhale](https://www.funkwhale.audio/), Spotify oder eine [Alternative](https://alternativeto.net/software/funkwhale/)
 2. Kopiere die Adresse (URL) der Mediendatei.
