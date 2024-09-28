@@ -11,3 +11,6 @@ Notice: To mention specific users you need to know their unique user name, not t
 3. Type the unique user name of the user to be mentioned. All matching user names appear on typing.
 4. Select the required user name (or press the `Enter` key if the correct name is highlighted). The mention will be added with a link to the user's profile page.
 5. After saving your post or comment the mentioned users will get a notification.
+
+**Notice:** 
+Currently, e-mail notifications will only be sent to two to three users due to a system error. It has been reported to the developers: [#6726](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/6726)
