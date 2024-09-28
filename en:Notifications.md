@@ -2,6 +2,9 @@
 ## Notifying a user
 You can notify other users in posts or comments by using mentions. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions).
 
+**Notice:** 
+Currently, e-mail notifications will only be sent to two to three users due to a system error. It has been reported to the developers: [#6726](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/6726)
+
 ## When do you get a notification?
 You get a notification:
 * if someone has added a comment in one of your posts
