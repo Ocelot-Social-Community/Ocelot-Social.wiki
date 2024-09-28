@@ -11,3 +11,6 @@ Um jemanden im Netzwerk anzuschreiben, benötigst Du seinen eindeutigen Benutzer
 3. Gib den Benutzernamen des Benutzers ein, den Du erwähnen/benachrichtigen möchtest. Beim Eingeben erscheinen diejenigen Benutzer auf einer Auswahlliste, bei denen diese Zeichenkette im Benutzernamen vorkommt.
 4. Klick auf den betreffenden Benutzernamen (oder drücke beim markierten Benutzernamen die `Eingabetaste`). Die Erwähnung wird dann eingefügt einschliesslich des Links zur entsprechenden Profilseite.
 5. Nach dem Speichern erhalten die erwähnten Benutzer eine Benachrichtigung.
+
+**Hinweis:** 
+Wegen eines Systemfehlers werden die E-Mail-Benachrichtigungen derzeit nur an zwei bis drei der erwähnten Benutzern zugestellt. Der Fehler wurde den Entwicklern gemeldet: [#6726](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/6726)
