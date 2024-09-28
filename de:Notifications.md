@@ -3,6 +3,9 @@
 ## Benutzer benachrichtigen
 Mit sogenannten Erwähnungen kannst Du andere Benutzer anschreiben. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
 
+**Hinweis:** 
+Wegen eines Systemfehlers werden die E-Mail-Benachrichtigungen derzeit nur an zwei bis drei der erwähnten Benutzern zugestellt. Der Fehler wurde den Entwicklern gemeldet: [#6726](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/6726)
+
 ## Wann erhältst Du eine Benachrichtigung?
 Eine Benachrichtigung erhältst Du:
 * wenn ein Benutzer einen Kommentar in einem Deiner Beiträge erstellt hat
