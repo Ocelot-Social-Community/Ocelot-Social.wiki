@@ -1,19 +1,28 @@
 # Benachrichtigungen
 
-## Benutzer benachrichtigen
-Mit sogenannten Erwähnungen kannst Du andere Benutzer anschreiben. [Mehr Infos](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
-
-**Hinweis:** 
-Wegen eines Systemfehlers werden die E-Mail-Benachrichtigungen derzeit nur an zwei bis drei der erwähnten Benutzern zugestellt. Der Fehler wurde den Entwicklern gemeldet: [#6726](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/6726)
-
-## Wann erhältst Du eine Benachrichtigung?
-Eine Benachrichtigung erhältst Du:
-* wenn ein Benutzer einen Kommentar in einem Deiner Beiträge erstellt hat
-* wenn ein Benutzer Dich in einem Beitrag oder Kommentar [erwähnt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) hat
-* wenn Deine Rolle in einer Gruppe geändert wurde
-* als Inhaber einer Gruppe, wenn ein Benutzer der Gruppe beigetreten ist oder sie verlassen hat
+## Wann wirst Du benachrichtigt?
+* Beiträge und Kommentare
+  * bei einem neuen Kommentar in einem Beitrag, den Du [beobachtest](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Observe)
+  * wenn Du [erwähnt] wurdest (https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions)
+  * bei einem neuen Beitrag von Nutzern, denen Du [folgst](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Following)
+  * bei einem neuen Beitrag in einer Gruppe, die Du beobachtest, falls Du die Gruppe nicht [stummgeschaltet](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Groups#eine-gruppe-stummschalten) hast
+* Chat
+  * bei einer neuen Nachricht während Deiner Abwesenheit
+* Gruppen:
+  * für Gruppeninhaber: wenn ein Nutzer der Gruppe beitritt oder aus ihr austritt
+  * wenn Du in eine Gruppe eingeladen wirst
+  * wenn Du aus einer Gruppe entfernt wurdest
+  * wenn sich Deine Rolle in der Gruppe ändert
 
 ## Benachrichtigungen anschauen
-Hast Du neue, ungelesene Nachrichten, dann erscheint das Glocken-Symbol in der Kopfzeile in Grün einschließlich der Anzahl der neuen Nachrichten. Klick auf diese Glocke, um eine Vorschau der Nachrichten zu sehen. 
+Hast Du neue, ungelesene Nachrichten, dann erscheint der Anzahl der neuen Nachrichten beim Glocken- oder Chat-Symbol in der Kopfzeile. Wähle  das Symbol, um die Nachrichten zu sehen.
 
-Klick auf eine Nachricht, um zum entsprechenden Beitrag oder Kommentar zu gelangen, oder auf `Alle Benachrichtigungen`, um zur Benachrichtigungsseite zu gelangen. Dort kannst Du die Nachrichten nach gelesenen und ungelesenen filtern bzw. alle als gelesen markieren.
+Beim Anwählen des Glocken-Symbols öffnet sich die Liste der Nachrichten. Wähle eine Nchricht, um zum entsprechenden Beitrag oder Kommentar zu gelangen, oder wähle `Alle Benachrichtigungen`, um zur Benachrichtigungsseite zu gelangen. Dort kannst Du die Nachrichten nach gelesen und ungelesen filtern bzw. alle als gelesen markieren.
+
+## Benachrichtigungs-Einstellungen
+Die Benachrichtigungen über E-Mail kannst Du in den [Einstellungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#kontoeinstellungen) deines Benutzerkontos konfigurieren.
+
+Benachrichtigungen (Chat und E-Mail) können auch individuell ein- und ausgeschaltet werden:
+* neue Kommentare in Beiträgen über den Beobachten-Button
+* neue Beiträge von Nutzern, denen Du folgst, indem Du den Nutzer [stummschaltest](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) oder nicht mehr folgst.
+* neue Beiträge in Gruppen über das Menü (⋮) der Gruppe
