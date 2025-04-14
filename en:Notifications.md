@@ -1,20 +1,28 @@
 # Notifications
-## Notifying a user
-You can notify other users in posts or comments by using mentions. [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions).
-
-**Notice:** 
-Currently, e-mail notifications will only be sent to two to three users due to a system error. It has been reported to the developers: [#6726](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/6726)
 
 ## When do you get a notification?
-You get a notification:
-* if someone has added a comment in one of your posts
-* if someone [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) you in any post or comment
-* if your role in a group has been changed
-* as a group owner if a member has joined or left
+* Posts and comments
+  * for new comments in a post that you [observe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
+  * if someone [menioned] you (https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
+  * for new posts of users you [follow](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Following)
+  * for new posts in one of your groups if not [muted](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups#muting-a-group)
+* Chat
+  * for new chat messages while absent
+* Groups
+  * for group owners: if a user joins or leaves the group
+  * if you get invited to a group
+  * if you get removed from a group
+  * if your role in the group changed
 
 ## Viewing your notifications
-If you have unread messages the bell symbol in the page header turns green and shows the number of unread messages. Click the bell to preview your notifications. 
+If you have unread messages the bell or chat icon in the page header shows the number of unread messages. Select the icon to view your notifications. 
 
-Next, click a notification to view the respective post or comment or click `All notifications` to get to the notifications page where you can filter notifications by read or unread and mark all as read.
+After selecting the bell icon the list of notification is shown. Select one of them to view the respective post or comment, or select `All  notifications` to open the notifications page. There you can filter the notifications by read and unread or mark all as read.
 
+## Notification settings
+Configure notifications by email in the [settings](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-account#account-settings) of your user account.
 
+You can also activate and deactivate notifications (chat and email) individually:
+* for new comments in posts: observe button
+* for new posts of users you follow: [mute](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Muting-and-blocking) or no longer follow them.
+* for new posts in your groups: menu item (⋮) on the group page
