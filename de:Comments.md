@@ -5,7 +5,7 @@ Du kannst die Beiträge und Kommentare von Dir und anderen Benutzern kommentiere
 Halte Dich bei dem, was Du schreibst, an den Verhaltenscodex des Netzwerks. Faustregel: "Schreib so, wie auch Du angeschrieben werden möchtest."
 
 ## Kommentar schreiben
-Klick ins leere Kommentarfeld, schreib Deinen Kommentar und klick auf `Kommentieren`. Du kannst den Texteditor verwenden, um deinen Text zu formatieren, und [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) einfügen, um Benutzer zu erwähnen und benachrichtigen.
+Klick ins leere Kommentarfeld, schreib Deinen Kommentar und klick auf `Kommentieren`. Du kannst den Texteditor verwenden, um deinen Text zu formatieren, und [Erwährungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) einfügen, um Benutzer zu erwähnen und benachrichtigen. Über neue Kommentare wirst Du [benachrichtigt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de%3ANotifications), außer Du deaktivierst das [Beobachten](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de%3AObserving).
 
 Falls das Kommentieren nicht möglich ist, liegt es daran:
 * dass der Beitrag in einer [Gruppe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Groups) veröffentlicht wurde und nur deren Mitglieder ihn kommentieren können.
