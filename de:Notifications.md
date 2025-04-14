@@ -5,7 +5,7 @@
   * bei einem neuen Kommentar in einem Beitrag, den Du [beobachtest](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Observing)
   * wenn Du [erwähnt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) wurdest
   * bei einem neuen Beitrag von Nutzern, denen Du [folgst](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Following)
-  * bei einem neuen Beitrag in einer Gruppe, die Du [beobachtest](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Observing), falls Du die Gruppe nicht [stummgeschaltet](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Groups#eine-gruppe-stummschalten) hast
+  * bei einem neuen Beitrag in einer deiner Gruppen, falls Du sie nicht [stummgeschaltet](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Groups#eine-gruppe-stummschalten) hast
 * Chat
   * bei einer neuen Nachricht während Deiner Abwesenheit
 * Gruppen
