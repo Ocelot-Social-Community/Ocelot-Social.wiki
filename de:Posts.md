@@ -14,24 +14,33 @@ Verwende nur Bilder, an denen Du die Nutzungsrechte hast. Verwendest Du lizenzie
 3. Danach musst Du den Ausschnitt des Bildes anpassen: Klick den Rahmen des Ausschnitts an, ziehe ihn bei gedrückter Maustaste in die richtige Größe und lass die Maustaste los. Klick auf den `Bestätigen`-Button.
 4. Falls das Bild für andere Menschen unangemessen sein könnte, obwohl es dem Verhaltenskodex entspricht, kannst du es mit einem Klick auf das Kästchen unterhalb des Bildes unscharf machen. Dadurch wird es in der Beitragsvorschau wie auch auf der Beitragsseite unscharf dargestellt.
 5. Falls Du das Bild verwerfen möchtest, klick oben rechts auf den Button mit dem `x`.
+
 ### 3. Beitragstitel anfügen
 1. Gib einen passenden Beitragstitel ein. Halte ihn kurz, relevant und informativ. Erlaubt sind 3 bis 100 Zeichen. Die aktuelle Anzahl Zeichen wird unter dem Eingabefeld angezeigt.
 2. Der Beitragstitel wird beim Speichern des Beitrags zum Bestandteil der Seitenadresse (URL). Beispielsweise wird der Titel _Paradies auf Erden_ zu https://ocelot.social/post/409c-960-6kj4-888/paradies-auf-erden. Ändert der Beitragstitel, so ändert entsprechend auch die URL.
+
 ### 4. Hauptinhalt anfügen
+
 #### 4.1 Text anfügen und formatieren
 1. Gib den Text des Beitrags ins Textfeld ein.
 2. Verwende die Werkzeugleiste, um den Text zu formatieren, Links zu erstellen und mehr. Mehr dazu liest Du [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Text-editor).
 3. Falls Du keine Emojis direkt eingeben kannst, dann kopiere Sie aus dem Internet, zum Beispiel von [Emojipedia](https://emojipedia.org/).
+
 #### 4.2. Bilder, Videos und Audiodateien einbetten
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-pictures-videos-and-audios).
+
 #### 4.3. Benutzer erwähnen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions).
+
 #### 4.4. Tags anfügen
 Mehr dazu [hier](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Tags).
+
 #### 4.5. Kategorien *1
 Wähle die Kategorien, zu denen der Beitrag gehört. Bei Gruppenbeiträgen sind die Kategorien der Gruppe vorausgewählt.
+
 ### 5. Beitrag speichern
 Klick auf den `Speichern`-Button.
+
 ### 6. Sichtbarkeit von Beiträgen
 Die Beiträge können von allen Benutzern des Netzwerks gesehen werden, außer von denjenigen, die Du blockiert hast.
 
@@ -64,6 +73,9 @@ Auf der Beitragsübersicht kannst Du Beiträge filtern nach:
 
 ## Beitrag empfehlen
 Wie du einen Beitrag empfehlen kannst, erfährst Du auf der [Empfehlungs-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts).
+
+## Beitrag beobachten
+Wähle `beobachten`, um bei neuen Kommentaren benachrichtigt zu werden.
 
 ## Beitrag melden
 Möchtest Du einen Beitrag der Moderation melden, dann lies die [Melden-Seite](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting).
