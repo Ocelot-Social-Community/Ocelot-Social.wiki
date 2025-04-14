@@ -15,24 +15,33 @@ Only use images for which you have the rights to use. For licenced images adhere
 3. To crop the image select the section of the image to be used. Click on the blue frame, keep the mouse button pressed, move the frames to the place of your choice and release the mouse button. When finished click the `Confirm` button to crop the image.
 4. If the image might be inappropriate for other people even though it doesn't violate the code of conduct of network you can blur it by clicking the checkbox below the image. The image will be shown blurred in the post preview and on the post page.
 5. To delete the image click the `x` at the top right corner of the canvas.
+
 ### 3. Add a post title
 1. Insert the post title. Keep it short, relevant and informative. It can be 3 to 100 characters. The actual number of characters is shown below the input field.
 2. On saving the post, the post title becomes part of the post's page address (URL). For example, the title _A Paradise On Earth_ becomes  https://ocelot.social/post/409c-960-6kj4-888/a-paradise-on-earth. If you modify the title the URL changes accordingly.
+
 ### 4. Add the main content
+
 #### 4.1 Adding and formatting text
 1. Enter the main content of your post in the text editor.
 2. Use the toolbar to format text, insert links and more. Find out more about it [here](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor). 
 3. If you like to use emojis but can't insert them directly copy them from a site on the Internet such as [Emojipedia](https://emojipedia.org/).
+
 #### 4.2 Embedding content (pictures, videos and audio files)
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Sharing-pictures-videos-and-audios)
+
 #### 4.3 Mention other users
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
+
 #### 4.4 Adding tags
 [More information](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags)
+
 #### 4.5 Choose category *1
 Click the categories the post belongs to. For posts in a group, the categories of the group are preselected.
+
 ### 5. Save the post
 Click the `Save` button.
+
 ### 6. Visibility of posts
 All posts can be viewed by all users of the network, except the users who you blocked.
 
@@ -65,6 +74,9 @@ On the post overview page you can sort posts by:
 
 ## Shouting (recommending) a post
 To learn how to recommend posts see the [shouts page](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Shouts).
+
+## Observing a post
+Select `observed` to get notified about new comments.
 
 ## Reporting a post
 If you like to report a post to the moderation please read the page on [reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting).
