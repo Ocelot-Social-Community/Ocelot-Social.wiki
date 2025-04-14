@@ -1,5 +1,7 @@
 # Notifications
-
+You can get notified in two ways:
+* in the network
+* by email
 ## When do you get a notification?
 * [Posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts) and [comments](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Comments)
   * for new comments in a post that you [observe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
