@@ -25,6 +25,7 @@
 * [Mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
 * [Notifications](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Notifications)
 * [Shouts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Shouts)
+* [Observing]https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
 * [Reporting](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Reporting)
 * [Search](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Search)
 
