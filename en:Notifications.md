@@ -1,14 +1,14 @@
 # Notifications
 
 ## When do you get a notification?
-* Posts and comments
+* [Posts](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Posts) and [comments](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Comments)
   * for new comments in a post that you [observe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
   * if someone [menioned](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) you
   * for new posts of users you [follow](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Following)
   * for new posts in one of your groups if not [muted](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups#muting-a-group)
-* Chat
+* [Chat](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Chat)
   * for new chat messages while absent
-* Groups
+* [Groups](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups)
   * for group owners: if a user joins or leaves the group
   * if you get invited to a group
   * if you get removed from a group
