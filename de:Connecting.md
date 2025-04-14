@@ -1,13 +1,14 @@
 # Vernetze Dich mit Benutzern
 
-Obwohl das Netzwerk keine Private Nachrichten oder eine Chat-Funktion bietet, gibt es Möglichkeiten, wie sich Benutzer miteinander vernetzen können:
+## Chat
+Sende dem Nutzer eine [Chat](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Chat)-Nachricht.
 
 ## Kommentieren
 Kommentiere den Beitrag oder Kommentar eines Benutzers, um mit ihm in Kontakt zu treten. Sei Dir bewusst, dass Dein Kommentar von anderen Benutzern gesehen werden kann.
 
-## Ergänze dein Profil
-In deinen Kontoeinstellungen kannst Du Angaben anfügen, die es Benutzern erleichtern, Dich zu finden und kontaktieren:
-* Füge deine Adresse, Telefonnummer, E-Mail-Adresse und Interessen im _Über dich_-Feld an.
+## Ergänze Dein Profil
+In Deinen Kontoeinstellungen kannst Du Angaben anfügen, die es Benutzern erleichtern, Dich zu finden und kontaktieren:
+* Füge Deine Adresse, Telefonnummer, E-Mail-Adresse und Interessen im _Über dich_-Feld an.
 * Füge Links zu Deiner Profilseite in Sozialen Medien oder zu Deiner Website im _Deine Daten_-Abschnitt hinzu.
 * Füge Deinen Standort im _Deine Daten_-Abschnitt hinzu.
 
