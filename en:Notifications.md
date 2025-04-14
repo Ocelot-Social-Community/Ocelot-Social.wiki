@@ -3,7 +3,7 @@
 ## When do you get a notification?
 * Posts and comments
   * for new comments in a post that you [observe](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
-  * if someone [menioned] you (https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions)
+  * if someone [menioned](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) you
   * for new posts of users you [follow](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Following)
   * for new posts in one of your groups if not [muted](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups#muting-a-group)
 * Chat
