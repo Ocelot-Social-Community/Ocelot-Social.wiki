@@ -5,7 +5,7 @@ You can comment your own or other user's posts and comments.
 Please stick to your network's Code of Conduct in what you write. Rule of thumb: "Write as you would like to be written to".
 
 ## Writing a comment
-Click into the empty comment field below a post, write a comment and click the `Comment` button. You can use the [text editor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor) to format your text and [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) to mention and notify other users. [Hashtags](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags) don't work in comments.
+Click into the empty comment field below a post, write a comment and click the `Comment` button. You can use the [text editor](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Text-editor) to format your text and [mentions](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Mentions) to mention and notify other users. [Hashtags](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Tags) don't work in comments. You will get [notified](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en%3ANotifications) about new comments unless you deactivate the [observing](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en%3AObserving).
 
 if commenting is not possible it means that:
 * the post has been published in a [group](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Groups) and only their members can comment it.
