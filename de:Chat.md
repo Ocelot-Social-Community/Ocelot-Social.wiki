@@ -22,5 +22,5 @@ Hier kannst Du nach Chatpartner/Chatraum filtern, mit einen neuen Chat beginnen 
 ### Seitliches Fenster
 Dieses Fenster ist nur für die Unterhaltung mit einem einzelnen Chatpartner. Das Fenster kannst Du über die entsprechenden Buttons vergrößern (= auf die Chat-Hauptseite wechseln) oder es schließen.
 
-## Benachrichtigung
-Bei neuen Chat-Nachrichten erfolgt keine Benachrichtigung per E-Mail. Stattdessen zeigt der Zähler beim `Meine Chats`-Button in der Kopfzeile die Anzahl der neuen Chat-Nachrichten.
+## [Benachrichtigung](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de%3ANotifications)
+Bei neuen Chat-Nachrichten wirst Du im Netzwerk und auch per E-Mail benachrichtigt, ausser die E-Mail-Benachrichtigung ist in den [Einstellungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-account#kontoeinstellungen) deines Benutzerkontos deaktiviert.
