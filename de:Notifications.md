@@ -1,5 +1,7 @@
 # Benachrichtigungen
-
+Du kannst auf zwei Arten benachrichtigt werden:
+* im Netzwerk
+* per E-Mail
 ## Wann wirst Du benachrichtigt?
 * [Beiträge](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Posts) und [Kommentare](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Comments)
   * bei einem neuen Kommentar in einem Beitrag, den Du [beobachtest](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Observing)
