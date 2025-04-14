@@ -28,18 +28,28 @@ Hier kannst Du folgendes bearbeiten:
 
 ### Deine E-Mail
 Hier kannst Du Deine E-Mail-Adresse ändern.
+
 ### Sicherheit (Passwort ändern)
 Hier kannst Du Dein Passwort ändern.
+
 ### Privatsphäre
 Hier kannst Du einstellen, ob die von Dir [empfohlenen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts) Beiträge auf Deiner Profilseite für die anderen angemeldeten Nutzer sichtbar sein sollen.
+
 ### Soziale Medien
 Hier kannst Du Links zu Deinen Präsenzen auf anderen Sozialen Netzwerken oder Websites anfügen.
+
 ### Stummgeschaltete Benutzer
 Hier sind die Nutzer aufgeführt, die Du [stumm geschaltet](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hast, und Du kannst sie bei Bedarf entsperren.
+
 ### Blockierte Benutzer
 Hier sind die Nutzer aufgeführt, die Du [blockiert](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Muting-and-blocking) hast, und Du kannst sie bei Bedarf entsperren.
+
 ### Drittanbieter
-Hier kannst du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Deine Daten erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt des Drittanbieters klickst.
+Hier kannst Du wählen, ob Inhalte von Drittanbietern wie Facebook, YouTube, etc. in Beiträgen und Kommentaren eingebettet werden sollen oder nicht. Die Standardeinstellung `Lieber nicht` bietet Dir einen besseren Datenschutz, da Deine Daten erst dann mit dem Drittanbieter geteilt werden, wenn Du auf den Inhalt des Drittanbieters klickst.
+
+### Benachrichtigung per E-Mail
+Hier kannst Du einstellen, bei welchen Vorgängen Du per E-Mail benachrichtigt wirst.
+
 ### Daten löschen
 Hier kannst Du Dein [Konto löschen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-account#benutzerkonto-l%C3%B6schen).
 
