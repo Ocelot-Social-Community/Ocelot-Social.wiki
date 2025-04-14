@@ -12,6 +12,13 @@ Depending on the group type and the settings of the group (see below) you can:
 * join the group only after your membership has been activated by the group owner
 * join only on invitation of the group owner
 
+## Notifications
+As a member of a group you will be [notified](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Notifications) about new posts in your group.
+
+## Muting a group
+If you no longer want to be notified about new posts in your group you can mute the group using the menu (⋮). 
+Unmute the group to get notifications again.
+
 ## Create a post or comment
 To write a post, click on the plus sign on the group page. To comment on a post in a group, you must be a member of that group. For everything else, see [Posts and comments](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:User-Guide#posts-and-comments).
 
