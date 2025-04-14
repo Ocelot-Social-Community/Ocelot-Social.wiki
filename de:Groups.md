@@ -13,6 +13,13 @@ Je nach Gruppentyp und Einstellung der Gruppe (siehe unten) kannst Du:
 * erst nach Freischaltung durch den Gruppen-Inhaber beitreten
 * nur auf Einladung des Gruppen-Inhabers beitreten
 
+## Benachrichtigungen
+Bist Du Mitglied einer Gruppe, so wirst du bei neuen Beiträgen [benachrichtigt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de%3ANotifications).
+
+## Eine Gruppe stummschalten
+Um bei neuen Beiträgen nicht mehr benachrichtigt zu werden, kannst Du die Gruppe über das Menü (⋮) stummschalten. 
+Um Benachrichtigungen wieder zu erhalten, kannst Du sie wieder nicht stummschalten.
+
 ## Beitrag schreiben/kommentieren
 Um einen Beitrag zu schreiben, klick auf der Gruppen-Seite auf das Pluszeichen.
 Um einen Beitrag einer Gruppe zu kommentieren, musst Du Mitglied dieser Gruppe sein.
