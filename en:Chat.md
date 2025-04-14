@@ -23,5 +23,5 @@ Here you can filter by chat partner/room, start a new chat (see above) or siding
 This pane is only for chatting with a single chat partner. 
 You can enlarge the window by selecting the corresponding button (= switch to the chat main page) or close it.
 
-## Notification for new chat messages
-No email message is sent for a new chat message. Instead, the counter of the `My chats` button in the header shows the number of new chat messages.
+## [Notifications](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Notifications) for new chat messages
+You will be notified in the network as well as by email unless email notifications are deactivated in the [settings](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-account#account-settings) of your user account.
