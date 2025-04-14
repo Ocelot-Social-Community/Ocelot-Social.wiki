@@ -24,7 +24,7 @@
 * [Tags](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Tags)
 * [Erwähungen (Mentions)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions)
 * [Benachrichtigungen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Notifications)
-* [Beobachten]https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
+* [Beobachten](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Observing)
 * [Empfehlungen (Shouts)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Shouts)
 * [Melden](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Reporting)
 * [Suchen](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Search)
