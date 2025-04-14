@@ -1,6 +1,7 @@
 # Connecting with users
 
-Although the network does not provide private messages or a chat function there are ways how users can connect with each other:
+## Chat
+Send users a [chat](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Chat) message.
 
 ## Commenting
 Comment a user's post or comment but be aware that your comment can be seen by other users.
