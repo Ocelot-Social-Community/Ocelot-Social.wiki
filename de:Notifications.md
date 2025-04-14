@@ -3,7 +3,7 @@
 ## Wann wirst Du benachrichtigt?
 * Beiträge und Kommentare
   * bei einem neuen Kommentar in einem Beitrag, den Du [beobachtest](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Observing)
-  * wenn Du [erwähnt] wurdest (https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions)
+  * wenn Du [erwähnt](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Mentions) wurdest
   * bei einem neuen Beitrag von Nutzern, denen Du [folgst](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Following)
   * bei einem neuen Beitrag in einer Gruppe, die Du beobachtest, falls Du die Gruppe nicht [stummgeschaltet](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Groups#eine-gruppe-stummschalten) hast
 * Chat
