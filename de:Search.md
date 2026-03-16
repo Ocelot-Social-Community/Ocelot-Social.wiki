@@ -3,7 +3,7 @@
 Im Netzwerk kannst Du nach Beiträgen, Hashtags und Benutzern suchen.
 
 ## Suche übers Suchfeld
-1. Gib im Suchfeld ein oder mehrere Begriffe ein und drück die `Eingabetaste`. Ein Plus-Zeichen (Hallo+du) sucht nach Treffern, bei denen beide Begriffe vorkommen.
+1. Gib im Suchfeld ein oder mehrere Begriffe ein und drück die `Eingabetaste`. Mit einem Plus-Zeichen kannst du nach Treffern suchen, in denen beide Begriffe vorkommen. Beispiel: Hallo+du.
 2. Sind treffende Beiträge, Hashtags oder Benutzer gefunden, so werden bis zu fünf auf der Suchergebnisvorschau gezeigt. Aufgelistet werden Beiträge, in denen der Suchbegriff im Beitragstitel und/oder im Beitragsinhalt vorkommt. Bei der Suche nach Hashtags spielt die Groß- und Kleinschreibung keine Rolle.
 3. Klick auf einen der Treffer oder drücke die `Eingabetaste` um zur Suchergebnisseite zu gelangen, wo du die Treffer filtern kannst.
 
