@@ -28,11 +28,11 @@ Or contact the support staff of the network.
 
 ## "I am not getting your e-mails!"
 1. Please wait a few moments. Breathe deeply, stand up and treat yourself with something nice, like a cup of tea. Some things just need time.
-2. If you have browser tabs open that include the Ocelot.social website, you won't receive email notifications. Check to see if you have any other browser windows or tabs open, and also consider other devices that might have the Ocelot.social website open (including smartphones). Close those tabs and windows if necessary, and you should start receiving email notifications again.
-3. Check your spam folder. If you find our e-mail there please add the e-mail address to your address book of your mailbox and put the network's domain on the whitelist of your mailboxes spam filter. That helps future e-mails to reach your inbox.
-4. Repeat the action you just did, like resetting the password.
-5. Check if e-mails by other senders still reach you. Make a test by sending an e-mail message to the same address.
-6. Rarely, e-mails get lost in the Internet, or in deep space or beyond. To this date, no one ever found that giant pile of lost messages but be sure it’s huuuuge! To cut things short: Repeat the same process (for example a password reset) and see if …the miracle happens!?
+2. Check your spam folder. If you find our e-mail there please add the e-mail address to your address book of your mailbox and put the network's domain on the whitelist of your mailboxes spam filter. That helps future e-mails to reach your inbox.
+3. Repeat the action you just did, like resetting the password.
+4. Check if e-mails by other senders still reach you. Make a test by sending an e-mail message to the same address.
+5. Rarely, e-mails get lost in the Internet, or in deep space or beyond. To this date, no one ever found that giant pile of lost messages but be sure it’s huuuuge! To cut things short: Repeat the same process (for example a password reset) and see if …the miracle happens!?
+6. If E-Mail has worked before but suddenly stopped working, then check if you have browser tabs open that include the Ocelot.social website. You won't receive email notifications if you have the website open. Check to see if you have any other browser windows or tabs open, and also consider other devices that might have the Ocelot.social website open (including smartphones). Close those tabs and windows if necessary, and you should start receiving email notifications again.
 7. If fortune is on a holiday, please contact the support team of the network.
 
 # How can I report a bug?
