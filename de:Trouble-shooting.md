@@ -22,12 +22,12 @@ Oder kontaktiere den Support des Netzwerks.
 # E-Mail-Probleme lösen
 ## »Ich erhalte eure E-Mails nicht!«
 1. Warte erst einen Moment. Atme tief durch. Bewege Dich und gönne Dir etwas Gutes, zum Beispiel eine Tasse Tee oder heiße Schokolade. Manches braucht einfach seine Zeit.
-2. Wenn du Browser Tabs offen hast, mit der der Ocelot.social Webseite, dann werden keine Benachrichtigungen per E-mail versendet. Prüfe ob die weitere Browser-Fenster oder Tabs offen hast bzw. denke auch an andere Geräte die möglicherweise die Ocelot-Social Webseite geöffnet haben (auch Smartphones). Schließe gegebenenfalls diese Tabs und Fenster und nun solltest du wieder E-Mail Benachrichtigungen  erhalten.
-3. Schau im Spam-Ordner nach. Falls Du dort unsere E-Mail findest, dann füge unsere E-Mail-Adresse dem Adressbuch Deiner Mailbox hinzu und setze unsere Domain in Deinem Spamfilter auf die Liste der vertrauenswürdigen Absender. Damit sollte Dein Spamfilter unsere weiteren E-Mails durchlassen.
-4. Wiederhole denselben Vorgang – zum Beispiel die Passwort-Wiederherstellung.
-5. Überprüfe, ob E-Mails anderer Absender in dieser Mailbox ankommen. Das kannst Du testen, indem Du Dir selber eine E-Mail sendest.
-6. Gehen allgemein E-Mails von dieser Mailbox raus, so kann es an Deiner Internetverbindung liegen oder an den SMTP-Einstellungen des Mailkontos in Deinem Mailprogramm.
-7. Kommen allgemein keine E-Mails an, kann es an den POP/IMAP-Einstellungen in Deinem Mailprogramm liegen oder an einem Problem bei Deinem E-Mail-Provider. Wiederhole den Test sonst von einer anderen E-Mail-Adresse aus.
+2. Schau im Spam-Ordner nach. Falls Du dort unsere E-Mail findest, dann füge unsere E-Mail-Adresse dem Adressbuch Deiner Mailbox hinzu und setze unsere Domain in Deinem Spamfilter auf die Liste der vertrauenswürdigen Absender. Damit sollte Dein Spamfilter unsere weiteren E-Mails durchlassen.
+3. Wiederhole denselben Vorgang – zum Beispiel die Passwort-Wiederherstellung.
+4. Überprüfe, ob E-Mails anderer Absender in dieser Mailbox ankommen. Das kannst Du testen, indem Du Dir selber eine E-Mail sendest.
+5. Gehen allgemein E-Mails von dieser Mailbox raus, so kann es an Deiner Internetverbindung liegen oder an den SMTP-Einstellungen des Mailkontos in Deinem Mailprogramm.
+6. Kommen allgemein keine E-Mails an, kann es an den POP/IMAP-Einstellungen in Deinem Mailprogramm liegen oder an einem Problem bei Deinem E-Mail-Provider. Wiederhole den Test sonst von einer anderen E-Mail-Adresse aus.
+7. Wenn die E-mail Benachrichtigung schon einmal funktioniert hat aber plötzlich aufhört zu funktionieren, dann kann das daran liegen dass du offene Browser Fenster oder Tabs mit der der Ocelot.social Webseite hast. In diesem Fall werden keine Benachrichtigungen per E-mail versendet. Prüfe ob die weitere Browser-Fenster oder Tabs offen hast bzw. denke auch an andere Geräte die möglicherweise die Ocelot-Social Webseite geöffnet haben (auch Smartphones). Schließe diese Tabs und Fenster gegebenenfalls und nun solltest du wieder E-Mail Benachrichtigungen  erhalten.
 8. Sollten diese Tipps nichts geholfen haben, dann kontaktiere bitte den Support (eventuell von einer anderen E-Mail-Adresse aus).
 
 # Fehler melden
